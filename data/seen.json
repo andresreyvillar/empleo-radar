@@ -72035,6 +72035,12 @@
    "title": "Technical Project Manager",
    "accepted": false,
    "reason": "location:sin especificar-outside-allowed-area"
+  },
+  "linkedin:4496048559": {
+   "first_seen": "2026-11-28T22:40:35+00:00",
+   "title": "PMO Lead – P&C Transformation",
+   "accepted": false,
+   "reason": "location:sin especificar-outside-allowed-area"
   }
  },
  "matches": [
@@ -75846,21 +75852,21 @@
   }
  ],
  "last_run": {
-  "at": "2026-11-28T15:57:07+00:00",
+  "at": "2026-11-28T22:40:45+00:00",
   "stats": {
    "linkedin": {
-    "fetched": 38,
+    "fetched": 48,
     "candidates": 1,
     "accepted": 0,
     "discarded": 0,
     "queued": 0,
     "ai_rejected": 0,
     "errors": [
-     "rate limited during 'project manager' page 1"
+     "rate limited during 'project manager' page 2"
     ]
    },
    "indeed": {
-    "fetched": 43,
+    "fetched": 26,
     "candidates": 0,
     "accepted": 0,
     "discarded": 0,
@@ -75869,7 +75875,7 @@
     "errors": []
    },
    "tecnoempleo": {
-    "fetched": 80,
+    "fetched": 62,
     "candidates": 0,
     "accepted": 0,
     "discarded": 0,
