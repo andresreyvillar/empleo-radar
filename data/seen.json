@@ -72029,6 +72029,12 @@
    "title": "Gestor/a de Promociones Inmobiliarias",
    "accepted": false,
    "reason": "title"
+  },
+  "linkedin:4495800384": {
+   "first_seen": "2026-11-28T15:56:56+00:00",
+   "title": "Technical Project Manager",
+   "accepted": false,
+   "reason": "location:sin especificar-outside-allowed-area"
   }
  },
  "matches": [
@@ -75840,21 +75846,21 @@
   }
  ],
  "last_run": {
-  "at": "2026-11-28T08:20:33+00:00",
+  "at": "2026-11-28T15:57:07+00:00",
   "stats": {
    "linkedin": {
-    "fetched": 102,
-    "candidates": 8,
+    "fetched": 38,
+    "candidates": 1,
     "accepted": 0,
     "discarded": 0,
     "queued": 0,
     "ai_rejected": 0,
     "errors": [
-     "rate limited during 'coordinador de proyectos' page 1"
+     "rate limited during 'project manager' page 1"
     ]
    },
    "indeed": {
-    "fetched": 62,
+    "fetched": 43,
     "candidates": 0,
     "accepted": 0,
     "discarded": 0,
