@@ -75852,21 +75852,21 @@
   }
  ],
  "last_run": {
-  "at": "2026-11-28T22:40:45+00:00",
+  "at": "2026-11-29T08:27:47+00:00",
   "stats": {
    "linkedin": {
-    "fetched": 48,
-    "candidates": 1,
+    "fetched": 0,
+    "candidates": 0,
     "accepted": 0,
     "discarded": 0,
     "queued": 0,
     "ai_rejected": 0,
     "errors": [
-     "rate limited during 'project manager' page 2"
+     "rate limited during 'project manager' page 0"
     ]
    },
    "indeed": {
-    "fetched": 26,
+    "fetched": 21,
     "candidates": 0,
     "accepted": 0,
     "discarded": 0,
@@ -75875,7 +75875,7 @@
     "errors": []
    },
    "tecnoempleo": {
-    "fetched": 62,
+    "fetched": 40,
     "candidates": 0,
     "accepted": 0,
     "discarded": 0,
