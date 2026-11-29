@@ -72041,6 +72041,66 @@
    "title": "PMO Lead – P&C Transformation",
    "accepted": false,
    "reason": "location:sin especificar-outside-allowed-area"
+  },
+  "linkedin:4495820841": {
+   "first_seen": "2026-11-29T15:59:38+00:00",
+   "title": "Exhibition Project Manager de presupuestos",
+   "accepted": false,
+   "reason": "location:sin especificar-outside-allowed-area"
+  },
+  "linkedin:4495858153": {
+   "first_seen": "2026-11-29T15:59:38+00:00",
+   "title": "Gestionnaire de programmes",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4495607479": {
+   "first_seen": "2026-11-29T15:59:38+00:00",
+   "title": "Jefe/a de Proyecto SAP SuccessFactors | Full Remote SPAIN | €43K - €60K",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4496077261": {
+   "first_seen": "2026-11-29T15:59:38+00:00",
+   "title": "Accreditation support Manager / MCC Accreditation Lead (ASM)",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4495397089": {
+   "first_seen": "2026-11-29T15:59:38+00:00",
+   "title": "Project Manager - Alto Standing - €55.000 - €60.000 Al Año",
+   "accepted": false,
+   "reason": "location:sin especificar-outside-allowed-area"
+  },
+  "linkedin:4495834580": {
+   "first_seen": "2026-11-29T15:59:38+00:00",
+   "title": "PROJECT MANAGER IT - IoT & Automation / Smart Stations",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4494208912": {
+   "first_seen": "2026-11-29T15:59:38+00:00",
+   "title": "Project Manager Junior Fondo de Inversión - Valencia",
+   "accepted": false,
+   "reason": "location:sin especificar-outside-allowed-area"
+  },
+  "linkedin:4494210676": {
+   "first_seen": "2026-11-29T15:59:38+00:00",
+   "title": "MEP SPECIALIST",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4477310279": {
+   "first_seen": "2026-11-29T15:59:38+00:00",
+   "title": "Ingeniero/a Gestor/a de Proyectos de Instalaciones y Energía",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4489460580": {
+   "first_seen": "2026-11-29T15:59:38+00:00",
+   "title": "Jefe/a de Proyecto TIC Sanitario",
+   "accepted": false,
+   "reason": "title"
   }
  },
  "matches": [
@@ -75852,11 +75912,11 @@
   }
  ],
  "last_run": {
-  "at": "2026-11-29T08:29:13+00:00",
+  "at": "2026-11-29T15:59:47+00:00",
   "stats": {
    "linkedin": {
-    "fetched": 10,
-    "candidates": 0,
+    "fetched": 39,
+    "candidates": 3,
     "accepted": 0,
     "discarded": 0,
     "queued": 0,
@@ -75866,7 +75926,7 @@
     ]
    },
    "indeed": {
-    "fetched": 21,
+    "fetched": 10,
     "candidates": 0,
     "accepted": 0,
     "discarded": 0,
