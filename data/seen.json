@@ -72101,6 +72101,84 @@
    "title": "Jefe/a de Proyecto TIC Sanitario",
    "accepted": false,
    "reason": "title"
+  },
+  "linkedin:4496302398": {
+   "first_seen": "2026-11-30T07:54:57+00:00",
+   "title": "Project Manager (m/f/d) - Portfolio Excellence",
+   "accepted": false,
+   "reason": "location:sin especificar-outside-allowed-area"
+  },
+  "linkedin:4496318477": {
+   "first_seen": "2026-11-30T07:54:57+00:00",
+   "title": "Associate, Project Management",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4495683057": {
+   "first_seen": "2026-11-30T07:54:57+00:00",
+   "title": "Project Manager | Migración global de centros de contacto | 100% Teletrabajo",
+   "accepted": true,
+   "reason": ""
+  },
+  "linkedin:4496309398": {
+   "first_seen": "2026-11-30T07:54:57+00:00",
+   "title": "Payroll Implementation Project Manager – Nordic Countries | Temporary Role",
+   "accepted": false,
+   "reason": "location:sin especificar-outside-allowed-area"
+  },
+  "linkedin:4496092207": {
+   "first_seen": "2026-11-30T07:54:57+00:00",
+   "title": "Marketing Operations Project Manager (Remote, La Paz)",
+   "accepted": true,
+   "reason": ""
+  },
+  "linkedin:4495905569": {
+   "first_seen": "2026-11-30T07:54:57+00:00",
+   "title": "Salesforce Delivery Manager",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4495803208": {
+   "first_seen": "2026-11-30T07:54:57+00:00",
+   "title": "Project Manager de Obras Retail – Internacional",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4494235953": {
+   "first_seen": "2026-11-30T07:54:57+00:00",
+   "title": "Gestor@ de Obras",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4493891721": {
+   "first_seen": "2026-11-30T07:54:57+00:00",
+   "title": "Product Manager - Customer",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4494247399": {
+   "first_seen": "2026-11-30T07:54:57+00:00",
+   "title": "Gestor/a Proyectos Educativos",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4495671507": {
+   "first_seen": "2026-11-30T07:54:57+00:00",
+   "title": "Project Manager O2C",
+   "accepted": false,
+   "reason": "location:sin especificar-outside-allowed-area"
+  },
+  "indeed:00e6e357c062c1b4": {
+   "first_seen": "2026-11-30T07:55:00+00:00",
+   "title": "EXPENDEDOR/A GASOLINERA. SANXENXO (INDEFINIDO)",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-34cb17c0427553bf4b49": {
+   "first_seen": "2026-11-30T07:55:04+00:00",
+   "title": "Técnico/a informático/a L2 senior, inglés alto",
+   "accepted": false,
+   "reason": "title"
   }
  },
  "matches": [
@@ -75912,17 +75990,17 @@
   }
  ],
  "last_run": {
-  "at": "2026-11-29T22:58:58+00:00",
+  "at": "2026-11-30T07:55:04+00:00",
   "stats": {
    "linkedin": {
-    "fetched": 0,
-    "candidates": 0,
+    "fetched": 41,
+    "candidates": 5,
     "accepted": 0,
     "discarded": 0,
-    "queued": 0,
+    "queued": 2,
     "ai_rejected": 0,
     "errors": [
-     "rate limited during 'project manager' page 0"
+     "rate limited during 'responsable de proyecto' page 2"
     ]
    },
    "indeed": {
@@ -75935,7 +76013,7 @@
     "errors": []
    },
    "tecnoempleo": {
-    "fetched": 20,
+    "fetched": 1,
     "candidates": 0,
     "accepted": 0,
     "discarded": 0,
@@ -75950,8 +76028,59 @@
    "sent": 0,
    "pending": 0
   },
-  "review_pending": 0
+  "review_pending": 2
  },
  "pending_email": [],
- "review_queue": []
+ "review_queue": [
+  {
+   "id": "linkedin:4495683057",
+   "source": "linkedin",
+   "title": "Project Manager | Migración global de centros de contacto | 100% Teletrabajo",
+   "company": "METRICA",
+   "location": "España",
+   "url": "https://www.linkedin.com/jobs/view/4495683057",
+   "description": "",
+   "posted": "2026-11-30",
+   "remote_flag": true,
+   "labels": [],
+   "score": 50,
+   "modality": "remoto",
+   "workplace": "remoto",
+   "signals": [
+    "Sin descripción disponible"
+   ],
+   "details": {
+    "requisitos": [],
+    "ofrecen": [],
+    "claves": {}
+   },
+   "ai_reason": "",
+   "queued_at": "2026-11-30T07:54:57+00:00"
+  },
+  {
+   "id": "linkedin:4496092207",
+   "source": "linkedin",
+   "title": "Marketing Operations Project Manager (Remote, La Paz)",
+   "company": "Blacksmith Agency",
+   "location": "Bo",
+   "url": "https://www.linkedin.com/jobs/view/4496092207",
+   "description": "",
+   "posted": "2026-11-29",
+   "remote_flag": true,
+   "labels": [],
+   "score": 50,
+   "modality": "remoto",
+   "workplace": "remoto",
+   "signals": [
+    "Sin descripción disponible"
+   ],
+   "details": {
+    "requisitos": [],
+    "ofrecen": [],
+    "claves": {}
+   },
+   "ai_reason": "",
+   "queued_at": "2026-11-30T07:54:57+00:00"
+  }
+ ]
 }
