@@ -1,38 +1,21 @@
 {
  "reviews": {
-  "linkedin:4495683057": {
-   "apta": true,
-   "encaje": 50,
-   "modalidad": "remoto",
-   "motivo": "El título confirma «100% Teletrabajo» y es un puesto de Project Manager, así que cumple la ubicación; pero el anuncio no tiene descripción y no se puede comprobar si una «migración global de centros de contacto» pide perfil técnico o inglés por encima de B2.",
-   "fortalezas": [
-    "Coordina a la vez a muchas partes (clientes, proveedores, bancos, aseguradoras, aduanas), algo clave en una migración global",
-    "Lleva plazos, incidencias, documentación y proveedores de principio a fin",
-    "Tiene el Google Project Management Certificate y ha hecho proyectos de mejora de CRM y portales junto con IT"
-   ],
-   "carencias": [
-    "No tiene experiencia en migraciones tecnológicas ni en plataformas de contact center (telefonía, CCaaS)",
-    "Por ser un proyecto «global», es probable que pidan inglés fluido, por encima de su B2",
-    "Es su primer puesto como PM, y este tipo de migraciones suele pedir experiencia previa como PM"
-   ],
-   "reviewed_at": "2026-11-30T08:55:45+01:00"
-  },
-  "linkedin:4496092207": {
+  "linkedin:4496332689": {
    "apta": false,
    "encaje": 30,
-   "modalidad": "remoto",
-   "motivo": "Aunque el título dice «Remote», el puesto está vinculado a «La Paz» (Bolivia) y el anuncio no tiene descripción, así que no confirma que se pueda teletrabajar desde España ni aclara qué idiomas, requisitos o tareas exige.",
+   "modalidad": "sin especificar",
+   "motivo": "El puesto está en Lugo, fuera de la provincia de Pontevedra, y el anuncio no tiene descripción: no confirma que sea remoto o híbrido, que es lo exigido en el resto de Galicia, ni aclara si el rol de «IT Project Manager» pide un perfil técnico.",
    "fortalezas": [
-    "Coordinación de muchas partes externas (clientes, proveedores, transportistas, bancos)",
-    "Control de plazos, incidencias y documentación en procesos completos",
-    "Certificado Google Project Management y experiencia en mejora de procesos y CRM"
+    "Experiencia coordinando a muchas partes a la vez (clientes, proveedores, bancos, transportistas)",
+    "Proyectos internos de mejora del CRM con el departamento de IT",
+    "Google Project Management Certificate (2026)"
    ],
    "carencias": [
-    "Experiencia específica en operaciones de marketing",
-    "Posible requisito de residencia en Bolivia y de inglés por encima de B2 en una agencia estadounidense (sin confirmar)",
-    "Sin experiencia previa formal como Project Manager"
+    "Sin experiencia formal como Project Manager",
+    "Un puesto de «IT Project Manager» podría pedir conocimientos técnicos de sistemas",
+    "Conoce Jira y Scrum solo en teoría"
    ],
-   "reviewed_at": "2026-11-30T08:55:55+01:00"
+   "reviewed_at": "2026-12-01T08:58:46+01:00"
   }
  }
 }
