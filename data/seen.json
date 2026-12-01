@@ -72833,6 +72833,60 @@
    "title": "Consultor SAP SD o MM",
    "accepted": false,
    "reason": "title"
+  },
+  "linkedin:4496211624": {
+   "first_seen": "2026-12-01T07:58:06+00:00",
+   "title": "Project Manager de Transformación",
+   "accepted": false,
+   "reason": "location:sin especificar-outside-allowed-area"
+  },
+  "linkedin:4496313874": {
+   "first_seen": "2026-12-01T07:58:06+00:00",
+   "title": "Jefe de Equipo de Obras",
+   "accepted": false,
+   "reason": "title"
+  },
+  "indeed:945ff897cff8b83f": {
+   "first_seen": "2026-12-01T07:58:13+00:00",
+   "title": "Jefe/a de Obra - Villa de Ultra Lujo (Site Engineer / Site Manager) - Barcelona",
+   "accepted": false,
+   "reason": "title"
+  },
+  "indeed:c062c8338205c35b": {
+   "first_seen": "2026-12-01T07:58:13+00:00",
+   "title": "Técnico/a de Control de Calidad",
+   "accepted": false,
+   "reason": "title"
+  },
+  "indeed:6212f987f10e4864": {
+   "first_seen": "2026-12-01T07:58:13+00:00",
+   "title": "PERFILES DE SISTEMAS",
+   "accepted": false,
+   "reason": "title"
+  },
+  "indeed:69b2930b9d241ed9": {
+   "first_seen": "2026-12-01T07:58:13+00:00",
+   "title": "Frontend Developer JavaScript nativo",
+   "accepted": false,
+   "reason": "title"
+  },
+  "indeed:6cdb95f576c6c917": {
+   "first_seen": "2026-12-01T07:58:13+00:00",
+   "title": "Backend Software Engineer",
+   "accepted": false,
+   "reason": "title"
+  },
+  "indeed:f50e15d0a85886dd": {
+   "first_seen": "2026-12-01T07:58:13+00:00",
+   "title": "Desarrollador/a Fullstack .NET, hibrido",
+   "accepted": false,
+   "reason": "title"
+  },
+  "indeed:a4cecac1a11671a7": {
+   "first_seen": "2026-12-01T07:58:13+00:00",
+   "title": "Asesor/a Comercial - Sector Inmobiliario",
+   "accepted": false,
+   "reason": "title"
   }
  },
  "matches": [
@@ -76675,22 +76729,22 @@
   }
  ],
  "last_run": {
-  "at": "2026-11-30T19:55:36+00:00",
+  "at": "2026-12-01T07:58:18+00:00",
   "stats": {
    "linkedin": {
     "fetched": 49,
-    "candidates": 22,
+    "candidates": 1,
     "accepted": 0,
     "discarded": 0,
-    "queued": 1,
+    "queued": 0,
     "ai_rejected": 0,
     "errors": [
      "rate limited during 'project manager' page 2"
     ]
    },
    "indeed": {
-    "fetched": 33,
-    "candidates": 3,
+    "fetched": 40,
+    "candidates": 0,
     "accepted": 0,
     "discarded": 0,
     "queued": 0,
