@@ -72919,10 +72919,10 @@
    "reason": "text:excluded:catalan alto"
   },
   "linkedin:4496660764": {
-   "first_seen": "2026-12-02T03:55:18+00:00",
+   "first_seen": "2026-12-02T07:50:51+00:00",
    "title": "PMO IT | A Coruña",
-   "accepted": true,
-   "reason": ""
+   "accepted": false,
+   "reason": "ai:El anuncio «PMO IT | A Coruña» no tiene descripción: está en Galicia pero fuera de Pontevedra y no dice si es remoto o híbrido, así que no se puede comprobar que cumpla el criterio de ubicación ni "
   },
   "linkedin:4496668286": {
    "first_seen": "2026-12-02T03:55:18+00:00",
@@ -73219,10 +73219,10 @@
    "reason": "title"
   },
   "tecnoempleo:rf-7e8d199c32265379ec47": {
-   "first_seen": "2026-12-02T03:55:28+00:00",
+   "first_seen": "2026-12-02T07:50:51+00:00",
    "title": "Project Manager / Application Manager",
-   "accepted": true,
-   "reason": ""
+   "accepted": false,
+   "reason": "ai:Aunque es 100 % remoto, es un puesto técnico-funcional de Application Manager que exige «conocimientos sólidos de ServiceNow e ITSM», experiencia como Platform/Product Owner y gobierno de aplicacio"
   },
   "tecnoempleo:rf-62691a2c12b2939a1e42": {
    "first_seen": "2026-12-02T03:55:28+00:00",
@@ -77506,75 +77506,6 @@
    "ai_reason": "El título confirma «100% Teletrabajo» y es un puesto de Project Manager, así que cumple la ubicación; pero el anuncio no tiene descripción y no se puede comprobar si una «migración global de centros de contacto» pide perfil técnico o inglés por encima de B2.",
    "fingerprint": "project manager | migracion global de centros de contacto | 100% teletrabajo|metrica",
    "notified_at": "2026-11-30T07:56:20+00:00"
-  }
- ],
- "last_run": {
-  "at": "2026-12-02T07:49:29+00:00",
-  "stats": {
-   "linkedin": {
-    "fetched": 57,
-    "candidates": 7,
-    "accepted": 0,
-    "discarded": 0,
-    "queued": 1,
-    "ai_rejected": 0,
-    "errors": [
-     "rate limited during 'gestor de proyectos' page 0"
-    ]
-   },
-   "indeed": {
-    "fetched": 78,
-    "candidates": 1,
-    "accepted": 0,
-    "discarded": 0,
-    "queued": 0,
-    "ai_rejected": 0,
-    "errors": []
-   },
-   "tecnoempleo": {
-    "fetched": 82,
-    "candidates": 0,
-    "accepted": 0,
-    "discarded": 0,
-    "queued": 0,
-    "ai_rejected": 0,
-    "errors": []
-   }
-  },
-  "mail": {
-   "status": "desactivado (--no-mail)",
-   "error": "",
-   "sent": 0,
-   "pending": 0
-  },
-  "review_pending": 4
- },
- "pending_email": [],
- "review_queue": [
-  {
-   "id": "linkedin:4496660764",
-   "source": "linkedin",
-   "title": "PMO IT | A Coruña",
-   "company": "knowmad mood",
-   "location": "La Coruña",
-   "url": "https://www.linkedin.com/jobs/view/4496660764",
-   "description": "",
-   "posted": "2026-12-01",
-   "remote_flag": true,
-   "labels": [],
-   "score": 50,
-   "modality": "galicia",
-   "workplace": "sin especificar",
-   "signals": [
-    "Sin descripción disponible"
-   ],
-   "details": {
-    "requisitos": [],
-    "ofrecen": [],
-    "claves": {}
-   },
-   "ai_reason": "",
-   "queued_at": "2026-12-02T03:55:18+00:00"
   },
   {
    "id": "indeed:f5e44b2723de3563",
@@ -77583,22 +77514,20 @@
    "company": "knowmad mood",
    "location": "A Coruña, GA, ES",
    "url": "https://es.indeed.com/viewjob?jk=f5e44b2723de3563",
-   "description": "We are knowmad mood!\n\nSomos una compañía líder en transformación digital, en constante evolución y a la vanguardia de la tecnología. Nacimos para provocar un cambio real a través de la innovación y el desarrollo sostenible, con la misión de aportar valor a los clientes e impulsar nuestro talento.\n\nFormado por más de 3.000 personas creativas, digitales e innovadoras conectadas a un propósito y capaces de generar conexiones con personas de todo el mundo. Un equipo responsable, flexible y con alta capacidad de adaptación a las necesidades de nuestros clientes y del mercado, a la vez que proporciona valor, visión, creatividad, expertise, profesionalidad y pasión por la tecnología en cada proyecto.\n\nLos valores que marcan nuestro rumbo y nos guían hacia la excelencia son la colaboración, la innovación, el compromiso, la diversión y la conﬁanza.\n\n¿Qué es lo que valoramos?\n\nExperiencia de al menos 4 años como Project Manager o PMO en entornos tecnológicos y de transformación digital.\n\nExperiencia en planificación, seguimiento, coordinación y reporting de proyectos.\nBackground en consultoría, compañías tecnológicas o programas de transformación digital.\nExperiencia coordinando equipos multidisciplinares y stakeholders de distintos niveles.\nNivel de inglés B2 o superior.\nExcelentes habilidades de comunicación, organización y gestión.\nDisponibilidad para trabajar 4 días presenciales por semana en A Coruña .\n\n¿Cuáles serían tus funciones?\n\nGestión y coordinación de proyectos: Coordinar y supervisar proyectos estratégicos asegurando el cumplimiento de plazos, alcance, calidad y objetivos definidos.\nSeguimiento y reporting ejecutivo: Elaborar informes, métricas y presentaciones para responsables de negocio, dirección y comités de seguimiento.\nPlanificación y control: Gestionar riesgos, dependencias, hitos, planes de acción y seguimiento de las diferentes iniciativas.\nComunicación transversal: Facilitar la coordinación entre negocio, equipos técnicos, proveedores y resto de áreas implicadas en cada proyecto.\nGestión de KPIs y soporte a la toma de decisiones: Realizar el seguimiento de indicadores clave y proporcionar visibilidad sobre el avance de los proyectos.\nGobierno y metodologías: Velar por la correcta aplicación de metodologías, estándares y buenas prácticas de gestión de proyectos.\nPMO y control estratégico: Actuar como punto de unión entre las diferentes áreas de la organización, asegurando el alineamiento entre prioridades de negocio y ejecución.\n\nNos encantaría si además te manejases bien con Inglés .\n\nAdemás, valoraremos muy positivamente si tienes experiencia y/o conocimientos en:\n\nExperiencia en banca, seguros o sector financiero.\nCertificaciones PMP, PRINCE2, Scrum Master, Agile o similares.\nExperiencia en entornos PMO y oficinas de gestión de proyectos.\nFormación en ADE, Económicas, Ingeniería Industrial o disciplinas relacionadas con negocio y gestión.\nParticipación en programas de transformación digital y mejora continua.\nConocimiento de metodologías ágiles y tradicionales de gestión de proyectos.\n\nY con nosotros podrás disfrutar de:\n\nContrato Indefinido\n\nModelo híbrido: 4 días presenciales y 1 día de teletrabajo en A Coruña.\n\nSalario entre 33.000 € y 37.000 € brutos anuales , según experiencia aportada y criterios objetivos de valoración\n\nConvenio colectivo estatal de empresas de consultoría, tecnologías de la información y estudios de mercado y de la opinión pública\n\nFormación interna y acceso a certificaciones Consulta nuestro calendario aquí:\n\nhttps://www.knowmadmood.com/es/talento/formacion\n\nPlan de retribución flexible (seguro médico, transporte, tickets guardería, tickets restaurante)\n\nEmbajador de nuestra marca, a través de nuestro Plan Amigo\n\n¡Recomienda a tus amigos y llévate un extra!\n\n¡Eventos, meetups, techdays, charlas y mucho más!\n\n24 días de descanso al año (22 días de vacaciones + 2 días de libre disposición)\n\nHorario: • Lunes a jueves de 8:30 a 18:00 h.\n\nViernes de 8:00 a 15:00 h.\nJornada intensiva en julio y agosto de 8:00 a 15:00 h.\n\nPara estar al corriente de nuestras novedades síguenos aquí -\\ knowmad mood\n\nEn knowmad mood nos comprometemos con la igualdad de oportunidades y el respeto a la diversidad. Aplicamos nuestro Plan de Igualdad y el principio de no discriminación en todos nuestros procesos de selección.",
+   "description": "We are knowmad mood!\n\nSomos una compañía líder en transformación digital, en constante evolución y a la vanguardia de la tecnología. Nacimos para provocar un cambio real a través de la innovación y el desarrollo sostenible, con la misión de aportar valor a los clientes e impulsar nuestro talento.\n\nFormado por más de 3.000 personas creativas, digitales e innovadoras conectadas a un propósito y capa",
    "posted": "2026-12-01",
    "remote_flag": false,
    "labels": [],
-   "score": 77,
+   "score": 55,
    "modality": "galicia",
    "workplace": "hibrido",
    "signals": [
-    "+Agile",
-    "+Stakeholders",
-    "+Certificación PM",
-    "+Encaja con perfil admin",
-    "+Gestión operativa",
-    "+Sector tecnológico",
-    "+Inglés intermedio suficiente",
-    "-Sector industrial / obra / ingeniería"
+    "+Coordina a 7 o más partes (clientes, proveedores, bancos, aseguradoras, aduanas) controlando plazos, incidencias y documentación",
+    "+Licenciada en Derecho Económico-Empresarial, con Google Project Management Certificate y experiencia financiera en avales, seguros de crédito y confirming",
+    "+Ha liderado proyectos de mejora de procesos (CRM con IT, gestión documental, portales) y ha formado a compañeras",
+    "-No tiene los 4 años como PM o PMO en entornos tecnológicos que piden",
+    "-No tiene experiencia previa en consultoría ni en una oficina de proyectos (PMO)",
+    "-Conoce Jira, Scrum y las metodologías ágiles solo en teoría y no tiene PMP ni PRINCE2"
    ],
    "details": {
     "requisitos": [
@@ -77625,53 +77554,9 @@
      "contrato": "Contrato Indefinido"
     }
    },
-   "ai_reason": "",
-   "queued_at": "2026-12-02T03:55:26+00:00"
-  },
-  {
-   "id": "tecnoempleo:rf-7e8d199c32265379ec47",
-   "source": "tecnoempleo",
-   "title": "Project Manager / Application Manager",
-   "company": "Serem",
-   "location": "100% En remoto",
-   "url": "https://www.tecnoempleo.com/project-manager-application-manager-serem/servicenow-itsm/rf-7e8d199c32265379ec47",
-   "description": "En SEREM buscamos una persona con experiencia en gestión de proyectos tecnológicos y aplicaciones corporativas para trabajar en modalidad 100 % remota. Trabajarás codo con codo con el cliente en un servicio de asistencia técnica, con una visión transversal de sus proyectos, prioridades y asignaciones. Empezarás gestionando ServiceNow y asumirás progresivamente la responsabilidad de otras aplicaciones corporativas.\n\n¿Qué harás en tu día a día?\n- Gestionar proyectos tecnológicos de principio a fin, con autonomía para planificar el trabajo, hacer seguimiento de los hitos y gestionar riesgos y dependencias.\n- Coordinar a las áreas de negocio, los equipos técnicos y los proveedores para acordar prioridades y dar seguimiento a las entregas.\n- Gestionar la demanda y el backlog de las aplicaciones, definir su hoja de ruta y coordinar las versiones y el soporte.\n- Supervisar el desarrollo de nuevas funcionalidades, las integraciones mediante APIs y las automatizaciones.\n\n¿Qué experiencia buscamos?\n- Experiencia demostrable en gestión integral de proyectos tecnológicos y coordinación de proveedores.\n- Experiencia en el gobierno y la evolución de aplicaciones corporativas, desde la priorización de necesidades hasta la puesta en producción y el soporte.\n- Conocimientos sólidos de ServiceNow e ITSM. Valoraremos especialmente que hayas asumido responsabilidades como Platform Owner o Product Owner.\n- Conocimiento o experiencia con otras soluciones corporativas, como SAP, Microsoft u OpenText.\n- Facilidad para hablar con negocio sobre sus prioridades y con los equipos técnicos sobre cómo llevarlas a la práctica.\n\nFomentamos un ambiente de trabajo multicultural e inclusivo, no discriminamos por edad, género o creencias; así como ofrecemos igualdad de oportunidades a todo el personal\n\nDesarrollamos nuestras actividades bajo los principios del cuidado del medioambiente, la sostenibilidad y la responsabilidad social corporativa; colaborando en proyectos de reforestación y sostenibilidad.\n\nApoyamos los 10 principios del Pacto Mundial y los 17 Objetivos de Desarrollo Sostenible, en materia de derechos humanos, condiciones laborales, medio ambiente y anticorrupción.\n\nLos procesos de reclutamiento se desarrollan bajo altos estándares de calidad definiendo la incorporación en base a la experiencia y habilidades del candidato.\n\nSomos una empresa española líder en servicios tecnológicos y atracción del talento presente en el mercado desde 1995. Contamos con más de 600 empleados en proyectos tanto nacionales como internacionales en sector TI.\nTecnologías: servicenow, itsm, apis,\nTipo de Contrato: Indefinido\nSalario: Sin especificar\nExperiencia: Más de 5 años\nFunciones: Jefe de Proyecto\nFormación mínima: FP2/Grado Superior\nDescubre más: https://www.tecnoempleo.com/project-manager-application-manager-serem/servicenow-itsm/rf-7e8d199c32265379ec47",
-   "posted": "2026-12-01",
-   "remote_flag": false,
-   "labels": [
-    "remoto"
-   ],
-   "score": 53,
-   "modality": "remoto",
-   "workplace": "remoto",
-   "signals": [
-    "+Encaja con perfil admin",
-    "+Gestión operativa",
-    "+Sector tecnológico",
-    "-Pide 5+ años"
-   ],
-   "details": {
-    "requisitos": [
-     "Experiencia demostrable en gestión integral de proyectos tecnológicos y coordinación de proveedores.",
-     "Experiencia en el gobierno y la evolución de aplicaciones corporativas, desde la priorización de necesidades hasta la puesta en producción y el soporte.",
-     "Conocimientos sólidos de ServiceNow e ITSM. Valoraremos especialmente que hayas asumido responsabilidades como Platform Owner o Product Owner.",
-     "Conocimiento o experiencia con otras soluciones corporativas, como SAP, Microsoft u OpenText.",
-     "Apoyamos los 10 principios del Pacto Mundial y los 17 Objetivos de Desarrollo Sostenible, en materia de derechos humanos, condiciones laborales, medio ambiente y anticorrupción.",
-     "Los procesos de reclutamiento se desarrollan bajo altos estándares de calidad definiendo la incorporación en base a la experiencia y habilidades del candidato."
-    ],
-    "ofrecen": [
-     "Tipo de Contrato: Indefinido",
-     "Salario: Sin especificar"
-    ],
-    "claves": {
-     "salario": "Salario: Sin especificar",
-     "experiencia": "Experiencia: Más de 5 años",
-     "contrato": "Tipo de Contrato: Indefinido",
-     "etiqueta": "remoto"
-    }
-   },
-   "ai_reason": "",
-   "queued_at": "2026-12-02T03:55:28+00:00"
+   "ai_reason": "Es un puesto PMO en una consultora tecnológica en A Coruña con \"Modelo híbrido: 4 días presenciales y 1 día de teletrabajo\", algo que se admite en Galicia fuera de Pontevedra. El inglés que pide es \"B2 o superior\", así que cumple todos los criterios obligatorios. El encaje baja porque exige \"al menos 4 años como Project Manager o PMO\" y supone desplazarse 4 días a la semana desde Pontevedra.",
+   "fingerprint": "pmo it | a coruna|knowmad mood",
+   "notified_at": "2026-12-02T07:50:51+00:00"
   },
   {
    "id": "linkedin:4497080929",
@@ -77684,19 +77569,68 @@
    "posted": "2026-12-01",
    "remote_flag": false,
    "labels": [],
-   "score": 50,
+   "score": 45,
    "modality": "galicia",
    "workplace": "sin especificar",
    "signals": [
-    "Sin descripción disponible"
+    "+Coordina a la vez a 7 o más partes (clientes, proveedores, bancos, aseguradoras y aduanas)",
+    "+Controla plazos, incidencias y documentación de principio a fin del ciclo de pedidos",
+    "+Google Project Management Certificate y proyectos propios de mejora de procesos y CRM",
+    "-No tiene experiencia en marketing ni en agencia",
+    "-Nunca ha tenido el cargo de Project Manager",
+    "-No se sabe qué pide el puesto porque el anuncio no trae descripción"
    ],
    "details": {
     "requisitos": [],
     "ofrecen": [],
     "claves": {}
    },
-   "ai_reason": "",
-   "queued_at": "2026-12-02T07:49:14+00:00"
+   "ai_reason": "El anuncio «Project Manager de Marketing» está en «Galicia / Galiza» y no trae descripción, así que no incumple ningún criterio obligatorio, pero hay que comprobar la modalidad, la provincia, el idioma y los requisitos técnicos antes de inscribirse.",
+   "fingerprint": "project manager de marketing|startups.st 🐦🔥",
+   "notified_at": "2026-12-02T07:50:51+00:00"
   }
- ]
+ ],
+ "last_run": {
+  "at": "2026-12-02T07:52:12+00:00",
+  "stats": {
+   "linkedin": {
+    "fetched": 30,
+    "candidates": 0,
+    "accepted": 0,
+    "discarded": 0,
+    "queued": 0,
+    "ai_rejected": 0,
+    "errors": [
+     "rate limited during 'project manager' page 0"
+    ]
+   },
+   "indeed": {
+    "fetched": 78,
+    "candidates": 0,
+    "accepted": 0,
+    "discarded": 0,
+    "queued": 0,
+    "ai_rejected": 0,
+    "errors": []
+   },
+   "tecnoempleo": {
+    "fetched": 82,
+    "candidates": 0,
+    "accepted": 0,
+    "discarded": 0,
+    "queued": 0,
+    "ai_rejected": 0,
+    "errors": []
+   }
+  },
+  "mail": {
+   "status": "desactivado (--no-mail)",
+   "error": "",
+   "sent": 0,
+   "pending": 0
+  },
+  "review_pending": 0
+ },
+ "pending_email": [],
+ "review_queue": []
 }
