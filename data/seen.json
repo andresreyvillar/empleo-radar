@@ -72887,6 +72887,618 @@
    "title": "Asesor/a Comercial - Sector Inmobiliario",
    "accepted": false,
    "reason": "title"
+  },
+  "linkedin:4497242869": {
+   "first_seen": "2026-12-02T03:55:18+00:00",
+   "title": "PMO Gestor/a de proyectos con ruso",
+   "accepted": false,
+   "reason": "location:sin especificar-outside-allowed-area"
+  },
+  "linkedin:4496741268": {
+   "first_seen": "2026-12-02T03:55:18+00:00",
+   "title": "BBVA Allianz | Project Manager",
+   "accepted": false,
+   "reason": "location:sin especificar-outside-allowed-area"
+  },
+  "linkedin:4496771236": {
+   "first_seen": "2026-12-02T03:55:18+00:00",
+   "title": "Project Manager",
+   "accepted": false,
+   "reason": "location:sin especificar-outside-allowed-area"
+  },
+  "linkedin:4496667477": {
+   "first_seen": "2026-12-02T03:55:18+00:00",
+   "title": "PMO - Coruña (Híbrido 4 días presencial)",
+   "accepted": true,
+   "reason": ""
+  },
+  "linkedin:4496709974": {
+   "first_seen": "2026-12-02T03:55:18+00:00",
+   "title": "IT Project Manager ( Experiencia en transformación digital) Catalán alto",
+   "accepted": false,
+   "reason": "text:excluded:catalan alto"
+  },
+  "linkedin:4496660764": {
+   "first_seen": "2026-12-02T03:55:18+00:00",
+   "title": "PMO IT | A Coruña",
+   "accepted": true,
+   "reason": ""
+  },
+  "linkedin:4496668286": {
+   "first_seen": "2026-12-02T03:55:18+00:00",
+   "title": "Project Manager - Remote Work",
+   "accepted": true,
+   "reason": ""
+  },
+  "indeed:3a837605757c2815": {
+   "first_seen": "2026-12-02T03:55:26+00:00",
+   "title": "BBVA Allianz | Project Manager",
+   "accepted": false,
+   "reason": "location:hibrido-outside-allowed-area"
+  },
+  "indeed:f5e44b2723de3563": {
+   "first_seen": "2026-12-02T03:55:26+00:00",
+   "title": "PMO IT | A Coruña",
+   "accepted": true,
+   "reason": ""
+  },
+  "indeed:1993c52e2f7f98e3": {
+   "first_seen": "2026-12-02T03:55:26+00:00",
+   "title": "Project Manager Senior (Inglés C1) - Híbrido: 2 días remoto BARCELONA",
+   "accepted": false,
+   "reason": "text:excluded:ingles c1"
+  },
+  "indeed:b0619146602a0f55": {
+   "first_seen": "2026-12-02T03:55:26+00:00",
+   "title": "Director/a Técnico/a (Software Architecture & Technology Strategy)",
+   "accepted": false,
+   "reason": "title"
+  },
+  "indeed:7440fdadfdb0df09": {
+   "first_seen": "2026-12-02T03:55:26+00:00",
+   "title": "PMO - Coruña (Híbrido 4 días presencial)",
+   "accepted": true,
+   "reason": ""
+  },
+  "indeed:0da39cf58baa8ffc": {
+   "first_seen": "2026-12-02T03:55:26+00:00",
+   "title": "Gestor/a Telefónico/a Asistencia en Viaje - Turno de mañana - Catalán e Ingles Alto (IRIS GLOBAL)",
+   "accepted": false,
+   "reason": "title"
+  },
+  "indeed:01467f0e5f3d1856": {
+   "first_seen": "2026-12-02T03:55:26+00:00",
+   "title": "Gestor/a Telefónico/a Asistencia en Viaje - Turno de noche - Catalán e Inglés Alto (IRIS GLOBAL)",
+   "accepted": false,
+   "reason": "title"
+  },
+  "indeed:ccb3aedb73ed94b8": {
+   "first_seen": "2026-12-02T03:55:26+00:00",
+   "title": "Gestor/a Telefónico/a Asistencia en Viaje - Turno de tarde - Catalán e Ingles Alto (IRIS GLOBAL)",
+   "accepted": false,
+   "reason": "title"
+  },
+  "indeed:faf814aed607d3f2": {
+   "first_seen": "2026-12-02T03:55:26+00:00",
+   "title": "Gestor de ruta en estancos (M/H/X). Campaña",
+   "accepted": false,
+   "reason": "title"
+  },
+  "indeed:adf0cd3bb3fc20f6": {
+   "first_seen": "2026-12-02T03:55:26+00:00",
+   "title": "Técnico Laboral",
+   "accepted": false,
+   "reason": "title"
+  },
+  "indeed:1400bb6fcb1f3fd3": {
+   "first_seen": "2026-12-02T03:55:26+00:00",
+   "title": "INGENIERO/A DE PLANIFICACIÓN Y LEAN CONSTRUCTION",
+   "accepted": false,
+   "reason": "title"
+  },
+  "indeed:c625ea124fe6f87a": {
+   "first_seen": "2026-12-02T03:55:26+00:00",
+   "title": "Administrativo/a (oviedo). ref.: adm pi ov",
+   "accepted": false,
+   "reason": "title"
+  },
+  "indeed:1b2f6ff98baa4d7b": {
+   "first_seen": "2026-12-02T03:55:26+00:00",
+   "title": "TECNICO/A DE PRIVACIDAD Y PROTECCION DE DATOS (TEMPORAL)",
+   "accepted": false,
+   "reason": "title"
+  },
+  "indeed:fd107450d542777c": {
+   "first_seen": "2026-12-02T03:55:26+00:00",
+   "title": ".Net Developer - M/H/NB",
+   "accepted": false,
+   "reason": "title"
+  },
+  "indeed:c81060ba73fb5682": {
+   "first_seen": "2026-12-02T03:55:26+00:00",
+   "title": "Ingeniero/a Responsable de Electromecánica, Montajes y Obras.",
+   "accepted": false,
+   "reason": "title"
+  },
+  "indeed:943f01e42ecc406b": {
+   "first_seen": "2026-12-02T03:55:26+00:00",
+   "title": "Técnico/a de Datos y CRM para el Área de Fidelización",
+   "accepted": false,
+   "reason": "title"
+  },
+  "indeed:5a93d1336658f7c5": {
+   "first_seen": "2026-12-02T03:55:26+00:00",
+   "title": "Prácticas en Marketing",
+   "accepted": false,
+   "reason": "title"
+  },
+  "indeed:b8b49564d6d8e04d": {
+   "first_seen": "2026-12-02T03:55:26+00:00",
+   "title": "IT Service Delivery Manager",
+   "accepted": false,
+   "reason": "text:excluded:ingles c1"
+  },
+  "indeed:ebdab8a9a48576b4": {
+   "first_seen": "2026-12-02T03:55:26+00:00",
+   "title": "Junior Markets Regulation Camunda Analyst OneReg",
+   "accepted": false,
+   "reason": "title"
+  },
+  "indeed:5cbbd861f0f19705": {
+   "first_seen": "2026-12-02T03:55:26+00:00",
+   "title": ".Net Developer - M/H/NB",
+   "accepted": false,
+   "reason": "title"
+  },
+  "indeed:aacce3379be9b954": {
+   "first_seen": "2026-12-02T03:55:26+00:00",
+   "title": "Ingeniero/a de Prototipos y Validación Electrónica - Automoción",
+   "accepted": false,
+   "reason": "title"
+  },
+  "indeed:72a69d0b9cea76ee": {
+   "first_seen": "2026-12-02T03:55:26+00:00",
+   "title": "Administrador/a Senior de Sistemas windows",
+   "accepted": false,
+   "reason": "title"
+  },
+  "indeed:e7bb8958bd16eff7": {
+   "first_seen": "2026-12-02T03:55:26+00:00",
+   "title": "Murex Developer - BO Workflows",
+   "accepted": false,
+   "reason": "title"
+  },
+  "indeed:0640978946a7557c": {
+   "first_seen": "2026-12-02T03:55:26+00:00",
+   "title": "System Architect PEGA",
+   "accepted": false,
+   "reason": "title"
+  },
+  "indeed:473fffe1f952691c": {
+   "first_seen": "2026-12-02T03:55:26+00:00",
+   "title": "Software Engineer (Java + Angular) - Madrid",
+   "accepted": false,
+   "reason": "title"
+  },
+  "indeed:1113096187ba59e4": {
+   "first_seen": "2026-12-02T03:55:26+00:00",
+   "title": "TELEOPERADOR ATC BACK OFFICE FINES DE SEMANA TELETRABAJO",
+   "accepted": false,
+   "reason": "title"
+  },
+  "indeed:cebda81adb7d5f54": {
+   "first_seen": "2026-12-02T03:55:26+00:00",
+   "title": "Responsable Técnico de Torre (Infraestructuras)",
+   "accepted": false,
+   "reason": "title"
+  },
+  "indeed:fb12238c83300f88": {
+   "first_seen": "2026-12-02T03:55:26+00:00",
+   "title": "Técnico/a de proyectos de cooperación y emergencias | unicef comité país vasco",
+   "accepted": false,
+   "reason": "title"
+  },
+  "indeed:3e0660a5f338b6c5": {
+   "first_seen": "2026-12-02T03:55:26+00:00",
+   "title": "Técnico/a de Proyectos de Cooperación y Emergencias | UNICEF Comité País Vasco",
+   "accepted": false,
+   "reason": "title"
+  },
+  "indeed:278b1ff6848e8774": {
+   "first_seen": "2026-12-02T03:55:26+00:00",
+   "title": "Técnico comercial",
+   "accepted": false,
+   "reason": "title"
+  },
+  "indeed:5df3d8b7940a501c": {
+   "first_seen": "2026-12-02T03:55:26+00:00",
+   "title": "IT Support Technician",
+   "accepted": false,
+   "reason": "title"
+  },
+  "indeed:6d2c19f009d00bc0": {
+   "first_seen": "2026-12-02T03:55:26+00:00",
+   "title": "Java Developer - Sector textil (Remoto)",
+   "accepted": false,
+   "reason": "title"
+  },
+  "indeed:09f8f7665f175e49": {
+   "first_seen": "2026-12-02T03:55:26+00:00",
+   "title": "Arquitecto/a de Software Java Senior - Remoto",
+   "accepted": false,
+   "reason": "title"
+  },
+  "indeed:1c4cdac56c7dd088": {
+   "first_seen": "2026-12-02T03:55:26+00:00",
+   "title": "Desarrollador/a Backend Java Junior (A Coruña)",
+   "accepted": false,
+   "reason": "title"
+  },
+  "indeed:7d3200e6994da841": {
+   "first_seen": "2026-12-02T03:55:26+00:00",
+   "title": "DESARROLLADOR/A SENIOR FULL STACK PYTHON/JAVA & REACT",
+   "accepted": false,
+   "reason": "title"
+  },
+  "indeed:f4ed32a191e4383e": {
+   "first_seen": "2026-12-02T03:55:26+00:00",
+   "title": "Sales Assistant El Corte Inglés de Vigo | Jornada 36h (Sustitución)",
+   "accepted": false,
+   "reason": "title"
+  },
+  "indeed:5173f97f175fa6be": {
+   "first_seen": "2026-12-02T03:55:26+00:00",
+   "title": "Operario de Planta (H/M) para Control y Mantenimiento",
+   "accepted": false,
+   "reason": "title"
+  },
+  "indeed:5f050e08909082a7": {
+   "first_seen": "2026-12-02T03:55:26+00:00",
+   "title": "Responsable de Almacenes",
+   "accepted": false,
+   "reason": "title"
+  },
+  "indeed:8e2935734c39608c": {
+   "first_seen": "2026-12-02T03:55:26+00:00",
+   "title": "PMO Project Assistant - OPS Transformation",
+   "accepted": false,
+   "reason": "degree:estudios superiores en ingenieria industrial, ingenier"
+  },
+  "tecnoempleo:rf-b48316fd92668349a843": {
+   "first_seen": "2026-12-02T03:55:28+00:00",
+   "title": "Event Project Manager",
+   "accepted": false,
+   "reason": "text:excluded:c1 de ingles"
+  },
+  "tecnoempleo:rf-23da1bff121393cd474f": {
+   "first_seen": "2026-12-02T03:55:28+00:00",
+   "title": "Especialista Middleware y Servidores Aplicaciones",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-22b31250d21c03b90b4f": {
+   "first_seen": "2026-12-02T03:55:28+00:00",
+   "title": "Consultor/a Ciberseguridad GRC",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-a3f51062a25643757241": {
+   "first_seen": "2026-12-02T03:55:28+00:00",
+   "title": "Especialista en Sistemas Linux y Virtualización",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-ed47102a22ecc36c8442": {
+   "first_seen": "2026-12-02T03:55:28+00:00",
+   "title": "Especialista en Redes y Seguridad TIC",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-4b20129532ec335d9642": {
+   "first_seen": "2026-12-02T03:55:28+00:00",
+   "title": "Especialista BBDD Oracle Avanzado",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-7a2b17a522ddc3819647": {
+   "first_seen": "2026-12-02T03:55:28+00:00",
+   "title": "Especialista en Comunicaciones y Redes TIC",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-867d11abc26b730c6e45": {
+   "first_seen": "2026-12-02T03:55:28+00:00",
+   "title": "Especialista SSOO Linux Infraestructuras TIC",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-aad81b53724463d17d4a": {
+   "first_seen": "2026-12-02T03:55:28+00:00",
+   "title": "Especialista BBDD Infraestructuras TIC",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-7e8d199c32265379ec47": {
+   "first_seen": "2026-12-02T03:55:28+00:00",
+   "title": "Project Manager / Application Manager",
+   "accepted": true,
+   "reason": ""
+  },
+  "tecnoempleo:rf-62691a2c12b2939a1e42": {
+   "first_seen": "2026-12-02T03:55:28+00:00",
+   "title": "Desarrollador/a  .NET",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-bcdf10d412bfe3997945": {
+   "first_seen": "2026-12-02T03:55:28+00:00",
+   "title": "Desarrollador/a Backend Java + Microservicios",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-aa881886e299833cfb49": {
+   "first_seen": "2026-12-02T03:55:28+00:00",
+   "title": "Administrador/a Middleware",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-ad1f187bc2ca4343a742": {
+   "first_seen": "2026-12-02T03:55:28+00:00",
+   "title": "Responsable Técnico de Torre (Infraestructuras)",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-12cd1e96f2793300ec44": {
+   "first_seen": "2026-12-02T03:55:28+00:00",
+   "title": "Arquitecto/a Cloud (Azure)",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-1b961c5d52f11362194f": {
+   "first_seen": "2026-12-02T03:55:28+00:00",
+   "title": "Técnico de Sistemas MS Exchange On Premise",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-30ba14a8822b23bdb54e": {
+   "first_seen": "2026-12-02T03:55:28+00:00",
+   "title": "Ingeniero/a AIV (DOORS + UML)",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-3e481f8ff218c34fdf46": {
+   "first_seen": "2026-12-02T03:55:28+00:00",
+   "title": "SAP Inhouse Consultant HCM - Focus on Payroll",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-e1dd1709b204e3d28c4c": {
+   "first_seen": "2026-12-02T03:55:28+00:00",
+   "title": "Data Privacy & AI Governance Expert (f/m/d)",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-7ce41419223153e7a240": {
+   "first_seen": "2026-12-02T03:55:28+00:00",
+   "title": "Arquitecto/a de Infraestructuras IT",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-168c1ab6329ff3c94d48": {
+   "first_seen": "2026-12-02T03:55:28+00:00",
+   "title": "Técnico/a Wintel - Windows y Linux/Proyecto BBVA",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-e36c1591c24c83c9db45": {
+   "first_seen": "2026-12-02T03:55:28+00:00",
+   "title": "Desarrollador/a APX ASO",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-901e15b4c20173cf0442": {
+   "first_seen": "2026-12-02T03:55:28+00:00",
+   "title": "Ingeniero de integración para Sistemas de ATM",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-207d19f5d2c0b32d7448": {
+   "first_seen": "2026-12-02T03:55:28+00:00",
+   "title": "Administrador/a SAP Basis",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-55101d5662c623fc5b44": {
+   "first_seen": "2026-12-02T03:55:28+00:00",
+   "title": "Técnico/a Planificación Batch Control-M Axway",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-4465153ff23383f98741": {
+   "first_seen": "2026-12-02T03:55:28+00:00",
+   "title": "Test Automation Specialist",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-11771802f2deb3dc5c4e": {
+   "first_seen": "2026-12-02T03:55:28+00:00",
+   "title": "Senior Test Engineer",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-73231151625853e41d45": {
+   "first_seen": "2026-12-02T03:55:28+00:00",
+   "title": "Compliance Lead - Seguridad de la Información",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-3fb31c7e326fb38c8e41": {
+   "first_seen": "2026-12-02T03:55:28+00:00",
+   "title": "QA Test Analyst - Payments",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-0a0a146c7251e3761443": {
+   "first_seen": "2026-12-02T03:55:28+00:00",
+   "title": "Desarrollador/a .NET PostgreSQL, Azure, Kubernetes",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-18ac1726b25e1312254a": {
+   "first_seen": "2026-12-02T03:55:28+00:00",
+   "title": "Líder Técnico/a Java",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-d8171e8342bc43040241": {
+   "first_seen": "2026-12-02T03:55:28+00:00",
+   "title": "Fullstack Developer JAVA/ANGULAR con INGLÉS",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-524a1df202fcd350384c": {
+   "first_seen": "2026-12-02T03:55:28+00:00",
+   "title": "QA Manual / Funcional, Jira & Xray",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-d4ec1ce642bab3ccb047": {
+   "first_seen": "2026-12-02T03:55:28+00:00",
+   "title": "Test Manager",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-d6c6114e02dbc37fa141": {
+   "first_seen": "2026-12-02T03:55:28+00:00",
+   "title": "Analista Mainframe COBOL, CICS y DB2",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-7ba617c7b22d93e15044": {
+   "first_seen": "2026-12-02T03:55:28+00:00",
+   "title": "Consultor/a SAP especialista O2C",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-f54117cea267b3fce74f": {
+   "first_seen": "2026-12-02T03:55:28+00:00",
+   "title": "Product Owner - Telecom",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-a8cf1e9cb2d1134ce84c": {
+   "first_seen": "2026-12-02T03:55:28+00:00",
+   "title": "Cyberark Credential Provider",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-51901ec2524f33037e40": {
+   "first_seen": "2026-12-02T03:55:28+00:00",
+   "title": "Especialista DevOps/Pipelines",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-0d3d131a32d87313114c": {
+   "first_seen": "2026-12-02T03:55:28+00:00",
+   "title": "Security Operations Engineer",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-47731227f24e4383da47": {
+   "first_seen": "2026-12-02T03:55:28+00:00",
+   "title": "QA Funcional",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-e6d11689b298934dd84e": {
+   "first_seen": "2026-12-02T03:55:28+00:00",
+   "title": "HSE Specialist",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-5af51bbdb2a2c31ba04c": {
+   "first_seen": "2026-12-02T03:55:28+00:00",
+   "title": "Senior Dynamics",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-3a721f17b2c1036bb049": {
+   "first_seen": "2026-12-02T03:55:28+00:00",
+   "title": "AI Engineer",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-05cd1d53e2d673b72344": {
+   "first_seen": "2026-12-02T03:55:28+00:00",
+   "title": "Technical Integration &  Lean Lead",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-09c113e5823b93cf7843": {
+   "first_seen": "2026-12-02T03:55:28+00:00",
+   "title": "Project Manager IT",
+   "accepted": false,
+   "reason": "location:sin especificar-outside-allowed-area"
+  },
+  "tecnoempleo:rf-64bc10dbd2ce33d08243": {
+   "first_seen": "2026-12-02T03:55:28+00:00",
+   "title": "Director/a de Ingeniería",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-c3ea1f9e12e473ebd949": {
+   "first_seen": "2026-12-02T03:55:28+00:00",
+   "title": "IT Project Manager (ERP, BI y CRM)",
+   "accepted": false,
+   "reason": "text:excluded:conocimientos de programacion"
+  },
+  "tecnoempleo:rf-a6a4190002d7a327934e": {
+   "first_seen": "2026-12-02T03:55:28+00:00",
+   "title": "CoE Backend Developer",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-6f6b1d672277a304104a": {
+   "first_seen": "2026-12-02T03:55:28+00:00",
+   "title": "Fullstack",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-5c821640328343e88f47": {
+   "first_seen": "2026-12-02T03:55:28+00:00",
+   "title": "Consultor Senior Windows",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-da881b4ca258e3b20d40": {
+   "first_seen": "2026-12-02T03:55:28+00:00",
+   "title": "Consultor SAP FI",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-7a16191de2f833db2e42": {
+   "first_seen": "2026-12-02T03:55:28+00:00",
+   "title": "DevSecOps Engineer (end client company)",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-e5331b2d22eeb36afd4a": {
+   "first_seen": "2026-12-02T03:55:28+00:00",
+   "title": "Administrador Zabbix",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-e2bd1930e21e731cb442": {
+   "first_seen": "2026-12-02T03:55:28+00:00",
+   "title": "Desarrollador/a Full stack (JAVA+ANGULAR)",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-fcbc11c7327dc3adf94c": {
+   "first_seen": "2026-12-02T03:55:28+00:00",
+   "title": "Backend Developer Java IA",
+   "accepted": false,
+   "reason": "title"
   }
  },
  "matches": [
@@ -76729,34 +77341,34 @@
   }
  ],
  "last_run": {
-  "at": "2026-12-01T08:00:06+00:00",
+  "at": "2026-12-02T03:55:28+00:00",
   "stats": {
    "linkedin": {
-    "fetched": 30,
-    "candidates": 0,
+    "fetched": 10,
+    "candidates": 7,
     "accepted": 0,
     "discarded": 0,
-    "queued": 0,
+    "queued": 1,
     "ai_rejected": 0,
     "errors": [
-     "rate limited during 'project manager' page 0"
+     "rate limited during 'project manager' page 1"
     ]
    },
    "indeed": {
-    "fetched": 40,
-    "candidates": 0,
+    "fetched": 77,
+    "candidates": 6,
     "accepted": 0,
     "discarded": 0,
-    "queued": 0,
+    "queued": 1,
     "ai_rejected": 0,
     "errors": []
    },
    "tecnoempleo": {
-    "fetched": 39,
-    "candidates": 0,
+    "fetched": 82,
+    "candidates": 4,
     "accepted": 0,
     "discarded": 0,
-    "queued": 0,
+    "queued": 1,
     "ai_rejected": 0,
     "errors": []
    }
@@ -76767,8 +77379,131 @@
    "sent": 0,
    "pending": 0
   },
-  "review_pending": 0
+  "review_pending": 3
  },
  "pending_email": [],
- "review_queue": []
+ "review_queue": [
+  {
+   "id": "linkedin:4496660764",
+   "source": "linkedin",
+   "title": "PMO IT | A Coruña",
+   "company": "knowmad mood",
+   "location": "La Coruña",
+   "url": "https://www.linkedin.com/jobs/view/4496660764",
+   "description": "",
+   "posted": "2026-12-01",
+   "remote_flag": true,
+   "labels": [],
+   "score": 50,
+   "modality": "galicia",
+   "workplace": "sin especificar",
+   "signals": [
+    "Sin descripción disponible"
+   ],
+   "details": {
+    "requisitos": [],
+    "ofrecen": [],
+    "claves": {}
+   },
+   "ai_reason": "",
+   "queued_at": "2026-12-02T03:55:18+00:00"
+  },
+  {
+   "id": "indeed:f5e44b2723de3563",
+   "source": "indeed",
+   "title": "PMO IT | A Coruña",
+   "company": "knowmad mood",
+   "location": "A Coruña, GA, ES",
+   "url": "https://es.indeed.com/viewjob?jk=f5e44b2723de3563",
+   "description": "We are knowmad mood!\n\nSomos una compañía líder en transformación digital, en constante evolución y a la vanguardia de la tecnología. Nacimos para provocar un cambio real a través de la innovación y el desarrollo sostenible, con la misión de aportar valor a los clientes e impulsar nuestro talento.\n\nFormado por más de 3.000 personas creativas, digitales e innovadoras conectadas a un propósito y capaces de generar conexiones con personas de todo el mundo. Un equipo responsable, flexible y con alta capacidad de adaptación a las necesidades de nuestros clientes y del mercado, a la vez que proporciona valor, visión, creatividad, expertise, profesionalidad y pasión por la tecnología en cada proyecto.\n\nLos valores que marcan nuestro rumbo y nos guían hacia la excelencia son la colaboración, la innovación, el compromiso, la diversión y la conﬁanza.\n\n¿Qué es lo que valoramos?\n\nExperiencia de al menos 4 años como Project Manager o PMO en entornos tecnológicos y de transformación digital.\n\nExperiencia en planificación, seguimiento, coordinación y reporting de proyectos.\nBackground en consultoría, compañías tecnológicas o programas de transformación digital.\nExperiencia coordinando equipos multidisciplinares y stakeholders de distintos niveles.\nNivel de inglés B2 o superior.\nExcelentes habilidades de comunicación, organización y gestión.\nDisponibilidad para trabajar 4 días presenciales por semana en A Coruña .\n\n¿Cuáles serían tus funciones?\n\nGestión y coordinación de proyectos: Coordinar y supervisar proyectos estratégicos asegurando el cumplimiento de plazos, alcance, calidad y objetivos definidos.\nSeguimiento y reporting ejecutivo: Elaborar informes, métricas y presentaciones para responsables de negocio, dirección y comités de seguimiento.\nPlanificación y control: Gestionar riesgos, dependencias, hitos, planes de acción y seguimiento de las diferentes iniciativas.\nComunicación transversal: Facilitar la coordinación entre negocio, equipos técnicos, proveedores y resto de áreas implicadas en cada proyecto.\nGestión de KPIs y soporte a la toma de decisiones: Realizar el seguimiento de indicadores clave y proporcionar visibilidad sobre el avance de los proyectos.\nGobierno y metodologías: Velar por la correcta aplicación de metodologías, estándares y buenas prácticas de gestión de proyectos.\nPMO y control estratégico: Actuar como punto de unión entre las diferentes áreas de la organización, asegurando el alineamiento entre prioridades de negocio y ejecución.\n\nNos encantaría si además te manejases bien con Inglés .\n\nAdemás, valoraremos muy positivamente si tienes experiencia y/o conocimientos en:\n\nExperiencia en banca, seguros o sector financiero.\nCertificaciones PMP, PRINCE2, Scrum Master, Agile o similares.\nExperiencia en entornos PMO y oficinas de gestión de proyectos.\nFormación en ADE, Económicas, Ingeniería Industrial o disciplinas relacionadas con negocio y gestión.\nParticipación en programas de transformación digital y mejora continua.\nConocimiento de metodologías ágiles y tradicionales de gestión de proyectos.\n\nY con nosotros podrás disfrutar de:\n\nContrato Indefinido\n\nModelo híbrido: 4 días presenciales y 1 día de teletrabajo en A Coruña.\n\nSalario entre 33.000 € y 37.000 € brutos anuales , según experiencia aportada y criterios objetivos de valoración\n\nConvenio colectivo estatal de empresas de consultoría, tecnologías de la información y estudios de mercado y de la opinión pública\n\nFormación interna y acceso a certificaciones Consulta nuestro calendario aquí:\n\nhttps://www.knowmadmood.com/es/talento/formacion\n\nPlan de retribución flexible (seguro médico, transporte, tickets guardería, tickets restaurante)\n\nEmbajador de nuestra marca, a través de nuestro Plan Amigo\n\n¡Recomienda a tus amigos y llévate un extra!\n\n¡Eventos, meetups, techdays, charlas y mucho más!\n\n24 días de descanso al año (22 días de vacaciones + 2 días de libre disposición)\n\nHorario: • Lunes a jueves de 8:30 a 18:00 h.\n\nViernes de 8:00 a 15:00 h.\nJornada intensiva en julio y agosto de 8:00 a 15:00 h.\n\nPara estar al corriente de nuestras novedades síguenos aquí -\\ knowmad mood\n\nEn knowmad mood nos comprometemos con la igualdad de oportunidades y el respeto a la diversidad. Aplicamos nuestro Plan de Igualdad y el principio de no discriminación en todos nuestros procesos de selección.",
+   "posted": "2026-12-01",
+   "remote_flag": false,
+   "labels": [],
+   "score": 77,
+   "modality": "galicia",
+   "workplace": "hibrido",
+   "signals": [
+    "+Agile",
+    "+Stakeholders",
+    "+Certificación PM",
+    "+Encaja con perfil admin",
+    "+Gestión operativa",
+    "+Sector tecnológico",
+    "+Inglés intermedio suficiente",
+    "-Sector industrial / obra / ingeniería"
+   ],
+   "details": {
+    "requisitos": [
+     "Somos una compañía líder en transformación digital, en constante evolución y a la vanguardia de la tecnología. Nacimos para provocar un cambio real a través de la innovación y el desarrollo sostenible, con la misión de a",
+     "Experiencia de al menos 4 años como Project Manager o PMO en entornos tecnológicos y de transformación digital.",
+     "Experiencia en planificación, seguimiento, coordinación y reporting de proyectos.",
+     "Background en consultoría, compañías tecnológicas o programas de transformación digital.",
+     "Experiencia coordinando equipos multidisciplinares y stakeholders de distintos niveles.",
+     "Nivel de inglés B2 o superior."
+    ],
+    "ofrecen": [
+     "Contrato Indefinido",
+     "Modelo híbrido: 4 días presenciales y 1 día de teletrabajo en A Coruña.",
+     "Salario entre 33.000 € y 37.000 € brutos anuales , según experiencia aportada y criterios objetivos de valoración",
+     "Plan de retribución flexible (seguro médico, transporte, tickets guardería, tickets restaurante)",
+     "24 días de descanso al año (22 días de vacaciones + 2 días de libre disposición)",
+     "Horario: • Lunes a jueves de 8:30 a 18:00 h."
+    ],
+    "claves": {
+     "salario": "Salario entre 33.000 € y 37.000 € brutos anuales , según experiencia aportada y criterios objetivos de valoración",
+     "horario": "Horario: • Lunes a jueves de 8:30 a 18:00 h.",
+     "modalidad": "Modelo híbrido: 4 días presenciales y 1 día de teletrabajo en A Coruña.",
+     "experiencia": "Experiencia de al menos 4 años como Project Manager o PMO en entornos tecnológicos y de transformación digital.",
+     "contrato": "Contrato Indefinido"
+    }
+   },
+   "ai_reason": "",
+   "queued_at": "2026-12-02T03:55:26+00:00"
+  },
+  {
+   "id": "tecnoempleo:rf-7e8d199c32265379ec47",
+   "source": "tecnoempleo",
+   "title": "Project Manager / Application Manager",
+   "company": "Serem",
+   "location": "100% En remoto",
+   "url": "https://www.tecnoempleo.com/project-manager-application-manager-serem/servicenow-itsm/rf-7e8d199c32265379ec47",
+   "description": "En SEREM buscamos una persona con experiencia en gestión de proyectos tecnológicos y aplicaciones corporativas para trabajar en modalidad 100 % remota. Trabajarás codo con codo con el cliente en un servicio de asistencia técnica, con una visión transversal de sus proyectos, prioridades y asignaciones. Empezarás gestionando ServiceNow y asumirás progresivamente la responsabilidad de otras aplicaciones corporativas.\n\n¿Qué harás en tu día a día?\n- Gestionar proyectos tecnológicos de principio a fin, con autonomía para planificar el trabajo, hacer seguimiento de los hitos y gestionar riesgos y dependencias.\n- Coordinar a las áreas de negocio, los equipos técnicos y los proveedores para acordar prioridades y dar seguimiento a las entregas.\n- Gestionar la demanda y el backlog de las aplicaciones, definir su hoja de ruta y coordinar las versiones y el soporte.\n- Supervisar el desarrollo de nuevas funcionalidades, las integraciones mediante APIs y las automatizaciones.\n\n¿Qué experiencia buscamos?\n- Experiencia demostrable en gestión integral de proyectos tecnológicos y coordinación de proveedores.\n- Experiencia en el gobierno y la evolución de aplicaciones corporativas, desde la priorización de necesidades hasta la puesta en producción y el soporte.\n- Conocimientos sólidos de ServiceNow e ITSM. Valoraremos especialmente que hayas asumido responsabilidades como Platform Owner o Product Owner.\n- Conocimiento o experiencia con otras soluciones corporativas, como SAP, Microsoft u OpenText.\n- Facilidad para hablar con negocio sobre sus prioridades y con los equipos técnicos sobre cómo llevarlas a la práctica.\n\nFomentamos un ambiente de trabajo multicultural e inclusivo, no discriminamos por edad, género o creencias; así como ofrecemos igualdad de oportunidades a todo el personal\n\nDesarrollamos nuestras actividades bajo los principios del cuidado del medioambiente, la sostenibilidad y la responsabilidad social corporativa; colaborando en proyectos de reforestación y sostenibilidad.\n\nApoyamos los 10 principios del Pacto Mundial y los 17 Objetivos de Desarrollo Sostenible, en materia de derechos humanos, condiciones laborales, medio ambiente y anticorrupción.\n\nLos procesos de reclutamiento se desarrollan bajo altos estándares de calidad definiendo la incorporación en base a la experiencia y habilidades del candidato.\n\nSomos una empresa española líder en servicios tecnológicos y atracción del talento presente en el mercado desde 1995. Contamos con más de 600 empleados en proyectos tanto nacionales como internacionales en sector TI.\nTecnologías: servicenow, itsm, apis,\nTipo de Contrato: Indefinido\nSalario: Sin especificar\nExperiencia: Más de 5 años\nFunciones: Jefe de Proyecto\nFormación mínima: FP2/Grado Superior\nDescubre más: https://www.tecnoempleo.com/project-manager-application-manager-serem/servicenow-itsm/rf-7e8d199c32265379ec47",
+   "posted": "2026-12-01",
+   "remote_flag": false,
+   "labels": [
+    "remoto"
+   ],
+   "score": 53,
+   "modality": "remoto",
+   "workplace": "remoto",
+   "signals": [
+    "+Encaja con perfil admin",
+    "+Gestión operativa",
+    "+Sector tecnológico",
+    "-Pide 5+ años"
+   ],
+   "details": {
+    "requisitos": [
+     "Experiencia demostrable en gestión integral de proyectos tecnológicos y coordinación de proveedores.",
+     "Experiencia en el gobierno y la evolución de aplicaciones corporativas, desde la priorización de necesidades hasta la puesta en producción y el soporte.",
+     "Conocimientos sólidos de ServiceNow e ITSM. Valoraremos especialmente que hayas asumido responsabilidades como Platform Owner o Product Owner.",
+     "Conocimiento o experiencia con otras soluciones corporativas, como SAP, Microsoft u OpenText.",
+     "Apoyamos los 10 principios del Pacto Mundial y los 17 Objetivos de Desarrollo Sostenible, en materia de derechos humanos, condiciones laborales, medio ambiente y anticorrupción.",
+     "Los procesos de reclutamiento se desarrollan bajo altos estándares de calidad definiendo la incorporación en base a la experiencia y habilidades del candidato."
+    ],
+    "ofrecen": [
+     "Tipo de Contrato: Indefinido",
+     "Salario: Sin especificar"
+    ],
+    "claves": {
+     "salario": "Salario: Sin especificar",
+     "experiencia": "Experiencia: Más de 5 años",
+     "contrato": "Tipo de Contrato: Indefinido",
+     "etiqueta": "remoto"
+    }
+   },
+   "ai_reason": "",
+   "queued_at": "2026-12-02T03:55:28+00:00"
+  }
+ ]
 }
