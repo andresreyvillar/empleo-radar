@@ -71333,6 +71333,72 @@
    "title": "F&SCM Project Manager",
    "accepted": false,
    "reason": "location:sin especificar-outside-allowed-area"
+  },
+  "linkedin:4498133189": {
+   "first_seen": "2026-12-03T08:38:42+00:00",
+   "title": "Junior Project Manager (Real Estate / Tarragona)",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4498133180": {
+   "first_seen": "2026-12-03T08:38:42+00:00",
+   "title": "Junior Project Manager (Real Estate)",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-ef381ce332a7e3357c4d": {
+   "first_seen": "2026-12-03T08:38:54+00:00",
+   "title": "Desarrollador/a C++",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-64ca1e1d42e313dcd14e": {
+   "first_seen": "2026-12-03T08:38:54+00:00",
+   "title": "SEO & Content Growth Manager",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-d9f719da025a73793f42": {
+   "first_seen": "2026-12-03T08:38:54+00:00",
+   "title": "Field Service Engineer y Automatización",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-e595148822dd0341f642": {
+   "first_seen": "2026-12-03T08:38:54+00:00",
+   "title": "Analista Funcional ERP (H/M)",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-19351157424283ba5946": {
+   "first_seen": "2026-12-03T08:38:54+00:00",
+   "title": "Ingeniero de Software Industrial",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-9e831125f207c3398944": {
+   "first_seen": "2026-12-03T08:38:54+00:00",
+   "title": "Ingeniero/a de Diseño Mecánico",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-d7be10e53243c3efe74b": {
+   "first_seen": "2026-12-03T08:38:54+00:00",
+   "title": "CoE DevOps",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-47561727925c63b1a845": {
+   "first_seen": "2026-12-03T08:38:54+00:00",
+   "title": "CoE Backend Developer",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-22031d15f25d038f6448": {
+   "first_seen": "2026-12-03T08:38:54+00:00",
+   "title": "Azure DevOps Engineer",
+   "accepted": false,
+   "reason": "title"
   }
  },
  "matches": [
@@ -75117,21 +75183,21 @@
   }
  ],
  "last_run": {
-  "at": "2026-12-03T07:32:28+00:00",
+  "at": "2026-12-03T08:38:54+00:00",
   "stats": {
    "linkedin": {
-    "fetched": 38,
-    "candidates": 1,
+    "fetched": 48,
+    "candidates": 0,
     "accepted": 0,
     "discarded": 0,
     "queued": 0,
     "ai_rejected": 0,
     "errors": [
-     "rate limited during 'project manager' page 1"
+     "rate limited during 'project manager' page 2"
     ]
    },
    "indeed": {
-    "fetched": 91,
+    "fetched": 89,
     "candidates": 0,
     "accepted": 0,
     "discarded": 0,
@@ -75140,7 +75206,7 @@
     "errors": []
    },
    "tecnoempleo": {
-    "fetched": 86,
+    "fetched": 90,
     "candidates": 0,
     "accepted": 0,
     "discarded": 0,
