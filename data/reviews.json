@@ -1,72 +1,38 @@
 {
  "reviews": {
-  "linkedin:4496660764": {
+  "linkedin:4497851691": {
    "apta": false,
-   "encaje": 35,
-   "modalidad": "sin especificar",
-   "motivo": "El anuncio «PMO IT | A Coruña» no tiene descripción: está en Galicia pero fuera de Pontevedra y no dice si es remoto o híbrido, así que no se puede comprobar que cumpla el criterio de ubicación ni el nivel técnico o de inglés que exige.",
-   "fortalezas": [
-    "Coordinación de muchas partes a la vez (clientes, proveedores, bancos, aseguradoras, aduanas)",
-    "Seguimiento de plazos, incidencias, documentación y reporting en pedidos internacionales",
-    "Google Project Management Certificate y proyectos internos con IT (CRM, portales)"
-   ],
-   "carencias": [
-    "Sin experiencia previa como PMO o PM en entornos IT",
-    "Jira y Scrum solo a nivel teórico",
-    "Requisitos desconocidos: el anuncio no tiene descripción"
-   ],
-   "reviewed_at": "2026-12-02T08:49:48+01:00"
-  },
-  "indeed:f5e44b2723de3563": {
-   "apta": true,
-   "encaje": 55,
-   "modalidad": "hibrido",
-   "motivo": "Es un puesto PMO en una consultora tecnológica en A Coruña con \"Modelo híbrido: 4 días presenciales y 1 día de teletrabajo\", algo que se admite en Galicia fuera de Pontevedra. El inglés que pide es \"B2 o superior\", así que cumple todos los criterios obligatorios. El encaje baja porque exige \"al menos 4 años como Project Manager o PMO\" y supone desplazarse 4 días a la semana desde Pontevedra.",
-   "fortalezas": [
-    "Coordina a 7 o más partes (clientes, proveedores, bancos, aseguradoras, aduanas) controlando plazos, incidencias y documentación",
-    "Licenciada en Derecho Económico-Empresarial, con Google Project Management Certificate y experiencia financiera en avales, seguros de crédito y confirming",
-    "Ha liderado proyectos de mejora de procesos (CRM con IT, gestión documental, portales) y ha formado a compañeras"
-   ],
-   "carencias": [
-    "No tiene los 4 años como PM o PMO en entornos tecnológicos que piden",
-    "No tiene experiencia previa en consultoría ni en una oficina de proyectos (PMO)",
-    "Conoce Jira, Scrum y las metodologías ágiles solo en teoría y no tiene PMP ni PRINCE2"
-   ],
-   "reviewed_at": "2026-12-02T08:49:56+01:00"
-  },
-  "tecnoempleo:rf-7e8d199c32265379ec47": {
-   "apta": false,
-   "encaje": 25,
-   "modalidad": "remoto",
-   "motivo": "Aunque es 100 % remoto, es un puesto técnico-funcional de Application Manager que exige «conocimientos sólidos de ServiceNow e ITSM», experiencia como Platform/Product Owner y gobierno de aplicaciones corporativas hasta su puesta en producción, además de más de 5 años de experiencia.",
-   "fortalezas": [
-    "Coordinación de proveedores y de varias partes interesadas con seguimiento de entregas e incidencias",
-    "Usuaria de SAP, una de las soluciones corporativas que se valoran",
-    "Proyectos de mejora del CRM y de portales hechos junto al departamento de IT"
-   ],
-   "carencias": [
-    "Conocimientos sólidos de ServiceNow e ITSM y experiencia como Platform o Product Owner",
-    "Experiencia en gobierno de aplicaciones, backlog, versiones e integraciones por API",
-    "Más de 5 años gestionando proyectos tecnológicos"
-   ],
-   "reviewed_at": "2026-12-02T08:50:06+01:00"
-  },
-  "linkedin:4497080929": {
-   "apta": true,
    "encaje": 45,
    "modalidad": "sin especificar",
-   "motivo": "El anuncio «Project Manager de Marketing» está en «Galicia / Galiza» y no trae descripción, así que no incumple ningún criterio obligatorio, pero hay que comprobar la modalidad, la provincia, el idioma y los requisitos técnicos antes de inscribirse.",
+   "motivo": "El anuncio está en La Coruña (Galicia, fuera de Pontevedra), que solo vale en remoto o híbrido, y como no tiene descripción no indica la modalidad ni aclara si el perfil «IT» exige conocimientos técnicos, así que no se puede confirmar que cumpla los criterios.",
    "fortalezas": [
-    "Coordina a la vez a 7 o más partes (clientes, proveedores, bancos, aseguradoras y aduanas)",
-    "Controla plazos, incidencias y documentación de principio a fin del ciclo de pedidos",
-    "Google Project Management Certificate y proyectos propios de mejora de procesos y CRM"
+    "Puesto junior, abierto a perfiles en transición hacia PM",
+    "Experiencia coordinando a muchas partes, plazos e incidencias en pedidos internacionales",
+    "Google Project Management Certificate y experiencia en proyectos de CRM con IT"
    ],
    "carencias": [
-    "No tiene experiencia en marketing ni en agencia",
-    "Nunca ha tenido el cargo de Project Manager",
-    "No se sabe qué pide el puesto porque el anuncio no trae descripción"
+    "No se sabe qué pide: el anuncio no tiene descripción",
+    "Posible exigencia de conocimientos técnicos de IT que no tiene",
+    "Experiencia en Jira/Scrum solo teórica"
    ],
-   "reviewed_at": "2026-12-02T08:50:16+01:00"
+   "reviewed_at": "2026-12-03T08:31:00+01:00"
+  },
+  "linkedin:4496997164": {
+   "apta": false,
+   "encaje": 45,
+   "modalidad": "sin especificar",
+   "motivo": "El puesto está en «La Coruña», en Galicia pero fuera de Pontevedra, donde solo se aceptan remoto o híbrido, y como el anuncio no tiene descripción no se puede confirmar la modalidad ni comprobar los demás requisitos.",
+   "fortalezas": [
+    "Experiencia coordinando a muchas partes interesadas, plazos e incidencias de principio a fin",
+    "Google Project Management Certificate y conocimiento teórico de Scrum y Jira",
+    "Trabajo con IT en proyectos de mejora del CRM y gestión documental"
+   ],
+   "carencias": [
+    "Sin experiencia formal como Delivery Manager o PM en el sector tecnológico",
+    "Jira y Scrum solo a nivel teórico",
+    "Sin descripción: no se sabe si pide perfil técnico, años de experiencia o inglés avanzado"
+   ],
+   "reviewed_at": "2026-12-03T08:31:08+01:00"
   }
  }
 }
