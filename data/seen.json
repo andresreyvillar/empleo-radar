@@ -70285,10 +70285,10 @@
    "reason": "title"
   },
   "indeed:9a52daee260eb95d": {
-   "first_seen": "2026-12-04T07:07:46+00:00",
+   "first_seen": "2026-12-04T07:09:01+00:00",
    "title": "Microfulfillment Project Manager (H/M/X)",
-   "accepted": true,
-   "reason": ""
+   "accepted": false,
+   "reason": "ai:El puesto está en Zaragoza, fuera de Galicia, y el anuncio pide expresamente «Vives en la zona de Zaragoza», además de viajar una o dos semanas al mes; solo ofrece «trabajo en remoto flexible», no "
   },
   "indeed:746d056a47cb3097": {
    "first_seen": "2026-12-04T07:07:46+00:00",
@@ -74385,11 +74385,11 @@
   }
  ],
  "last_run": {
-  "at": "2026-12-04T07:07:51+00:00",
+  "at": "2026-12-04T07:10:56+00:00",
   "stats": {
    "linkedin": {
     "fetched": 49,
-    "candidates": 6,
+    "candidates": 0,
     "accepted": 0,
     "discarded": 0,
     "queued": 0,
@@ -74400,16 +74400,16 @@
    },
    "indeed": {
     "fetched": 84,
-    "candidates": 6,
+    "candidates": 0,
     "accepted": 0,
     "discarded": 0,
-    "queued": 1,
+    "queued": 0,
     "ai_rejected": 0,
     "errors": []
    },
    "tecnoempleo": {
     "fetched": 82,
-    "candidates": 1,
+    "candidates": 0,
     "accepted": 0,
     "discarded": 0,
     "queued": 0,
@@ -74423,60 +74423,8 @@
    "sent": 0,
    "pending": 0
   },
-  "review_pending": 1
+  "review_pending": 0
  },
  "pending_email": [],
- "review_queue": [
-  {
-   "id": "indeed:9a52daee260eb95d",
-   "source": "indeed",
-   "title": "Microfulfillment Project Manager (H/M/X)",
-   "company": "Paack",
-   "location": "Plataforma Logistica Plaza, AR, ES",
-   "url": "https://es.indeed.com/viewjob?jk=9a52daee260eb95d",
-   "description": "Sobre Paack\n\nSomos una empresa del sector logístico , especializada en la entrega de última milla .\n\nNacimos en 2015 con la idea de desarrollar una plataforma tecnológica única que optimiza, automatiza y robotiza los procesos operativos.\n\n¡Y lo logramos! Esto no habría sido posible sin nuestras personas, nuestras y nuestros Paackers.\n\nNuestras oficinas principales se encuentran en Barcelona y tenemos almacenes ubicados en varias zonas de España y Portugal. Es ahí donde supervisamos las operaciones de almacenamiento y entrega, planificamos rutas y analizamos datos.\n\nEn Paack nos enorgullece fomentar un lugar de trabajo con igualdad de oportunidades que promueve la diversidad y la inclusión, lo cual es una parte fundamental de nuestra cultura.\n\nSobre el rol Job ‍\n\nEl equipo de Microfulfillment se encarga de llevar proyectos de robótica, de mantenimiento y de la excelencia operativa del área.\n\nComo Project Manager de microfulfillment , jugarás un papel clave en el impulso de la mejora continua y la innovación a lo largo de nuestra red logística en la zona de Zaragoza. Reportando al Ops Excellence Manager, formarás parte de un equipo dinámico que diseña e implementa soluciones disruptivas en las operaciones de última milla y de los Centros de Distribución (CD).\n\n¿Cuáles serán tus principales desafíos?\n\nApoyar en las expansiones de los nuevos Microfulfillments :\n\nVisitas a potenciales nuevos nodos de Microfulfillments en la red.\nSoporte en diseño y creación del proyecto de set-up.\nContacto con proveedores y coordinación en obra.\nAseguramiento del cumplimiento de normas habilitantes para que el nodo pueda operar.\n\nEvaluar, diseñar e implementar proyectos de mejora continua dentro de los nodos existentes\n\nColaboración y contacto pleno con el equipo de operaciones para comprender los principales puntos de mejora (estructura operativa; procesos; sistemas; etc.).\nAnalizar y cuantificar cada etapa del proceso dentro de los Microfulfillments para detectar cuellos de botella operativos y oportunidades de mejora (productividades; mermas de tiempo; etc.)\nCrear y mantener Standard Operating Procedures (SOPs) para que estén vigentes en todos los nodos existentes.\nMantener el Know-How en operaciones con alta rotación de personal.\nCoordinar con diferentes equipos dentro de Paack (Transporte; Compras; Seguridad y Salud; Data) para garantizar la ocurrencia de cada proyecto de mejora.\nPromover una cultura de excelencia operativa, trabajo en equipo y mejora continua en toda la organización.\n\nColaboración diaria con el cliente\n\nDar visibilidad ante cambios o incidencias operativas.\nMantener un flujo de comunicación constante.\nReportar potenciales errores de sistema/configuraciones que puedan poner en riesgo la operativa.\nPromover una cultura Cliente \\<\\ Operador positiva, con espíritu de mejora continua y buena predisposición.\n\n¿A quién buscamos? ️‍️\n\nNo se trata solo del qué , sino del cómo . Lo importante es encontrar a la persona adecuada que esté dispuesta a unirse a una empresa dinámica y en constante evolución. Alguien con ganas de aprender y aportar nuevas ideas.\n\nAdemás de esto, valoramos muy positivamente:\n\nExperiencia previa en operaciones y/o proyectos logísticos/de almacén.\nExperiencia demostrada en proyectos de mejora continua detectando y cuantificando potenciales cuellos de botella u oportunidades de mejora.\nActitud resolutiva (hands-on) , mentalidad proactiva y capacidad para proponer soluciones factibles para luego iterar sobre ellas.\nCapacidad de gestión de clientes. Contar con criterio objetivo y ser capaz de analizar los problemas en conjunto.\nCapacidad de gestión de stakeholders , con habilidad para colaborar con diferentes equipos y niveles de la organización.\nCapacidad para trabajar en entornos de incertidumbre y con datos limitados.\nVives en la zona de Zaragoza .\n\nSe requiere disponibilidad para viajar una o dos semanas al mes en España o Portugal. No es necesario contar con transporte propio.\n\n¿Qué ofrecemos?\n\nContrato Indefinido\nFlexibilidad horaria .\nTrabajo en remoto flexible .\nPrograma de referenciado/a para nuestras vacantes abiertas: puedes ganar hasta 1.000 € .\nBuen ambiente de trabajo, donde conocerás a grandes profesionales del sector que te ayudarán a crecer profesionalmente.\nRetribución flexible con nuestro colaborador Coverflex en los conceptos siguientes:\n\nrestaurantes\n\ntransporte público\n\nguardería\n\nformación\n\nseguro de salud\n\nDe conformidad con el artículo 13 del Reglamento (UE) 679/2016, relativo a la protección de las personas físicas por lo que respecta al tratamiento de sus datos personales y a la libre circulación de los mismos, le informamos que el envío del presente formulario implica su autorización a favor de PAACK LOGISTICS IBERIA, S.L.U, y las empresas del grupo, para el tratamiento de sus datos de carácter personal, que quedaran incorporados en los sistemas de información titularidad de PAACK LOGISTICS IBERIA, S.L.U, con la finalidad de atender una petición de alta como candidato para la oferta de empleo ofrecida, para el envío de comunicaciones sobre el estado del proceso de la oferta de empleo, para el envío de encuestas de calidad sobre los procesos de selección y poder enviarle, en su caso, ofertas de empleo de su interés. Sus datos serán conservados por el periodo de un año. En cualquier momento, podrá ejercer los derechos de acceso, supresión, rectificación, oposición, portabilidad y limitación, comunicándolo por escrito a gdpr@paack.co . Puede obtener más información sobre el tratamiento de sus datos a través del siguiente enlace de Política de Privacidad.",
-   "posted": "2026-12-03",
-   "remote_flag": false,
-   "labels": [],
-   "score": 54,
-   "modality": "remoto",
-   "workplace": "remoto",
-   "signals": [
-    "+Stakeholders",
-    "+Encaja con perfil admin",
-    "+Sector tecnológico",
-    "-Componente IT",
-    "-Sector industrial / obra / ingeniería"
-   ],
-   "details": {
-    "requisitos": [
-     "Experiencia previa en operaciones y/o proyectos logísticos/de almacén.",
-     "Experiencia demostrada en proyectos de mejora continua detectando y cuantificando potenciales cuellos de botella u oportunidades de mejora.",
-     "Capacidad de gestión de stakeholders , con habilidad para colaborar con diferentes equipos y niveles de la organización.",
-     "formación"
-    ],
-    "ofrecen": [
-     "Contrato Indefinido",
-     "Flexibilidad horaria .",
-     "Trabajo en remoto flexible .",
-     "Programa de referenciado/a para nuestras vacantes abiertas: puedes ganar hasta 1.000 € .",
-     "Buen ambiente de trabajo, donde conocerás a grandes profesionales del sector que te ayudarán a crecer profesionalmente.",
-     "Retribución flexible con nuestro colaborador Coverflex en los conceptos siguientes:",
-     "restaurantes",
-     "transporte público",
-     "guardería",
-     "formación",
-     "seguro de salud",
-     "De conformidad con el artículo 13 del Reglamento (UE) 679/2016, relativo a la protección de las personas físicas por lo que respecta al tratamiento de sus datos personales y a la libre circulación de los mismos, le infor"
-    ],
-    "claves": {
-     "horario": "Flexibilidad horaria .",
-     "modalidad": "Trabajo en remoto flexible .",
-     "contrato": "Contrato Indefinido"
-    }
-   },
-   "ai_reason": "",
-   "queued_at": "2026-12-04T07:07:46+00:00"
-  }
- ]
+ "review_queue": []
 }
