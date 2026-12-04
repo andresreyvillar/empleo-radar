@@ -1,38 +1,21 @@
 {
  "reviews": {
-  "linkedin:4497851691": {
+  "indeed:9a52daee260eb95d": {
    "apta": false,
-   "encaje": 45,
-   "modalidad": "sin especificar",
-   "motivo": "El anuncio está en La Coruña (Galicia, fuera de Pontevedra), que solo vale en remoto o híbrido, y como no tiene descripción no indica la modalidad ni aclara si el perfil «IT» exige conocimientos técnicos, así que no se puede confirmar que cumpla los criterios.",
+   "encaje": 35,
+   "modalidad": "hibrido",
+   "motivo": "El puesto está en Zaragoza, fuera de Galicia, y el anuncio pide expresamente «Vives en la zona de Zaragoza», además de viajar una o dos semanas al mes; solo ofrece «trabajo en remoto flexible», no teletrabajo al 100 %.",
    "fortalezas": [
-    "Puesto junior, abierto a perfiles en transición hacia PM",
-    "Experiencia coordinando a muchas partes, plazos e incidencias en pedidos internacionales",
-    "Google Project Management Certificate y experiencia en proyectos de CRM con IT"
+    "Experiencia gestionando proveedores, transportistas e incidencias operativas con el cliente",
+    "Coordinación de muchas partes a la vez (gestión de stakeholders) y comunicación continua con clientes",
+    "Gestión documental y estandarización de procesos, aplicable a crear y mantener SOPs"
    ],
    "carencias": [
-    "No se sabe qué pide: el anuncio no tiene descripción",
-    "Posible exigencia de conocimientos técnicos de IT que no tiene",
-    "Experiencia en Jira/Scrum solo teórica"
+    "Exige residir en la zona de Zaragoza y viajar 1-2 semanas al mes",
+    "Experiencia en operaciones de almacén y mejora continua (análisis de cuellos de botella y productividad)",
+    "Coordinación en obra y cumplimiento de normas habilitantes para nuevos nodos logísticos"
    ],
-   "reviewed_at": "2026-12-03T08:31:00+01:00"
-  },
-  "linkedin:4496997164": {
-   "apta": false,
-   "encaje": 45,
-   "modalidad": "sin especificar",
-   "motivo": "El puesto está en «La Coruña», en Galicia pero fuera de Pontevedra, donde solo se aceptan remoto o híbrido, y como el anuncio no tiene descripción no se puede confirmar la modalidad ni comprobar los demás requisitos.",
-   "fortalezas": [
-    "Experiencia coordinando a muchas partes interesadas, plazos e incidencias de principio a fin",
-    "Google Project Management Certificate y conocimiento teórico de Scrum y Jira",
-    "Trabajo con IT en proyectos de mejora del CRM y gestión documental"
-   ],
-   "carencias": [
-    "Sin experiencia formal como Delivery Manager o PM en el sector tecnológico",
-    "Jira y Scrum solo a nivel teórico",
-    "Sin descripción: no se sabe si pide perfil técnico, años de experiencia o inglés avanzado"
-   ],
-   "reviewed_at": "2026-12-03T08:31:08+01:00"
+   "reviewed_at": "2026-12-04T08:08:34+01:00"
   }
  }
 }
