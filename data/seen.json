@@ -74385,17 +74385,17 @@
   }
  ],
  "last_run": {
-  "at": "2026-12-04T07:10:56+00:00",
+  "at": "2026-12-04T07:29:50+00:00",
   "stats": {
    "linkedin": {
-    "fetched": 49,
+    "fetched": 30,
     "candidates": 0,
     "accepted": 0,
     "discarded": 0,
     "queued": 0,
     "ai_rejected": 0,
     "errors": [
-     "rate limited during 'project manager' page 2"
+     "rate limited during 'project manager' page 0"
     ]
    },
    "indeed": {
