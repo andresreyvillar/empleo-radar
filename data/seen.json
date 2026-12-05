@@ -70111,10 +70111,10 @@
    "reason": "location:sin especificar-outside-allowed-area"
   },
   "linkedin:4496119455": {
-   "first_seen": "2026-12-04T20:15:43+00:00",
+   "first_seen": "2026-12-05T10:24:45+00:00",
    "title": "Project Manager Técnico/a - A Coruña",
-   "accepted": true,
-   "reason": ""
+   "accepted": false,
+   "reason": "ai:El anuncio no tiene descripción: es un puesto de 'Project Manager Técnico/a' en A Coruña, fuera de Pontevedra, y no dice si es remoto o híbrido, así que no cumple el criterio de ubicación; además, "
   },
   "linkedin:4498518469": {
    "first_seen": "2026-12-04T20:15:43+00:00",
@@ -74307,17 +74307,17 @@
   }
  ],
  "last_run": {
-  "at": "2026-12-05T10:24:01+00:00",
+  "at": "2026-12-05T10:25:28+00:00",
   "stats": {
    "linkedin": {
-    "fetched": 10,
+    "fetched": 0,
     "candidates": 0,
     "accepted": 0,
     "discarded": 0,
     "queued": 0,
     "ai_rejected": 0,
     "errors": [
-     "rate limited during 'project manager' page 1"
+     "rate limited during 'project manager' page 0"
     ]
    },
    "indeed": {
@@ -74345,34 +74345,8 @@
    "sent": 0,
    "pending": 0
   },
-  "review_pending": 1
+  "review_pending": 0
  },
  "pending_email": [],
- "review_queue": [
-  {
-   "id": "linkedin:4496119455",
-   "source": "linkedin",
-   "title": "Project Manager Técnico/a - A Coruña",
-   "company": "HMY",
-   "location": "La Coruña",
-   "url": "https://www.linkedin.com/jobs/view/4496119455",
-   "description": "",
-   "posted": "2026-12-04",
-   "remote_flag": true,
-   "labels": [],
-   "score": 50,
-   "modality": "galicia",
-   "workplace": "sin especificar",
-   "signals": [
-    "Sin descripción disponible"
-   ],
-   "details": {
-    "requisitos": [],
-    "ofrecen": [],
-    "claves": {}
-   },
-   "ai_reason": "",
-   "queued_at": "2026-12-04T20:15:43+00:00"
-  }
- ]
+ "review_queue": []
 }
