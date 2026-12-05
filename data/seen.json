@@ -70547,6 +70547,30 @@
    "title": "Técnico Informático (ITAM)",
    "accepted": false,
    "reason": "title"
+  },
+  "indeed:cc30e6171f605453": {
+   "first_seen": "2026-12-05T10:23:56+00:00",
+   "title": "Gestor/a comercial seguros (Media jornada)",
+   "accepted": false,
+   "reason": "title"
+  },
+  "indeed:cdaaff6bb899de03": {
+   "first_seen": "2026-12-05T10:23:56+00:00",
+   "title": "Controller Económico – Zona Centro (Madrid)",
+   "accepted": false,
+   "reason": "title"
+  },
+  "indeed:1cf847def332f215": {
+   "first_seen": "2026-12-05T10:23:56+00:00",
+   "title": "Accounting & Liquidity",
+   "accepted": false,
+   "reason": "title"
+  },
+  "indeed:32c5d92c566b9816": {
+   "first_seen": "2026-12-05T10:23:56+00:00",
+   "title": "Técnico de mantenimiento electromecánico",
+   "accepted": false,
+   "reason": "title"
   }
  },
  "matches": [
@@ -74283,22 +74307,22 @@
   }
  ],
  "last_run": {
-  "at": "2026-12-04T20:16:00+00:00",
+  "at": "2026-12-05T10:24:01+00:00",
   "stats": {
    "linkedin": {
-    "fetched": 38,
-    "candidates": 11,
+    "fetched": 10,
+    "candidates": 0,
     "accepted": 0,
     "discarded": 0,
-    "queued": 1,
+    "queued": 0,
     "ai_rejected": 0,
     "errors": [
      "rate limited during 'project manager' page 1"
     ]
    },
    "indeed": {
-    "fetched": 66,
-    "candidates": 1,
+    "fetched": 57,
+    "candidates": 0,
     "accepted": 0,
     "discarded": 0,
     "queued": 0,
@@ -74306,8 +74330,8 @@
     "errors": []
    },
    "tecnoempleo": {
-    "fetched": 94,
-    "candidates": 1,
+    "fetched": 80,
+    "candidates": 0,
     "accepted": 0,
     "discarded": 0,
     "queued": 0,
