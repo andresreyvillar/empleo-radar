@@ -1,21 +1,21 @@
 {
  "reviews": {
-  "indeed:9a52daee260eb95d": {
+  "linkedin:4496119455": {
    "apta": false,
-   "encaje": 35,
-   "modalidad": "hibrido",
-   "motivo": "El puesto está en Zaragoza, fuera de Galicia, y el anuncio pide expresamente «Vives en la zona de Zaragoza», además de viajar una o dos semanas al mes; solo ofrece «trabajo en remoto flexible», no teletrabajo al 100 %.",
+   "encaje": 15,
+   "modalidad": "sin especificar",
+   "motivo": "El anuncio no tiene descripción: es un puesto de 'Project Manager Técnico/a' en A Coruña, fuera de Pontevedra, y no dice si es remoto o híbrido, así que no cumple el criterio de ubicación; además, el título apunta a un perfil técnico.",
    "fortalezas": [
-    "Experiencia gestionando proveedores, transportistas e incidencias operativas con el cliente",
-    "Coordinación de muchas partes a la vez (gestión de stakeholders) y comunicación continua con clientes",
-    "Gestión documental y estandarización de procesos, aplicable a crear y mantener SOPs"
+    "Experiencia coordinando a proveedores, fábrica, transportistas y clientes",
+    "Gestión de plazos, incidencias y documentación en pedidos internacionales",
+    "Certificado Google Project Management"
    ],
    "carencias": [
-    "Exige residir en la zona de Zaragoza y viajar 1-2 semanas al mes",
-    "Experiencia en operaciones de almacén y mejora continua (análisis de cuellos de botella y productividad)",
-    "Coordinación en obra y cumplimiento de normas habilitantes para nuevos nodos logísticos"
+    "El título pide un perfil técnico (posible ingeniería o instalaciones)",
+    "No tiene experiencia previa como Project Manager",
+    "No consta que se pueda trabajar en remoto o en híbrido"
    ],
-   "reviewed_at": "2026-12-04T08:08:34+01:00"
+   "reviewed_at": "2026-12-05T11:24:22+01:00"
   }
  }
 }
