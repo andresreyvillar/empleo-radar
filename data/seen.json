@@ -69871,10 +69871,10 @@
    "reason": "location:sin especificar-outside-allowed-area"
   },
   "linkedin:4498522376": {
-   "first_seen": "2026-12-05T16:04:19+00:00",
+   "first_seen": "2026-12-06T07:08:39+00:00",
    "title": "IT Project Manager (Lugo)",
-   "accepted": true,
-   "reason": ""
+   "accepted": false,
+   "reason": "ai:La oferta 'IT Project Manager (Lugo)' no tiene descripción: no confirma que sea en remoto o híbrido, que es lo que se exige fuera de Pontevedra, y el título 'IT' hace pensar que pide un perfil técn"
   },
   "linkedin:4496105581": {
    "first_seen": "2026-12-05T16:04:19+00:00",
@@ -73596,11 +73596,11 @@
   }
  ],
  "last_run": {
-  "at": "2026-12-06T07:07:48+00:00",
+  "at": "2026-12-06T07:09:49+00:00",
   "stats": {
    "linkedin": {
     "fetched": 30,
-    "candidates": 3,
+    "candidates": 0,
     "accepted": 0,
     "discarded": 0,
     "queued": 0,
@@ -73634,34 +73634,8 @@
    "sent": 0,
    "pending": 0
   },
-  "review_pending": 1
+  "review_pending": 0
  },
  "pending_email": [],
- "review_queue": [
-  {
-   "id": "linkedin:4498522376",
-   "source": "linkedin",
-   "title": "IT Project Manager (Lugo)",
-   "company": "Robert Walters",
-   "location": "Lugo",
-   "url": "https://www.linkedin.com/jobs/view/4498522376",
-   "description": "",
-   "posted": "2026-12-04",
-   "remote_flag": false,
-   "labels": [],
-   "score": 50,
-   "modality": "galicia",
-   "workplace": "sin especificar",
-   "signals": [
-    "Sin descripción disponible"
-   ],
-   "details": {
-    "requisitos": [],
-    "ofrecen": [],
-    "claves": {}
-   },
-   "ai_reason": "",
-   "queued_at": "2026-12-05T16:04:19+00:00"
-  }
- ]
+ "review_queue": []
 }
