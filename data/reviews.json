@@ -1,21 +1,21 @@
 {
  "reviews": {
-  "linkedin:4496119455": {
+  "linkedin:4498522376": {
    "apta": false,
-   "encaje": 15,
+   "encaje": 30,
    "modalidad": "sin especificar",
-   "motivo": "El anuncio no tiene descripción: es un puesto de 'Project Manager Técnico/a' en A Coruña, fuera de Pontevedra, y no dice si es remoto o híbrido, así que no cumple el criterio de ubicación; además, el título apunta a un perfil técnico.",
+   "motivo": "La oferta 'IT Project Manager (Lugo)' no tiene descripción: no confirma que sea en remoto o híbrido, que es lo que se exige fuera de Pontevedra, y el título 'IT' hace pensar que pide un perfil técnico que no se puede descartar.",
    "fortalezas": [
-    "Experiencia coordinando a proveedores, fábrica, transportistas y clientes",
-    "Gestión de plazos, incidencias y documentación en pedidos internacionales",
-    "Certificado Google Project Management"
+    "Experiencia coordinando a muchas partes interesadas, proveedores, plazos e incidencias",
+    "Proyectos internos con IT (mejora del CRM, portales, gestión documental)",
+    "Google Project Management Certificate (2026)"
    ],
    "carencias": [
-    "El título pide un perfil técnico (posible ingeniería o instalaciones)",
-    "No tiene experiencia previa como Project Manager",
-    "No consta que se pueda trabajar en remoto o en híbrido"
+    "Un puesto de IT PM suele pedir conocimientos técnicos o experiencia previa en proyectos de IT",
+    "Sin experiencia formal como Project Manager",
+    "Jira y Scrum solo a nivel teórico"
    ],
-   "reviewed_at": "2026-12-05T11:24:22+01:00"
+   "reviewed_at": "2026-12-06T08:08:15+01:00"
   }
  }
 }
