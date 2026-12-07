@@ -1,21 +1,3 @@
 {
- "reviews": {
-  "linkedin:4498522376": {
-   "apta": false,
-   "encaje": 30,
-   "modalidad": "sin especificar",
-   "motivo": "La oferta 'IT Project Manager (Lugo)' no tiene descripción: no confirma que sea en remoto o híbrido, que es lo que se exige fuera de Pontevedra, y el título 'IT' hace pensar que pide un perfil técnico que no se puede descartar.",
-   "fortalezas": [
-    "Experiencia coordinando a muchas partes interesadas, proveedores, plazos e incidencias",
-    "Proyectos internos con IT (mejora del CRM, portales, gestión documental)",
-    "Google Project Management Certificate (2026)"
-   ],
-   "carencias": [
-    "Un puesto de IT PM suele pedir conocimientos técnicos o experiencia previa en proyectos de IT",
-    "Sin experiencia formal como Project Manager",
-    "Jira y Scrum solo a nivel teórico"
-   ],
-   "reviewed_at": "2026-12-06T08:08:15+01:00"
-  }
- }
+ "reviews": {}
 }
