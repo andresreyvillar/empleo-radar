@@ -1,3 +1,21 @@
 {
- "reviews": {}
+ "reviews": {
+  "indeed:770b6b94bb06efe0": {
+   "apta": false,
+   "encaje": 45,
+   "modalidad": "remoto",
+   "motivo": "Aunque el puesto es «100% remoto» y «sin necesidad de contar con conocimientos técnicos especializados», el anuncio dice que «es necesario que sea residente en Barcelona o alrededores», así que una candidata que vive en Pontevedra no puede optar a él.",
+   "fortalezas": [
+    "Coordinación de proveedores y de muchos interlocutores a la vez (fábrica, transportistas, bancos, aseguradoras, aduanas)",
+    "Gestión de incidencias, contratos, avales y documentación de principio a fin",
+    "Experiencia como usuaria de aplicaciones corporativas (SAP, Coupa, CRM, portales de cliente y proveedor) y proyectos de mejora con IT"
+   ],
+   "carencias": [
+    "Exige residir en Barcelona o alrededores",
+    "Experiencia específica en gestión de aplicaciones corporativas y servicios externalizados de RR. HH. (Workday, control horario)",
+    "Gestión de licencias de software y proveedores tecnológicos"
+   ],
+   "reviewed_at": "2026-12-08T08:12:07+01:00"
+  }
+ }
 }
