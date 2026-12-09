@@ -66395,6 +66395,12 @@
    "title": "Técnico/a informático/a  (25h semanales)",
    "accepted": false,
    "reason": "title"
+  },
+  "indeed:b4afce7192234c14": {
+   "first_seen": "2026-12-09T08:01:40+00:00",
+   "title": "EXPENDEDOR/A GASOLINERA. SANTIAGO DE COMPOSTELA. (INDEFINIDO).",
+   "accepted": false,
+   "reason": "title"
   }
  },
  "matches": [
@@ -69788,21 +69794,21 @@
   }
  ],
  "last_run": {
-  "at": "2026-12-09T07:59:45+00:00",
+  "at": "2026-12-09T08:01:41+00:00",
   "stats": {
    "linkedin": {
-    "fetched": 43,
-    "candidates": 2,
+    "fetched": 30,
+    "candidates": 0,
     "accepted": 0,
     "discarded": 0,
     "queued": 0,
     "ai_rejected": 0,
     "errors": [
-     "rate limited during 'gestor de proyectos' page 2"
+     "rate limited during 'project manager' page 0"
     ]
    },
    "indeed": {
-    "fetched": 10,
+    "fetched": 11,
     "candidates": 0,
     "accepted": 0,
     "discarded": 0,
