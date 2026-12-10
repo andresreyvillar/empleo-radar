@@ -65299,10 +65299,10 @@
    "reason": "title"
   },
   "linkedin:4499363963": {
-   "first_seen": "2026-12-09T22:00:06+00:00",
+   "first_seen": "2026-12-10T07:03:27+00:00",
    "title": "JEFE DE PROYECTO JUNIOR - TRANFERENCIA INDUSTRIAL DE UTILLAJES",
-   "accepted": true,
-   "reason": ""
+   "accepted": false,
+   "reason": "ai:Aunque está en Vigo y es junior, el título «Transferencia industrial de utillajes» en una ingeniería (Talentum Engineering Solutions) apunta a un puesto de ingeniería industrial, y el anuncio no tr"
   },
   "linkedin:4499383771": {
    "first_seen": "2026-12-09T22:00:06+00:00",
@@ -69134,20 +69134,70 @@
    "ai_reason": "El anuncio «Project Manager de Marketing» está en «Galicia / Galiza» y no trae descripción, así que no incumple ningún criterio obligatorio, pero hay que comprobar la modalidad, la provincia, el idioma y los requisitos técnicos antes de inscribirse.",
    "fingerprint": "project manager de marketing|startups.st 🐦🔥",
    "notified_at": "2026-12-02T07:50:51+00:00"
+  },
+  {
+   "id": "tecnoempleo:rf-e88f10bba227330c8c42",
+   "source": "tecnoempleo",
+   "title": "Project Manager Disaster Recovery Plan (DRP)",
+   "company": "Grupo NS",
+   "location": "100% En remoto",
+   "url": "https://www.tecnoempleo.com/project-manager-disaster-recovery-plan-drp-grupo-n/project-manager/rf-e88f10bba227330c8c42",
+   "description": "Desde Grupo Ns estamos seleccionando un perfil con experiencia como Project Manager que haya trabajado en programas/proyectos de IT, preferiblemente en continuidad de\n\nnegocio, disaster recovery, resiliencia o infraestructura para liderar el programa global de Disaster Recovery Plan (DRP), alineado con los escenarios del Business\n\nContinuity Plan (BCP).\n\nRESPONSABILIDADES PRINCIPALES\n\nPlanificar y",
+   "posted": "2026-12-09",
+   "remote_flag": false,
+   "labels": [
+    "remoto"
+   ],
+   "score": 35,
+   "modality": "remoto",
+   "workplace": "remoto",
+   "signals": [
+    "+Coordinación de muchas partes a la vez (clientes, proveedores, bancos, aseguradoras), equivalente a sponsor, equipos y proveedores",
+    "+Seguimiento de plazos, incidencias y escalados, y preparación de documentación y reporting",
+    "+Google Project Management Certificate y proyectos internos con IT (CRM, gestión documental)",
+    "-4-5 años como PM en proyectos de IT (no tiene experiencia formal como PM)",
+    "-Conocimientos básicos de infraestructura IT (servidores, redes, cloud, backup) y del ciclo de desarrollo",
+    "-Conocimiento de continuidad de negocio y disaster recovery (ISO 22301, ISO/IEC 27031)"
+   ],
+   "details": {
+    "requisitos": [
+     "Desde Grupo Ns estamos seleccionando un perfil con experiencia como Project Manager que haya trabajado en programas/proyectos de IT, preferiblemente en continuidad de",
+     "Experiencia de al menos 4-5 años como Project Manager en programas/proyectos de IT, preferiblemente en continuidad de negocio, disaster recovery, resiliencia o infraestructura.",
+     "Conocimiento transversal, al menos básico, de infraestructura IT (servidores, redes, cloud, backup) y de aplicaciones IT (ciclo de desarrollo y soporte), suficiente para entender las dependencias y dialogar con los equip",
+     "Conocimiento general de marcos de referencia como ISO 22301 o ISO/IEC 27031. No se requiere un perfil técnico especialista.",
+     "Experiencia en entornos multinacionales, con varios stakeholders y proveedores externos.",
+     "Experiencia: 3-5 años"
+    ],
+    "ofrecen": [
+     "Se trata de un proyecto100% remoto, pero podría ser interesante que los perfiles tuvieran la posibilidad de verse en las oficinas de DXC en Sant Cugat.",
+     "Tipo de Contrato: Indefinido",
+     "Salario: 45000 € - 54000 € Bruto/año"
+    ],
+    "claves": {
+     "salario": "Salario: 45000 € - 54000 € Bruto/año",
+     "modalidad": "Se trata de un proyecto100% remoto, pero podría ser interesante que los perfiles tuvieran la posibilidad de verse en las oficinas de DXC en Sant Cugat.",
+     "experiencia": "Experiencia de al menos 4-5 años como Project Manager en programas/proyectos de IT, preferiblemente en continuidad de negocio, disaster recovery, resiliencia o infraestructura.",
+     "contrato": "Tipo de Contrato: Indefinido",
+     "etiqueta": "remoto"
+    }
+   },
+   "ai_reason": "Cumple los criterios obligatorios: es «100% remoto» (ver la oficina de Sant Cugat es solo opcional), no pide inglés y aclara que «No se requiere un perfil técnico especialista». Aun así, el encaje es bajo porque exige «al menos 4-5 años como Project Manager en programas/proyectos de IT», además de conocimientos de infraestructura IT y de las normas ISO 22301/27031.",
+   "fingerprint": "project manager disaster recovery plan (drp)|ns",
+   "notified_at": "2026-12-10T07:03:27+00:00"
   }
  ],
  "last_run": {
-  "at": "2026-12-10T07:02:05+00:00",
+  "at": "2026-12-10T07:05:13+00:00",
   "stats": {
    "linkedin": {
-    "fetched": 30,
-    "candidates": 2,
+    "fetched": 49,
+    "candidates": 0,
     "accepted": 0,
     "discarded": 0,
     "queued": 0,
     "ai_rejected": 0,
     "errors": [
-     "rate limited during 'project manager' page 0"
+     "rate limited during 'project manager' page 2"
     ]
    },
    "indeed": {
@@ -69175,85 +69225,8 @@
    "sent": 0,
    "pending": 0
   },
-  "review_pending": 2
+  "review_pending": 0
  },
  "pending_email": [],
- "review_queue": [
-  {
-   "id": "linkedin:4499363963",
-   "source": "linkedin",
-   "title": "JEFE DE PROYECTO JUNIOR - TRANFERENCIA INDUSTRIAL DE UTILLAJES",
-   "company": "Talentum Engineering Solutions",
-   "location": "Vigo",
-   "url": "https://www.linkedin.com/jobs/view/4499363963",
-   "description": "",
-   "posted": "2026-12-09",
-   "remote_flag": false,
-   "labels": [],
-   "score": 52,
-   "modality": "galicia",
-   "workplace": "sin especificar",
-   "signals": [
-    "+Junior / sin experiencia previa",
-    "-Sector industrial / obra / ingeniería",
-    "Sin descripción disponible"
-   ],
-   "details": {
-    "requisitos": [],
-    "ofrecen": [],
-    "claves": {}
-   },
-   "ai_reason": "",
-   "queued_at": "2026-12-09T22:00:06+00:00"
-  },
-  {
-   "id": "tecnoempleo:rf-e88f10bba227330c8c42",
-   "source": "tecnoempleo",
-   "title": "Project Manager Disaster Recovery Plan (DRP)",
-   "company": "Grupo NS",
-   "location": "100% En remoto",
-   "url": "https://www.tecnoempleo.com/project-manager-disaster-recovery-plan-drp-grupo-n/project-manager/rf-e88f10bba227330c8c42",
-   "description": "Desde Grupo Ns estamos seleccionando un perfil con experiencia como Project Manager que haya trabajado en programas/proyectos de IT, preferiblemente en continuidad de\n\nnegocio, disaster recovery, resiliencia o infraestructura para liderar el programa global de Disaster Recovery Plan (DRP), alineado con los escenarios del Business\n\nContinuity Plan (BCP).\n\nRESPONSABILIDADES PRINCIPALES\n\nPlanificar y gestionar el programa por escenarios y fases, alineado con los plazos del BCP.\n\nCoordinar los equipos de trabajo: aplicaciones y soluciones críticas, y sus dependencias.\n\nSer el interlocutor con el sponsor, el equipo de BCP, los Resilience Champions, los responsables de aplicación, IT Infraestructura y los proveedores.\n\nHacer seguimiento del avance, los riesgos y los bloqueos, y escalarlos cuando sea necesario.\n\nPreparar el reporting periódico para la dirección y los comités de seguimiento.\n\nAsegurar la calidad y la aprobación de los entregables: evaluaciones, DRPs, análisis de gaps y planes de emediación.\n\nGestionar alcance, plazos y recursos, y proponer ajustes cuando el plan lo requiera.\n\nExperiencia de al menos 4-5 años como Project Manager en programas/proyectos de IT, preferiblemente en continuidad de negocio, disaster recovery, resiliencia o infraestructura.\n\nConocimiento transversal, al menos básico, de infraestructura IT (servidores, redes, cloud, backup) y de aplicaciones IT (ciclo de desarrollo y soporte), suficiente para entender las dependencias y dialogar con los equipos técnicos.\n\nConocimiento general de marcos de referencia como ISO 22301 o ISO/IEC 27031. No se requiere un perfil técnico especialista.\n\nExperiencia en entornos multinacionales, con varios stakeholders y proveedores externos.\n\nSe trata de un proyecto100% remoto, pero podría ser interesante que los perfiles tuvieran la posibilidad de verse en las oficinas de DXC en Sant Cugat.\nTecnologías: Project Manager,\nTipo de Contrato: Indefinido\nSalario: 45000 € - 54000 € Bruto/año\nExperiencia: 3-5 años\nFunciones: Jefe de Proyecto - Técnico de Sistemas\nFormación mínima: FP2/Grado Superior\nDescubre más: https://www.tecnoempleo.com/project-manager-disaster-recovery-plan-drp-grupo-n/project-manager/rf-e88f10bba227330c8c42",
-   "posted": "2026-12-09",
-   "remote_flag": false,
-   "labels": [
-    "remoto"
-   ],
-   "score": 54,
-   "modality": "remoto",
-   "workplace": "remoto",
-   "signals": [
-    "+Stakeholders",
-    "+Encaja con perfil admin",
-    "+Gestión operativa",
-    "+Sector tecnológico",
-    "-Pide 5+ años",
-    "-Componente IT"
-   ],
-   "details": {
-    "requisitos": [
-     "Desde Grupo Ns estamos seleccionando un perfil con experiencia como Project Manager que haya trabajado en programas/proyectos de IT, preferiblemente en continuidad de",
-     "Experiencia de al menos 4-5 años como Project Manager en programas/proyectos de IT, preferiblemente en continuidad de negocio, disaster recovery, resiliencia o infraestructura.",
-     "Conocimiento transversal, al menos básico, de infraestructura IT (servidores, redes, cloud, backup) y de aplicaciones IT (ciclo de desarrollo y soporte), suficiente para entender las dependencias y dialogar con los equip",
-     "Conocimiento general de marcos de referencia como ISO 22301 o ISO/IEC 27031. No se requiere un perfil técnico especialista.",
-     "Experiencia en entornos multinacionales, con varios stakeholders y proveedores externos.",
-     "Experiencia: 3-5 años"
-    ],
-    "ofrecen": [
-     "Se trata de un proyecto100% remoto, pero podría ser interesante que los perfiles tuvieran la posibilidad de verse en las oficinas de DXC en Sant Cugat.",
-     "Tipo de Contrato: Indefinido",
-     "Salario: 45000 € - 54000 € Bruto/año"
-    ],
-    "claves": {
-     "salario": "Salario: 45000 € - 54000 € Bruto/año",
-     "modalidad": "Se trata de un proyecto100% remoto, pero podría ser interesante que los perfiles tuvieran la posibilidad de verse en las oficinas de DXC en Sant Cugat.",
-     "experiencia": "Experiencia de al menos 4-5 años como Project Manager en programas/proyectos de IT, preferiblemente en continuidad de negocio, disaster recovery, resiliencia o infraestructura.",
-     "contrato": "Tipo de Contrato: Indefinido",
-     "etiqueta": "remoto"
-    }
-   },
-   "ai_reason": "",
-   "queued_at": "2026-12-09T22:00:18+00:00"
-  }
- ]
+ "review_queue": []
 }
