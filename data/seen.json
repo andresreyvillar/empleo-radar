@@ -65789,6 +65789,60 @@
    "title": "Consultor/a Electrónica de potencia",
    "accepted": false,
    "reason": "title"
+  },
+  "linkedin:4499655237": {
+   "first_seen": "2026-12-10T07:01:51+00:00",
+   "title": "Project Manager",
+   "accepted": false,
+   "reason": "location:sin especificar-outside-allowed-area"
+  },
+  "linkedin:4498335121": {
+   "first_seen": "2026-12-10T07:01:51+00:00",
+   "title": "Project Manager - MERCEDES-BENZ",
+   "accepted": false,
+   "reason": "location:sin especificar-outside-allowed-area"
+  },
+  "linkedin:4499617338": {
+   "first_seen": "2026-12-10T07:01:51+00:00",
+   "title": "Project Manager de Zona – PMO Infraestructuras, Teletrabajo total",
+   "accepted": false,
+   "reason": "title"
+  },
+  "indeed:38c1d1e7db4ec6f8": {
+   "first_seen": "2026-12-10T07:01:59+00:00",
+   "title": "Oficial de segunda estructuras metálicas",
+   "accepted": false,
+   "reason": "title"
+  },
+  "indeed:e43700faa23e0f5f": {
+   "first_seen": "2026-12-10T07:01:59+00:00",
+   "title": "DIRECTOR/A DE OBRAS IBERIA",
+   "accepted": false,
+   "reason": "title"
+  },
+  "indeed:e9e33734af25c031": {
+   "first_seen": "2026-12-10T07:01:59+00:00",
+   "title": "Data Scientist",
+   "accepted": false,
+   "reason": "title"
+  },
+  "indeed:b8a8a78619b1e246": {
+   "first_seen": "2026-12-10T07:01:59+00:00",
+   "title": "MECHATRONIC TECHNICIAN",
+   "accepted": false,
+   "reason": "title"
+  },
+  "indeed:c012d70a2a32b985": {
+   "first_seen": "2026-12-10T07:01:59+00:00",
+   "title": "IAM Security Engineer",
+   "accepted": false,
+   "reason": "title"
+  },
+  "indeed:d766e85dfc798e05": {
+   "first_seen": "2026-12-10T07:01:59+00:00",
+   "title": "Técnico/a de investigación junior para el desarrollo de materiales cementicios con compuestos grafénicos",
+   "accepted": false,
+   "reason": "title"
   }
  },
  "matches": [
@@ -69083,22 +69137,22 @@
   }
  ],
  "last_run": {
-  "at": "2026-12-09T22:00:18+00:00",
+  "at": "2026-12-10T07:02:05+00:00",
   "stats": {
    "linkedin": {
-    "fetched": 49,
-    "candidates": 15,
+    "fetched": 30,
+    "candidates": 2,
     "accepted": 0,
     "discarded": 0,
-    "queued": 1,
+    "queued": 0,
     "ai_rejected": 0,
     "errors": [
-     "rate limited during 'project manager' page 2"
+     "rate limited during 'project manager' page 0"
     ]
    },
    "indeed": {
-    "fetched": 38,
-    "candidates": 1,
+    "fetched": 43,
+    "candidates": 0,
     "accepted": 0,
     "discarded": 0,
     "queued": 0,
@@ -69106,11 +69160,11 @@
     "errors": []
    },
    "tecnoempleo": {
-    "fetched": 48,
-    "candidates": 1,
+    "fetched": 44,
+    "candidates": 0,
     "accepted": 0,
     "discarded": 0,
-    "queued": 1,
+    "queued": 0,
     "ai_rejected": 0,
     "errors": []
    }
