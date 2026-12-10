@@ -1,1115 +1,5 @@
 {
  "seen": {
-  "linkedin:4465820550": {
-   "first_seen": "2026-09-11T09:37:14+00:00",
-   "title": "IT Project Manager",
-   "accepted": false,
-   "reason": "location:hibrido-outside-allowed-area"
-  },
-  "linkedin:4446861092": {
-   "first_seen": "2026-09-11T09:37:16+00:00",
-   "title": "Project Manager (Space Sector)",
-   "accepted": false,
-   "reason": "text:excluded:proficient in english"
-  },
-  "linkedin:4465805698": {
-   "first_seen": "2026-09-11T09:37:17+00:00",
-   "title": "Project Manager",
-   "accepted": false,
-   "reason": "location:hibrido-outside-allowed-area"
-  },
-  "linkedin:4465834819": {
-   "first_seen": "2026-09-11T09:37:19+00:00",
-   "title": "Senior IT Project Manager Laboratory Applications",
-   "accepted": false,
-   "reason": "location:sin especificar-outside-allowed-area"
-  },
-  "linkedin:4463953513": {
-   "first_seen": "2026-09-11T09:37:21+00:00",
-   "title": "High-Altitude Pseudo Satellites - Project Manager",
-   "accepted": false,
-   "reason": "text:excluded:english (c1"
-  },
-  "linkedin:4466052584": {
-   "first_seen": "2026-09-11T09:37:22+00:00",
-   "title": "Project Manager",
-   "accepted": false,
-   "reason": "location:sin especificar-outside-allowed-area"
-  },
-  "linkedin:4465816695": {
-   "first_seen": "2026-09-11T09:37:24+00:00",
-   "title": "Project Manager",
-   "accepted": true,
-   "reason": ""
-  },
-  "linkedin:4463943649": {
-   "first_seen": "2026-09-11T09:37:24+00:00",
-   "title": "Project Manager – Edificación",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4446799113": {
-   "first_seen": "2026-09-11T09:37:26+00:00",
-   "title": "Senior Clinical Project Manager (Renal, Obesity, MASH) - Global Study Leadership",
-   "accepted": false,
-   "reason": "location:sin especificar-outside-allowed-area"
-  },
-  "linkedin:4463955630": {
-   "first_seen": "2026-09-11T09:37:28+00:00",
-   "title": "Project Manager (promotora en IBIZA)",
-   "accepted": false,
-   "reason": "location:presencial-outside-allowed-area"
-  },
-  "linkedin:4466050782": {
-   "first_seen": "2026-09-11T09:37:29+00:00",
-   "title": "Project Manager",
-   "accepted": false,
-   "reason": "degree:titulacion en ingenier"
-  },
-  "linkedin:4463958295": {
-   "first_seen": "2026-09-11T09:37:29+00:00",
-   "title": "Jefe/a de Obra - Arquitecto/a Técnico/a | A Coruña",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4439029147": {
-   "first_seen": "2026-09-11T09:37:29+00:00",
-   "title": "Especialista en Gestión de Obra e Implantación de ERP | Ourense/Santiago de Compostela",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4463926131": {
-   "first_seen": "2026-09-11T09:37:29+00:00",
-   "title": "Ingeniero/a de Mejora Continua (Ourense)",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4466048790": {
-   "first_seen": "2026-09-11T09:37:29+00:00",
-   "title": "Técnico/a de Oficina Técnica – Obra Civil / Carreteras | Lugo",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4463967037": {
-   "first_seen": "2026-09-11T09:37:31+00:00",
-   "title": "Senior Project Manager",
-   "accepted": false,
-   "reason": "text:excluded:english: fluent"
-  },
-  "linkedin:4465816831": {
-   "first_seen": "2026-09-11T09:37:31+00:00",
-   "title": "SAP PM Project Manager",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4463477991": {
-   "first_seen": "2026-09-11T09:37:33+00:00",
-   "title": "Project Manager IT | Medios de Pago (3 años experiencia en proyectos tecnológicos)",
-   "accepted": false,
-   "reason": "location:hibrido-outside-allowed-area"
-  },
-  "linkedin:4463948956": {
-   "first_seen": "2026-09-11T09:37:33+00:00",
-   "title": "Senior Media Analyst (Project Management)",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4466062165": {
-   "first_seen": "2026-09-11T09:37:33+00:00",
-   "title": "PMO Engineering Service Contracts Coordinator",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4466054184": {
-   "first_seen": "2026-09-11T09:37:33+00:00",
-   "title": "Project Management Office",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4464587745": {
-   "first_seen": "2026-09-11T09:37:33+00:00",
-   "title": "Specialist Project Management Office",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4466044638": {
-   "first_seen": "2026-09-11T09:37:34+00:00",
-   "title": "Senior IT Project Manager / PMO Lead (ERP & Procesos Corporativos)",
-   "accepted": false,
-   "reason": "location:hibrido-outside-allowed-area"
-  },
-  "linkedin:4465049420": {
-   "first_seen": "2026-09-11T09:37:34+00:00",
-   "title": "Collections Performance & Projects Specialist",
-   "accepted": false,
-   "reason": "title"
-  },
-  "indeed:99fc481362a24712": {
-   "first_seen": "2026-09-11T09:37:42+00:00",
-   "title": "Social Performance Mananger",
-   "accepted": false,
-   "reason": "title"
-  },
-  "indeed:e9a4bc8059eb5b77": {
-   "first_seen": "2026-09-11T09:37:42+00:00",
-   "title": "Adminsitrativo/a de obra",
-   "accepted": false,
-   "reason": "title"
-  },
-  "indeed:ff2e0e107259b373": {
-   "first_seen": "2026-09-11T09:37:42+00:00",
-   "title": "Senior Manager Hiperautomatizacion",
-   "accepted": false,
-   "reason": "title"
-  },
-  "indeed:1cb93cc8bb7b9664": {
-   "first_seen": "2026-09-11T09:37:42+00:00",
-   "title": "Key Account Manager Retail – Calconut",
-   "accepted": false,
-   "reason": "title"
-  },
-  "indeed:e8afe38c6cd637b9": {
-   "first_seen": "2026-09-11T09:37:42+00:00",
-   "title": "Operador/a Técnico/a Eléctrico – Soporte N1 (Infrastructure Operator)",
-   "accepted": false,
-   "reason": "title"
-  },
-  "indeed:01bb9cac8772ee21": {
-   "first_seen": "2026-09-11T09:37:42+00:00",
-   "title": "Product Owner Marketing & Sales",
-   "accepted": false,
-   "reason": "title"
-  },
-  "indeed:d343469469b099e4": {
-   "first_seen": "2026-09-11T09:37:42+00:00",
-   "title": "AZURE PLATFORM ENGINEER (+ Portugués)",
-   "accepted": false,
-   "reason": "title"
-  },
-  "indeed:3f305caeb6423fa8": {
-   "first_seen": "2026-09-11T09:37:42+00:00",
-   "title": "Python + Databricks Developer",
-   "accepted": false,
-   "reason": "title"
-  },
-  "indeed:a3b99b2797999012": {
-   "first_seen": "2026-09-11T09:37:42+00:00",
-   "title": "Responsable de Comunicaciones",
-   "accepted": false,
-   "reason": "title"
-  },
-  "indeed:bbbe6292b17c69a9": {
-   "first_seen": "2026-09-11T09:37:42+00:00",
-   "title": "Coordinador/a de Proyectos Internacionales",
-   "accepted": false,
-   "reason": "title"
-  },
-  "tecnoempleo:rf-b8fb1204621d336f9f41": {
-   "first_seen": "2026-09-11T09:37:48+00:00",
-   "title": "Backend Engineers NODE.js con INGLÉS",
-   "accepted": false,
-   "reason": "title"
-  },
-  "tecnoempleo:rf-df481544e243137def43": {
-   "first_seen": "2026-09-11T09:37:48+00:00",
-   "title": "Product Owner - Security Experience",
-   "accepted": false,
-   "reason": "title"
-  },
-  "tecnoempleo:rf-49a010c7620333c2ec45": {
-   "first_seen": "2026-09-11T09:37:48+00:00",
-   "title": "Desarrollador Front Senior - Cells",
-   "accepted": false,
-   "reason": "title"
-  },
-  "tecnoempleo:rf-ac441fd9a26623746647": {
-   "first_seen": "2026-09-11T09:37:48+00:00",
-   "title": "Prácticas en Enterprise Risk Analytics",
-   "accepted": false,
-   "reason": "title"
-  },
-  "tecnoempleo:rf-dd1218752245f3f4af4c": {
-   "first_seen": "2026-09-11T09:37:48+00:00",
-   "title": "Microsoft Dynamics/ Power Platform developer",
-   "accepted": false,
-   "reason": "title"
-  },
-  "tecnoempleo:rf-823d1038d206539dd64b": {
-   "first_seen": "2026-09-11T09:37:48+00:00",
-   "title": "Becario A&A CABA (Enero)",
-   "accepted": false,
-   "reason": "title"
-  },
-  "tecnoempleo:rf-5cc11ab4e24693d43748": {
-   "first_seen": "2026-09-11T09:37:48+00:00",
-   "title": "Salesforce Marketing Cloud Developer",
-   "accepted": false,
-   "reason": "title"
-  },
-  "tecnoempleo:rf-ef4c1a17324813699146": {
-   "first_seen": "2026-09-11T09:37:48+00:00",
-   "title": "Profesional Java",
-   "accepted": false,
-   "reason": "title"
-  },
-  "tecnoempleo:rf-e1991346e25cd34cd143": {
-   "first_seen": "2026-09-11T09:37:48+00:00",
-   "title": "SAP Analytics Consultant",
-   "accepted": false,
-   "reason": "title"
-  },
-  "tecnoempleo:rf-ed9810c6c2b2b3c6334f": {
-   "first_seen": "2026-09-11T09:37:48+00:00",
-   "title": "PKI Engineer",
-   "accepted": false,
-   "reason": "title"
-  },
-  "tecnoempleo:rf-98631c37d29d93b9ba42": {
-   "first_seen": "2026-09-11T09:37:48+00:00",
-   "title": "SAP BPC Consultant",
-   "accepted": false,
-   "reason": "title"
-  },
-  "tecnoempleo:rf-cdd810cda21b73571047": {
-   "first_seen": "2026-09-11T09:37:48+00:00",
-   "title": "Cloud Security Consultant - AWS",
-   "accepted": false,
-   "reason": "title"
-  },
-  "tecnoempleo:rf-7f2b1a07a2c1239a9e41": {
-   "first_seen": "2026-09-11T09:37:48+00:00",
-   "title": "UiPath Developer",
-   "accepted": false,
-   "reason": "title"
-  },
-  "tecnoempleo:rf-590d1350a29ba30a9849": {
-   "first_seen": "2026-09-11T09:37:48+00:00",
-   "title": "Full Stack Java/React",
-   "accepted": false,
-   "reason": "title"
-  },
-  "tecnoempleo:rf-6ee61b22022b03762246": {
-   "first_seen": "2026-09-11T09:37:48+00:00",
-   "title": "Manager Transformación Digital y Procesos",
-   "accepted": false,
-   "reason": "title"
-  },
-  "tecnoempleo:rf-a9691748f25713602449": {
-   "first_seen": "2026-09-11T09:37:48+00:00",
-   "title": "Operador/a de Sistemas y Aplicaciones",
-   "accepted": false,
-   "reason": "title"
-  },
-  "tecnoempleo:rf-4ef81dcbc250c3f5ea47": {
-   "first_seen": "2026-09-11T09:37:48+00:00",
-   "title": "Tecnico Ciberseguridad Jr. PRISMA CLOUD",
-   "accepted": false,
-   "reason": "title"
-  },
-  "tecnoempleo:rf-6660173bc29b83d7bd44": {
-   "first_seen": "2026-09-11T09:37:48+00:00",
-   "title": "QA Automation",
-   "accepted": false,
-   "reason": "title"
-  },
-  "tecnoempleo:rf-1ec01d41123763488d45": {
-   "first_seen": "2026-09-11T09:37:48+00:00",
-   "title": "Data LLMS",
-   "accepted": false,
-   "reason": "title"
-  },
-  "tecnoempleo:rf-842f127e02092365074c": {
-   "first_seen": "2026-09-11T09:37:48+00:00",
-   "title": "Defensive Security Engineer",
-   "accepted": false,
-   "reason": "title"
-  },
-  "tecnoempleo:rf-7e4919fce215f39cc64a": {
-   "first_seen": "2026-09-11T09:37:48+00:00",
-   "title": "Ingeniero/a de Mejora Continua",
-   "accepted": false,
-   "reason": "title"
-  },
-  "tecnoempleo:rf-26e21870820a73a1de40": {
-   "first_seen": "2026-09-11T09:37:48+00:00",
-   "title": "TPRM Expert + ingles (Remoto)",
-   "accepted": false,
-   "reason": "title"
-  },
-  "tecnoempleo:rf-27bc13bc724d332dec4a": {
-   "first_seen": "2026-09-11T09:37:48+00:00",
-   "title": "Ingeniero de Producción (h/m)",
-   "accepted": false,
-   "reason": "title"
-  },
-  "tecnoempleo:rf-a8a215db727c5302344c": {
-   "first_seen": "2026-09-11T09:37:48+00:00",
-   "title": "Director/a Técnico",
-   "accepted": false,
-   "reason": "title"
-  },
-  "tecnoempleo:rf-984e135752ab730ae041": {
-   "first_seen": "2026-09-11T09:37:48+00:00",
-   "title": "Arquitecto .NET",
-   "accepted": false,
-   "reason": "title"
-  },
-  "tecnoempleo:rf-33af1e2eb211b3e6b24a": {
-   "first_seen": "2026-09-11T09:37:48+00:00",
-   "title": "Consultor/a Senior Dynamics 365",
-   "accepted": false,
-   "reason": "title"
-  },
-  "tecnoempleo:rf-5e321e86e204e3a54444": {
-   "first_seen": "2026-09-11T09:37:48+00:00",
-   "title": "Artificial Intelligence Engineer",
-   "accepted": false,
-   "reason": "title"
-  },
-  "tecnoempleo:rf-7f0d1f9d1285f3208341": {
-   "first_seen": "2026-09-11T09:37:48+00:00",
-   "title": "Backend Engineer",
-   "accepted": false,
-   "reason": "title"
-  },
-  "tecnoempleo:rf-e622185ad27733ff0d41": {
-   "first_seen": "2026-09-11T09:37:48+00:00",
-   "title": "Consultor Cyber/IGA (Gobierno Identidades)",
-   "accepted": false,
-   "reason": "title"
-  },
-  "tecnoempleo:rf-c6171795820d63404d4c": {
-   "first_seen": "2026-09-11T09:37:48+00:00",
-   "title": "Arquitecto/Consultor 3DEXPERIENCE Cloud",
-   "accepted": false,
-   "reason": "title"
-  },
-  "tecnoempleo:rf-c4f7146ad2f5430e0143": {
-   "first_seen": "2026-09-11T09:37:48+00:00",
-   "title": "Analista/Desarrollador Amazon Connect",
-   "accepted": false,
-   "reason": "title"
-  },
-  "tecnoempleo:rf-55cc1dabe22063dd6548": {
-   "first_seen": "2026-09-11T09:37:48+00:00",
-   "title": "Backend Developer Senior",
-   "accepted": false,
-   "reason": "title"
-  },
-  "tecnoempleo:rf-70e5183a325073175449": {
-   "first_seen": "2026-09-11T09:37:48+00:00",
-   "title": "BPM Specialist",
-   "accepted": false,
-   "reason": "title"
-  },
-  "tecnoempleo:rf-22321fa662aa23e8ab49": {
-   "first_seen": "2026-09-11T09:37:48+00:00",
-   "title": "Back-End Software Engineer",
-   "accepted": false,
-   "reason": "title"
-  },
-  "tecnoempleo:rf-a4a51c4b62f193f1fa4d": {
-   "first_seen": "2026-09-11T09:37:48+00:00",
-   "title": "AI Solutions Architect & Delivery Lead",
-   "accepted": false,
-   "reason": "title"
-  },
-  "tecnoempleo:rf-c54d1c0fd2d9d37bd244": {
-   "first_seen": "2026-09-11T09:37:48+00:00",
-   "title": "IA Developer",
-   "accepted": false,
-   "reason": "title"
-  },
-  "tecnoempleo:rf-c287159cb2e013d40c46": {
-   "first_seen": "2026-09-11T09:37:48+00:00",
-   "title": "IT Business Analyst",
-   "accepted": false,
-   "reason": "title"
-  },
-  "tecnoempleo:rf-b6ba16be6261932b3f4a": {
-   "first_seen": "2026-09-11T09:37:48+00:00",
-   "title": "Vulnerability Management Engineer",
-   "accepted": false,
-   "reason": "title"
-  },
-  "tecnoempleo:rf-c19c1deb024c23d86540": {
-   "first_seen": "2026-09-11T09:37:48+00:00",
-   "title": "QA Automation Engineer",
-   "accepted": false,
-   "reason": "title"
-  },
-  "tecnoempleo:rf-c3e9138b12e883f7ed4b": {
-   "first_seen": "2026-09-11T09:37:48+00:00",
-   "title": "Consultor/a Junior SAP Logistica",
-   "accepted": false,
-   "reason": "title"
-  },
-  "tecnoempleo:rf-99051a3702302387d141": {
-   "first_seen": "2026-09-11T09:37:48+00:00",
-   "title": "Backend Developer ( Java + Python) 100%",
-   "accepted": false,
-   "reason": "title"
-  },
-  "tecnoempleo:rf-43a817fa52aab3a58e44": {
-   "first_seen": "2026-09-11T09:37:48+00:00",
-   "title": "AWS",
-   "accepted": false,
-   "reason": "title"
-  },
-  "tecnoempleo:rf-15191b16d24f73812d47": {
-   "first_seen": "2026-09-11T09:37:48+00:00",
-   "title": "Android Lead Engineer",
-   "accepted": false,
-   "reason": "title"
-  },
-  "tecnoempleo:rf-bad3107bf2fda3fe7245": {
-   "first_seen": "2026-09-11T09:37:48+00:00",
-   "title": "AI Engineer",
-   "accepted": false,
-   "reason": "title"
-  },
-  "tecnoempleo:rf-0995162302e963f21449": {
-   "first_seen": "2026-09-11T09:37:48+00:00",
-   "title": "Agentic Customer Success Manager",
-   "accepted": false,
-   "reason": "title"
-  },
-  "tecnoempleo:rf-906c1bb2422dd3d21b49": {
-   "first_seen": "2026-09-11T09:37:48+00:00",
-   "title": "Administrador/a Sistemas Windows",
-   "accepted": false,
-   "reason": "title"
-  },
-  "tecnoempleo:rf-6f361f00b2be13511b46": {
-   "first_seen": "2026-09-11T09:37:48+00:00",
-   "title": "Técnico ERP (Módulo Contabilidad)",
-   "accepted": false,
-   "reason": "title"
-  },
-  "tecnoempleo:rf-bba31aeed290e36fe14f": {
-   "first_seen": "2026-09-11T09:37:48+00:00",
-   "title": "Responsable de Gobierno de IA",
-   "accepted": false,
-   "reason": "title"
-  },
-  "tecnoempleo:rf-ee641d366264c3621949": {
-   "first_seen": "2026-09-11T09:37:48+00:00",
-   "title": "Jefe de Proyecto Sistemas",
-   "accepted": false,
-   "reason": "location:hibrido-outside-allowed-area"
-  },
-  "tecnoempleo:rf-89cc1e78b2e303a25c4c": {
-   "first_seen": "2026-09-11T09:37:48+00:00",
-   "title": "Ingeniero/a Electrónico/a",
-   "accepted": false,
-   "reason": "title"
-  },
-  "tecnoempleo:rf-d2861a5092a30392e84f": {
-   "first_seen": "2026-09-11T09:37:48+00:00",
-   "title": "Digital & Direct Channel Manager",
-   "accepted": false,
-   "reason": "title"
-  },
-  "tecnoempleo:rf-96e91aeda2fbe341d548": {
-   "first_seen": "2026-09-11T09:37:48+00:00",
-   "title": "Arquitecto de Soluciones",
-   "accepted": false,
-   "reason": "title"
-  },
-  "tecnoempleo:rf-604b1a64f2fbf323994f": {
-   "first_seen": "2026-09-11T09:37:48+00:00",
-   "title": "Cloud Practice Lead / Arquitecto Cloud",
-   "accepted": false,
-   "reason": "title"
-  },
-  "tecnoempleo:rf-831a11ce72dd33a8ae46": {
-   "first_seen": "2026-09-11T09:37:48+00:00",
-   "title": "Analista Programador/a COBOL Microfocus",
-   "accepted": false,
-   "reason": "title"
-  },
-  "tecnoempleo:rf-16271307d20f8363104d": {
-   "first_seen": "2026-09-11T09:37:48+00:00",
-   "title": "Fullstack Java / Spring WebFlux & Angular",
-   "accepted": false,
-   "reason": "title"
-  },
-  "tecnoempleo:rf-3c5413df3265235ead47": {
-   "first_seen": "2026-09-11T09:37:48+00:00",
-   "title": "Gestor/a Documental – DocPath",
-   "accepted": false,
-   "reason": "title"
-  },
-  "tecnoempleo:rf-2d5414fbd21a5338b347": {
-   "first_seen": "2026-09-11T09:37:48+00:00",
-   "title": "Técnico/a de soporte",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4429952806": {
-   "first_seen": "2026-09-11T12:00:48+00:00",
-   "title": "Project Manager",
-   "accepted": false,
-   "reason": "location:hibrido-outside-allowed-area"
-  },
-  "linkedin:4446839463": {
-   "first_seen": "2026-09-11T12:00:48+00:00",
-   "title": "Project Manager Instalaciones  / Data Centers (Barcelona o Madrid)",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4466074205": {
-   "first_seen": "2026-09-11T12:00:48+00:00",
-   "title": "Gestor/a de proyectos Industriales",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4409002791": {
-   "first_seen": "2026-09-11T12:00:48+00:00",
-   "title": "Encargado/a Obra - PCI",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4466084467": {
-   "first_seen": "2026-09-11T12:00:48+00:00",
-   "title": "Arquitecto-Ingeniero",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4466057095": {
-   "first_seen": "2026-09-11T12:00:48+00:00",
-   "title": "Encargado/a de obra - Ourense",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4464862708": {
-   "first_seen": "2026-09-11T12:00:48+00:00",
-   "title": "Consultor/a en Eficiencia Energética",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4466076276": {
-   "first_seen": "2026-09-11T12:00:48+00:00",
-   "title": "Gestor/a de Proyectos",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4437065866": {
-   "first_seen": "2026-09-11T12:00:48+00:00",
-   "title": "Planner Office & Presales Engineering | Northern Region (m/f/d)",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4466067473": {
-   "first_seen": "2026-09-11T12:00:48+00:00",
-   "title": "Ingeníero/a de Proyectos Junior (IBI)",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4463979482": {
-   "first_seen": "2026-09-11T12:00:48+00:00",
-   "title": "Analista Junior de Proyectos IT",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4463987044": {
-   "first_seen": "2026-09-11T12:00:48+00:00",
-   "title": "Técnico/a de Obras e Instalaciones",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4463964843": {
-   "first_seen": "2026-09-11T12:00:48+00:00",
-   "title": "FSP Sr. Clinical Trial Coordinator - FSP - Spain",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4466084193": {
-   "first_seen": "2026-09-11T12:00:48+00:00",
-   "title": "Ingeniero/a Industrial Junior - Project Management",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4463891306": {
-   "first_seen": "2026-09-11T12:00:48+00:00",
-   "title": "Coordinador/a Junior de Proyectos de Ahorro Energético (CAE)",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4466054724": {
-   "first_seen": "2026-09-11T12:00:48+00:00",
-   "title": "STUDY COORDINATOR",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4466055983": {
-   "first_seen": "2026-09-11T12:00:48+00:00",
-   "title": "Técnico/a de obra junior",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4455262511": {
-   "first_seen": "2026-09-11T12:00:48+00:00",
-   "title": "TÉCNICO/A JUNIOR ESPECIALISTA EN PLANIFICACIÓN DEL TRANSPORTE Y MOVILIDAD- CORUÑA",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4463972430": {
-   "first_seen": "2026-09-11T12:00:50+00:00",
-   "title": "PMO Aeronáutico con B2/C1 de inglés",
-   "accepted": false,
-   "reason": "location:presencial-outside-allowed-area"
-  },
-  "linkedin:4465042934": {
-   "first_seen": "2026-09-11T12:00:50+00:00",
-   "title": "(00634) 00634-DATA STRATEGY, GOVERNANCE AND ACTIVATION SENIOR",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4464860654": {
-   "first_seen": "2026-09-11T12:00:50+00:00",
-   "title": "RPA Developer & Automation Specialist",
-   "accepted": false,
-   "reason": "title"
-  },
-  "indeed:2359b530c3de714b": {
-   "first_seen": "2026-09-11T12:00:59+00:00",
-   "title": "Jefe/a de Proyectos SAP",
-   "accepted": false,
-   "reason": "title"
-  },
-  "indeed:562b0f30a6c67aa7": {
-   "first_seen": "2026-09-11T12:00:59+00:00",
-   "title": "Personal Limpieza- Residencia Zapateira (Culleredo)- Temporal",
-   "accepted": false,
-   "reason": "title"
-  },
-  "tecnoempleo:rf-e06317c9e281133d7f4b": {
-   "first_seen": "2026-09-11T12:01:05+00:00",
-   "title": "Arquitecto/a .NET",
-   "accepted": false,
-   "reason": "title"
-  },
-  "tecnoempleo:rf-b1f01c1102c6a3a8af44": {
-   "first_seen": "2026-09-11T12:01:05+00:00",
-   "title": "Tecnico/a Soporte Calypso",
-   "accepted": false,
-   "reason": "title"
-  },
-  "tecnoempleo:rf-28311f64526ff3b9264d": {
-   "first_seen": "2026-09-11T12:01:05+00:00",
-   "title": "Full Stack Developer Java y JavaScript",
-   "accepted": false,
-   "reason": "title"
-  },
-  "tecnoempleo:rf-3cd519aa7284f35fcc46": {
-   "first_seen": "2026-09-11T12:01:05+00:00",
-   "title": "Software Developer / IT Consultant (m/f/d)",
-   "accepted": false,
-   "reason": "title"
-  },
-  "tecnoempleo:rf-c92d17a53205837e1644": {
-   "first_seen": "2026-09-11T12:01:05+00:00",
-   "title": "Programadores y Analistas Programadores Cobol",
-   "accepted": false,
-   "reason": "title"
-  },
-  "tecnoempleo:rf-53b0167622c143b41446": {
-   "first_seen": "2026-09-11T12:01:05+00:00",
-   "title": "Programador/a Python/Databriks",
-   "accepted": false,
-   "reason": "title"
-  },
-  "tecnoempleo:rf-54541c4692a1d3a99c41": {
-   "first_seen": "2026-09-11T12:01:05+00:00",
-   "title": "Desarrollador/a Java SpringBoot",
-   "accepted": false,
-   "reason": "title"
-  },
-  "tecnoempleo:rf-d5cd1bf7729843748941": {
-   "first_seen": "2026-09-11T12:01:05+00:00",
-   "title": "Fullstack Java",
-   "accepted": false,
-   "reason": "title"
-  },
-  "tecnoempleo:rf-027917e052df53471640": {
-   "first_seen": "2026-09-11T12:01:05+00:00",
-   "title": "Programador/a Python/Oracle",
-   "accepted": false,
-   "reason": "title"
-  },
-  "tecnoempleo:rf-0fb11bbe5207b3ce3443": {
-   "first_seen": "2026-09-11T12:01:05+00:00",
-   "title": "DevOps Engineer. Remoto",
-   "accepted": false,
-   "reason": "title"
-  },
-  "tecnoempleo:rf-6efd11196200337d544e": {
-   "first_seen": "2026-09-11T12:01:05+00:00",
-   "title": "Consultor/a SAP S/4HANA",
-   "accepted": false,
-   "reason": "title"
-  },
-  "tecnoempleo:rf-e046108d02f6e3fc9340": {
-   "first_seen": "2026-09-11T12:01:05+00:00",
-   "title": "Project Manager Infraestructuras Workplace",
-   "accepted": false,
-   "reason": "title"
-  },
-  "tecnoempleo:rf-6b3a1707925e33b74d4f": {
-   "first_seen": "2026-09-11T12:01:05+00:00",
-   "title": "FullStack Java/Angular(AI) Senior | InglésB2",
-   "accepted": false,
-   "reason": "title"
-  },
-  "tecnoempleo:rf-0a8a11c1824e039ab840": {
-   "first_seen": "2026-09-11T12:01:05+00:00",
-   "title": "Programador/a Senior Java con Camunda",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4418509561": {
-   "first_seen": "2026-09-11T16:22:03+00:00",
-   "title": "Staff Project Manager - Spain",
-   "accepted": false,
-   "reason": "text:excluded:fluent in english"
-  },
-  "linkedin:4463986478": {
-   "first_seen": "2026-09-11T16:22:04+00:00",
-   "title": "Project Manager sector Pharma o Industrial",
-   "accepted": false,
-   "reason": "text:excluded:ingles c1"
-  },
-  "linkedin:4463981778": {
-   "first_seen": "2026-09-11T16:22:04+00:00",
-   "title": "Jefe/a de Proyecto de Instalaciones - Edificación",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4446777768": {
-   "first_seen": "2026-09-11T16:22:06+00:00",
-   "title": "Senior Consulting Project Manager, French Speaker",
-   "accepted": false,
-   "reason": "location:hibrido-outside-allowed-area"
-  },
-  "linkedin:4466092523": {
-   "first_seen": "2026-09-11T16:22:06+00:00",
-   "title": "Jefe de obra",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4464208103": {
-   "first_seen": "2026-09-11T16:22:06+00:00",
-   "title": "KEY ACCOUNT MANAGER JUNIOR (Gestor/a de Clientes)",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4463983713": {
-   "first_seen": "2026-09-11T16:22:06+00:00",
-   "title": "Responsable de Oficina Técnica (Oficinas Centrales Sigüeiro)",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4466314742": {
-   "first_seen": "2026-09-11T16:22:06+00:00",
-   "title": "Business Technology Consultant | Application Support",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4466082870": {
-   "first_seen": "2026-09-11T16:22:06+00:00",
-   "title": "Product/AI Engineer – Payments",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4463994157": {
-   "first_seen": "2026-09-11T16:22:06+00:00",
-   "title": "Ingeniero/a de presupuestación SES - Coruña",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4444184913": {
-   "first_seen": "2026-09-11T16:22:07+00:00",
-   "title": "Project Manager Launcher Business Line",
-   "accepted": false,
-   "reason": "location:sin especificar-outside-allowed-area"
-  },
-  "linkedin:4463976716": {
-   "first_seen": "2026-09-11T16:22:09+00:00",
-   "title": "Project Manager IT – Zaragoza",
-   "accepted": false,
-   "reason": "location:presencial-outside-allowed-area"
-  },
-  "linkedin:4463990274": {
-   "first_seen": "2026-09-11T16:22:09+00:00",
-   "title": "Jefe/a de Proyecto Data/BI - Seguros",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4464195453": {
-   "first_seen": "2026-09-11T16:22:11+00:00",
-   "title": "IT Project Manager (DLP)",
-   "accepted": false,
-   "reason": "text:excluded:alto de ingles"
-  },
-  "linkedin:4463986744": {
-   "first_seen": "2026-09-11T16:22:13+00:00",
-   "title": "IT PMO",
-   "accepted": false,
-   "reason": "location:sin especificar-outside-allowed-area"
-  },
-  "linkedin:4457306552": {
-   "first_seen": "2026-09-11T16:22:13+00:00",
-   "title": "Account Coordinator, Media and Access Services",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4456224380": {
-   "first_seen": "2026-09-11T16:22:13+00:00",
-   "title": "Project Coordinator (Documents & Procedures) - Data Centres Construction",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4454019603": {
-   "first_seen": "2026-09-11T16:22:13+00:00",
-   "title": "Coordinador@ de Operaciones",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4464859904": {
-   "first_seen": "2026-09-11T16:22:13+00:00",
-   "title": "PMO orientado a Certificación y Pase a Producción de Infraestructura IT",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4466307778": {
-   "first_seen": "2026-09-11T16:22:14+00:00",
-   "title": "PMO Delivery Operations Assistant",
-   "accepted": false,
-   "reason": "location:sin especificar-outside-allowed-area"
-  },
-  "linkedin:4456204272": {
-   "first_seen": "2026-09-11T16:22:14+00:00",
-   "title": "Partnerships Operations Analyst",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4464877569": {
-   "first_seen": "2026-09-11T16:22:14+00:00",
-   "title": "Gestor/a de Certificación – Infraestructura / Producción",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4464503093": {
-   "first_seen": "2026-09-11T16:22:14+00:00",
-   "title": "Network & Engineering Manager - Europe",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4446035579": {
-   "first_seen": "2026-09-11T16:22:16+00:00",
-   "title": "Global Program Manager - Commercial Life Sciences",
-   "accepted": false,
-   "reason": "location:sin especificar-outside-allowed-area"
-  },
-  "linkedin:4463962885": {
-   "first_seen": "2026-09-11T16:22:18+00:00",
-   "title": "Project Manager de Transformación Hospitalaria",
-   "accepted": false,
-   "reason": "location:hibrido-outside-allowed-area"
-  },
-  "linkedin:4463987264": {
-   "first_seen": "2026-09-11T16:22:18+00:00",
-   "title": "Especialista en Documentación de Seguridad de la Información",
-   "accepted": false,
-   "reason": "title"
-  },
-  "indeed:ed77ad21255b5c26": {
-   "first_seen": "2026-09-11T16:22:27+00:00",
-   "title": "Project Manager Infraestructuras Workplace",
-   "accepted": false,
-   "reason": "title"
-  },
-  "indeed:0c092a542bef01cc": {
-   "first_seen": "2026-09-11T16:22:27+00:00",
-   "title": "Chief of Staff - Consumer",
-   "accepted": false,
-   "reason": "title"
-  },
-  "indeed:07385c7b4f1a9367": {
-   "first_seen": "2026-09-11T16:22:27+00:00",
-   "title": "Programador/a Automatización",
-   "accepted": false,
-   "reason": "title"
-  },
-  "indeed:fea1bcb5e0e10d00": {
-   "first_seen": "2026-09-11T16:22:27+00:00",
-   "title": "CONTABLE SENIOR",
-   "accepted": false,
-   "reason": "title"
-  },
-  "indeed:6e3011ef11077793": {
-   "first_seen": "2026-09-11T16:22:27+00:00",
-   "title": "Consultor/a Técnico Senior de Ciberseguridad",
-   "accepted": false,
-   "reason": "title"
-  },
-  "indeed:c9bbb903cf9fc4e8": {
-   "first_seen": "2026-09-11T16:22:27+00:00",
-   "title": "Consultor/a Técnico Senior de Ciberseguridad",
-   "accepted": false,
-   "reason": "title"
-  },
-  "indeed:ec1670b2da855990": {
-   "first_seen": "2026-09-11T16:22:27+00:00",
-   "title": "RPA Developer & Automation Specialist",
-   "accepted": false,
-   "reason": "title"
-  },
-  "tecnoempleo:rf-2d331a28c2f6830e4c49": {
-   "first_seen": "2026-09-11T16:22:33+00:00",
-   "title": "ARQUITECTO Digital Workplace: Microsoft 365",
-   "accepted": false,
-   "reason": "title"
-  },
-  "tecnoempleo:rf-07b610cde26543147f47": {
-   "first_seen": "2026-09-11T16:22:33+00:00",
-   "title": "Analista Funcional Mercados de Capitales Calypso",
-   "accepted": false,
-   "reason": "title"
-  },
-  "tecnoempleo:rf-be4f1788b21b7308c548": {
-   "first_seen": "2026-09-11T16:22:33+00:00",
-   "title": "Business Analyst Camunda (Remoto)",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4465124738": {
-   "first_seen": "2026-09-11T19:25:36+00:00",
-   "title": "Project Manager_Proyectos ciberseguridad (100% remoto)",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4317930804": {
-   "first_seen": "2026-09-11T19:25:38+00:00",
-   "title": "PROJECT MANAGER - MICROSOFT",
-   "accepted": false,
-   "reason": "location:hibrido-outside-allowed-area"
-  },
-  "linkedin:4409366150": {
-   "first_seen": "2026-09-11T19:25:39+00:00",
-   "title": "Project Manager",
-   "accepted": false,
-   "reason": "degree:ingenieria mecanica"
-  },
-  "linkedin:4464234298": {
-   "first_seen": "2026-09-11T19:25:41+00:00",
-   "title": "Project Manager (BMS)",
-   "accepted": false,
-   "reason": "location:hibrido-outside-allowed-area"
-  },
-  "linkedin:4466336416": {
-   "first_seen": "2026-09-11T19:25:41+00:00",
-   "title": "SAP EC Berater (m/w/d)",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4466331543": {
-   "first_seen": "2026-09-11T19:25:41+00:00",
-   "title": "Berater für die Implementierung von E-Government-Produkten (m/w/d)",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4464233673": {
-   "first_seen": "2026-09-11T19:25:43+00:00",
-   "title": "IT Project Manager",
-   "accepted": false,
-   "reason": "text:excluded:ingles (c1"
-  },
-  "linkedin:4466348812": {
-   "first_seen": "2026-09-11T19:25:45+00:00",
-   "title": "Project Coordinator (Hotel IT dept./ PMS)",
-   "accepted": false,
-   "reason": "language:spanish-ratio=0.04"
-  },
-  "linkedin:4446746597": {
-   "first_seen": "2026-09-11T19:25:46+00:00",
-   "title": "Coordinador de Proyectos",
-   "accepted": false,
-   "reason": "degree:ingenieria informatica"
-  },
-  "linkedin:4436220507": {
-   "first_seen": "2026-09-11T19:25:46+00:00",
-   "title": "Coordinador/a contrato marco con eléctrica - Oficina Técnica",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4445005533": {
-   "first_seen": "2026-09-11T19:25:46+00:00",
-   "title": "Consultor/a para proyectos de Sector Público | Gobierno del dato en Barcelona",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4466314944": {
-   "first_seen": "2026-09-11T19:25:48+00:00",
-   "title": "PMO OFFICE LEAD",
-   "accepted": false,
-   "reason": "text:excluded:ingles nivel avanzado"
-  },
-  "indeed:074e12c38bfc150c": {
-   "first_seen": "2026-09-11T19:25:58+00:00",
-   "title": "Infrastructure Project Manager - (Baja paternal)",
-   "accepted": false,
-   "reason": "text:excluded:background tecnico"
-  },
-  "indeed:24f3fc2b3d4d917c": {
-   "first_seen": "2026-09-11T19:25:58+00:00",
-   "title": "Jefe de Equipo / Team Leader (Sports)",
-   "accepted": false,
-   "reason": "title"
-  },
-  "indeed:84eeefe87c823d58": {
-   "first_seen": "2026-09-11T19:25:58+00:00",
-   "title": "Product Manager de Integraciones (freelance)",
-   "accepted": false,
-   "reason": "title"
-  },
-  "indeed:33abcbb26ffd06af": {
-   "first_seen": "2026-09-11T19:25:58+00:00",
-   "title": "Ingeniero/a Software Java (100% teletrabajo)",
-   "accepted": false,
-   "reason": "title"
-  },
-  "indeed:2c327c0f7879dccf": {
-   "first_seen": "2026-09-11T19:25:58+00:00",
-   "title": "Manager de Ventas Canales No Presenciales",
-   "accepted": false,
-   "reason": "title"
-  },
-  "indeed:3dc22c53b5a06edc": {
-   "first_seen": "2026-09-11T19:25:58+00:00",
-   "title": "Senior Full Stack Engineer / End-to-End Product Development / Full Remote",
-   "accepted": false,
-   "reason": "title"
-  },
-  "indeed:61d25db407bc5447": {
-   "first_seen": "2026-09-11T19:25:58+00:00",
-   "title": "Operario/a de Mecanizado de Drones",
-   "accepted": false,
-   "reason": "title"
-  },
-  "tecnoempleo:rf-81c41136d28a135c9542": {
-   "first_seen": "2026-09-11T19:26:04+00:00",
-   "title": "Functional Payments & SEPA Expert",
-   "accepted": false,
-   "reason": "title"
-  },
-  "tecnoempleo:rf-14b3159512460311c34e": {
-   "first_seen": "2026-09-11T19:26:04+00:00",
-   "title": "Tester Automatización Java / Selenium",
-   "accepted": false,
-   "reason": "title"
-  },
   "linkedin:4427363556": {
    "first_seen": "2026-09-12T11:27:25+00:00",
    "title": "Technical Project Manager (JetBrains Cloud Platform)",
@@ -65843,68 +64733,465 @@
    "title": "Técnico/a de investigación junior para el desarrollo de materiales cementicios con compuestos grafénicos",
    "accepted": false,
    "reason": "title"
+  },
+  "indeed:4c91fdd3a9f50b21": {
+   "first_seen": "2026-12-10T23:44:22+00:00",
+   "title": "Technical/Project Manager",
+   "accepted": false,
+   "reason": "location:hibrido-outside-allowed-area"
+  },
+  "indeed:eaa547bc624c3d4d": {
+   "first_seen": "2026-12-10T23:44:22+00:00",
+   "title": "Jefe/a de Proyecto Telecomunicaciones – Voz y Datos",
+   "accepted": false,
+   "reason": "title"
+  },
+  "indeed:c93514393d4b256d": {
+   "first_seen": "2026-12-10T23:44:22+00:00",
+   "title": "Perfil Bid Manager con 2 años de experiencia",
+   "accepted": false,
+   "reason": "title"
+  },
+  "indeed:d26bc99024301d7a": {
+   "first_seen": "2026-12-10T23:44:22+00:00",
+   "title": "Director/a de Proyecto – Electrónica para Espacio y Defensa",
+   "accepted": false,
+   "reason": "title"
+  },
+  "indeed:5ca46a2523d4a0ee": {
+   "first_seen": "2026-12-10T23:44:22+00:00",
+   "title": "CRM & Loyalty Manager",
+   "accepted": false,
+   "reason": "title"
+  },
+  "indeed:ec6d59dc9496c0e9": {
+   "first_seen": "2026-12-10T23:44:22+00:00",
+   "title": "Jefe/a de Proyecto IT (Finanzas & HR)",
+   "accepted": false,
+   "reason": "title"
+  },
+  "indeed:1dddcf25d7327d1f": {
+   "first_seen": "2026-12-10T23:44:22+00:00",
+   "title": "Consultor/a de implantaciones (software RR.HH.)",
+   "accepted": false,
+   "reason": "title"
+  },
+  "indeed:628d47de555c9a27": {
+   "first_seen": "2026-12-10T23:44:22+00:00",
+   "title": "Responsable de Pricing Movilidad",
+   "accepted": false,
+   "reason": "title"
+  },
+  "indeed:e70aa4ccd5736de8": {
+   "first_seen": "2026-12-10T23:44:22+00:00",
+   "title": "TECNICO MARKETING COMERCIAL",
+   "accepted": false,
+   "reason": "title"
+  },
+  "indeed:e070100cd88c1707": {
+   "first_seen": "2026-12-10T23:44:22+00:00",
+   "title": "Responsable Técnico/a de Eficiencia Energética",
+   "accepted": false,
+   "reason": "title"
+  },
+  "indeed:e7b55b31b3395b46": {
+   "first_seen": "2026-12-10T23:44:22+00:00",
+   "title": "TRAINEE",
+   "accepted": false,
+   "reason": "title"
+  },
+  "indeed:a08ad6707d395122": {
+   "first_seen": "2026-12-10T23:44:22+00:00",
+   "title": "Técnico/a Avanzado de Fondos de Real Estate",
+   "accepted": false,
+   "reason": "title"
+  },
+  "indeed:564e2ebafb895b7c": {
+   "first_seen": "2026-12-10T23:44:22+00:00",
+   "title": "Manager CIO Advisory - Barcelona",
+   "accepted": false,
+   "reason": "title"
+  },
+  "indeed:98c0943580d95f92": {
+   "first_seen": "2026-12-10T23:44:22+00:00",
+   "title": "Psicólogo/a (Monforte de Lemos). Ref.: PSI SAU ML",
+   "accepted": false,
+   "reason": "title"
+  },
+  "indeed:750caca918c4e98a": {
+   "first_seen": "2026-12-10T23:44:22+00:00",
+   "title": "Salesforce Marketing Cloud Business Analyst (Multinacional)",
+   "accepted": false,
+   "reason": "title"
+  },
+  "indeed:5db20ec787f25653": {
+   "first_seen": "2026-12-10T23:44:22+00:00",
+   "title": "SOTI & Mobile Device Management Specialist",
+   "accepted": false,
+   "reason": "title"
+  },
+  "indeed:bb34a03c9781b775": {
+   "first_seen": "2026-12-10T23:44:22+00:00",
+   "title": "Delineante Técnico - Adalis",
+   "accepted": false,
+   "reason": "title"
+  },
+  "indeed:ab7be11483ad6188": {
+   "first_seen": "2026-12-10T23:44:22+00:00",
+   "title": "SYSTEMS & NETWORK ADMINISTRATOR",
+   "accepted": false,
+   "reason": "title"
+  },
+  "indeed:bafb284259d81ded": {
+   "first_seen": "2026-12-10T23:44:22+00:00",
+   "title": "DevOps Architect",
+   "accepted": false,
+   "reason": "title"
+  },
+  "indeed:76a062ea62a6d0d8": {
+   "first_seen": "2026-12-10T23:44:22+00:00",
+   "title": "Responsable de Zona - Galicia",
+   "accepted": false,
+   "reason": "title"
+  },
+  "indeed:35ee3f841ae05ef9": {
+   "first_seen": "2026-12-10T23:44:22+00:00",
+   "title": "COORDINADOR/A DE PROYECTOS AREA MAYORES EN CASTELLON",
+   "accepted": false,
+   "reason": "title"
+  },
+  "indeed:0d660b7e7e35fefd": {
+   "first_seen": "2026-12-10T23:44:22+00:00",
+   "title": "Coordinador/a de Seguridad y Salud",
+   "accepted": false,
+   "reason": "title"
+  },
+  "indeed:2e5dc8cf1a90f1a4": {
+   "first_seen": "2026-12-10T23:44:22+00:00",
+   "title": "Coordinador/a de Seguridad y Salud (CSS)",
+   "accepted": false,
+   "reason": "title"
+  },
+  "indeed:7e951858d6217149": {
+   "first_seen": "2026-12-10T23:44:22+00:00",
+   "title": "Consultor Supply Chain/PMO",
+   "accepted": false,
+   "reason": "text:excluded:ingles avanzado"
+  },
+  "tecnoempleo:rf-fff4172e924253ce7141": {
+   "first_seen": "2026-12-10T23:44:27+00:00",
+   "title": "Técnico/a de Soporte, Vacaciones",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-147b1748c2efc3965641": {
+   "first_seen": "2026-12-10T23:44:27+00:00",
+   "title": "Consultor de Integración de Sistemas",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-daee10ee623623028840": {
+   "first_seen": "2026-12-10T23:44:27+00:00",
+   "title": "Desarrollador/a Moodle / PHP",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-a15c1a009225e3e5864e": {
+   "first_seen": "2026-12-10T23:44:27+00:00",
+   "title": "Analista de Negocios Técnico/a (SCRUM)",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-ffa0186b623c63c0ac43": {
+   "first_seen": "2026-12-10T23:44:27+00:00",
+   "title": "Programador/a Senior de Software Embebido C",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-8b481aa3929103932c4d": {
+   "first_seen": "2026-12-10T23:44:27+00:00",
+   "title": "Desarrollador/a Murex Datamart",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-5e8112b13229a3259d46": {
+   "first_seen": "2026-12-10T23:44:27+00:00",
+   "title": "Analista Desarrollador/a GIS",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-c09913553281e36dda41": {
+   "first_seen": "2026-12-10T23:44:27+00:00",
+   "title": "Técnico Sistemas Administración Helix - Remedy",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-34ce1c55e2af332f454d": {
+   "first_seen": "2026-12-10T23:44:27+00:00",
+   "title": "Tecnico/a de Sistemas Administracion BMC Remedy",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-277e1a2a62ddd38ea047": {
+   "first_seen": "2026-12-10T23:44:27+00:00",
+   "title": "Perfil Desarrollo ServiceNow",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-64491cabf24ea31da04a": {
+   "first_seen": "2026-12-10T23:44:27+00:00",
+   "title": "Developer JAVA / PYTHON con Inglés",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-0db1136922f0d3877642": {
+   "first_seen": "2026-12-10T23:44:27+00:00",
+   "title": "Fullstack Developer JAVA/ANGULAR con INGLÉS",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-6e47117a82a7d3fb654e": {
+   "first_seen": "2026-12-10T23:44:27+00:00",
+   "title": "Líder Técnico/a Java",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-a94f17b892b5b32b5f45": {
+   "first_seen": "2026-12-10T23:44:27+00:00",
+   "title": "Programador/a PLC",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-c6b114dab2d653bcf046": {
+   "first_seen": "2026-12-10T23:44:27+00:00",
+   "title": "Especialista BMC Helix / CMDB",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-60841bff12eec39d1145": {
+   "first_seen": "2026-12-10T23:44:27+00:00",
+   "title": "Técnico/a ServiceNow",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-fb3d157d52f2d386064b": {
+   "first_seen": "2026-12-10T23:44:27+00:00",
+   "title": "ServiceNow Developer",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-84ce13415200b3958547": {
+   "first_seen": "2026-12-10T23:44:27+00:00",
+   "title": "CMO fraccional (Director/a de Marketing)",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-7ea011ffc2b15375b546": {
+   "first_seen": "2026-12-10T23:44:27+00:00",
+   "title": "Data Analyst / Oracle BI (OBIEE)",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-1d441ea3a2c053e00544": {
+   "first_seen": "2026-12-10T23:44:27+00:00",
+   "title": "Consultor SAP HCM",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-6cdb11ce32d753525a47": {
+   "first_seen": "2026-12-10T23:44:27+00:00",
+   "title": "Ingeniero/a IA Generativa (LLM & RAG)",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-efc612b22255439a1c46": {
+   "first_seen": "2026-12-10T23:44:27+00:00",
+   "title": "Desarrollador/a  Full Stack (NODE+VUE.js)",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-16d51e9492edb3a55947": {
+   "first_seen": "2026-12-10T23:44:27+00:00",
+   "title": "IT Project Manager Data & Analytics / AWS",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-ad9e142c123fd31c6146": {
+   "first_seen": "2026-12-10T23:44:27+00:00",
+   "title": "Técnico/a Experto/a Citrix DaaS y CVAD",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-17211ca712e36306d24a": {
+   "first_seen": "2026-12-10T23:44:27+00:00",
+   "title": "LLM Engineer / Generative AI Engineer",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-59f91911c2d10384704f": {
+   "first_seen": "2026-12-10T23:44:27+00:00",
+   "title": "Technical Lead Java",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-b3cd17fb020593847a42": {
+   "first_seen": "2026-12-10T23:44:27+00:00",
+   "title": "Analista de Ciberseguridad (McAfee)",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-8c0c149b4219e3abbf45": {
+   "first_seen": "2026-12-10T23:44:27+00:00",
+   "title": "Senior Sales Manager - UST Horizons - AI",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-9f251857728523d33448": {
+   "first_seen": "2026-12-10T23:44:27+00:00",
+   "title": "IT Architect - Architecture Governance",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-ae151e9b02ef83114441": {
+   "first_seen": "2026-12-10T23:44:27+00:00",
+   "title": "QA Funcional, manual",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-b37f132d12d453bf7441": {
+   "first_seen": "2026-12-10T23:44:27+00:00",
+   "title": "Application Engineer | Oracle",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-148a1621720323cfdb4b": {
+   "first_seen": "2026-12-10T23:44:27+00:00",
+   "title": "Ingeniero/a de IVV",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-e62a1de4025be3201049": {
+   "first_seen": "2026-12-10T23:44:27+00:00",
+   "title": "Senior DevOps Engineer",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-92cd1459626d7368c84b": {
+   "first_seen": "2026-12-10T23:44:27+00:00",
+   "title": "IT Support Specialist con certificado discapacidad",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-aca8125df247e389b249": {
+   "first_seen": "2026-12-10T23:44:27+00:00",
+   "title": "SAP FICO Team Lead",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-91371bba72de93c16b41": {
+   "first_seen": "2026-12-10T23:44:27+00:00",
+   "title": "Arquitecto Tecnico GIS",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-e71a18831245a3b1cb43": {
+   "first_seen": "2026-12-10T23:44:27+00:00",
+   "title": "Ingeniero/a Senior de Diseño",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-d356134f02dec3fec44b": {
+   "first_seen": "2026-12-10T23:44:27+00:00",
+   "title": "Dirección de Marketing",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-c6511e115265134acf4f": {
+   "first_seen": "2026-12-10T23:44:27+00:00",
+   "title": "Analista Ciberseguridad Microsoft Defender",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-2fdb1fe2a29243aca749": {
+   "first_seen": "2026-12-10T23:44:27+00:00",
+   "title": "Técnico electrónico/a",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-31491e7db27103cbb84c": {
+   "first_seen": "2026-12-10T23:44:27+00:00",
+   "title": "IT Business Relationship Manager",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-3892118902263384e74d": {
+   "first_seen": "2026-12-10T23:44:27+00:00",
+   "title": "Responsable de Sistemas",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-009f1a5c321db32e0040": {
+   "first_seen": "2026-12-10T23:44:27+00:00",
+   "title": "Ingeniero de Proceso",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-e5f8164af22b1339794c": {
+   "first_seen": "2026-12-10T23:44:27+00:00",
+   "title": "ERP Consultant",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-e6741372c2f6130c3f48": {
+   "first_seen": "2026-12-10T23:44:27+00:00",
+   "title": "Innovation Brand Manager",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-6c991e8ae2c1c3d7624e": {
+   "first_seen": "2026-12-10T23:44:27+00:00",
+   "title": "Ingeniero/a Junior de Producción y Mejora",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-e2011dc8024cd3eeb542": {
+   "first_seen": "2026-12-10T23:44:27+00:00",
+   "title": "Data Analyst & Insights Specialist",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-ca7b1a5f02b2c390634f": {
+   "first_seen": "2026-12-10T23:44:27+00:00",
+   "title": "Ingeniero/a de Proyectos",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-8742149fa28783b64b43": {
+   "first_seen": "2026-12-10T23:44:27+00:00",
+   "title": "Ingeniero de cálculo de estructuras",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-ad5a1ff07207f3748145": {
+   "first_seen": "2026-12-10T23:44:27+00:00",
+   "title": "Programador PLC",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-39fc1cff2294b3878442": {
+   "first_seen": "2026-12-10T23:44:27+00:00",
+   "title": "Consultor funcional de Ciberseguridad",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-c0ed1359f27103bfd942": {
+   "first_seen": "2026-12-10T23:44:27+00:00",
+   "title": "Técnico/a informático/a (40H TARDES)",
+   "accepted": false,
+   "reason": "title"
   }
  },
  "matches": [
-  {
-   "id": "linkedin:4465816695",
-   "source": "linkedin",
-   "title": "Project Manager",
-   "company": "CT SOLUTIONS",
-   "location": "Getafe",
-   "url": "https://www.linkedin.com/jobs/view/4465816695",
-   "description": "En CT Solutions , compañía líder en transformación digital para la ingeniería y partner estratégico de Dassault Systèmes , ayudamos a nuestros clientes a optimizar sus procesos de desarrollo de producto mediante soluciones PLM de última generación.\n\nActualmente buscamos un/a Project Manager para liderar proyectos de implantación y evolución de la plataforma 3DEXPERIENCE en compañías industriales d",
-   "posted": "2026-09-11",
-   "remote_flag": true,
-   "labels": [],
-   "score": 63,
-   "modality": "remoto",
-   "workplace": "remoto",
-   "signals": [
-    "+Agile",
-    "+Stakeholders",
-    "+Certificación PM",
-    "+Encaja con perfil admin",
-    "+Gestión operativa",
-    "+Sector tecnológico",
-    "+Inglés intermedio suficiente",
-    "-Pide 5+ años",
-    "-Componente IT",
-    "-Sector industrial / obra / ingeniería"
-   ],
-   "details": {
-    "requisitos": [
-     "Experiencia mínima de 5 años gestionando proyectos tecnológicos o de transformación digital.",
-     "Experiencia en proyectos de implantación de soluciones PLM.",
-     "Conocimiento de la plataforma 3DEXPERIENCE (ENOVIA, CATIA, DELMIA o ecosistema Dassault Systèmes).",
-     "Experiencia gestionando clientes y equipos multidisciplinares.Capacidad de liderazgo, comunicación y orientación a resultados.",
-     "Nivel de inglés profesional.",
-     "Muy valorable",
-     "Experiencia previa como Consultor PLM o Business Analyst.",
-     "Certificación PMP.",
-     "Experiencia en metodologías Agile o híbridas.",
-     "Participación en proyectos internacionales.",
-     "Conocimiento de procesos de ingeniería, gestión de producto (BOM), gestión documental o configuración de producto.",
-     "Imprescindible: residencia en España, permiso de trabajo vigente y nivel fluido de español."
-    ],
-    "ofrecen": [
-     "Participación en proyectos PLM estratégicos para clientes líderes del sector industrial.",
-     "Formación continua en tecnologías Dassault Systèmes.",
-     "Plan de desarrollo profesional y crecimiento dentro de la organización.",
-     "Modalidad de trabajo híbrida/remota.",
-     "Horario flexible.",
-     "Retribución competitiva acorde a experiencia y conocimientos.",
-     "Incorporación a un equipo altamente especializado en soluciones PLM y transformación digital."
-    ],
-    "claves": {
-     "horario": "Horario flexible.",
-     "modalidad": "Modalidad de trabajo híbrida/remota.",
-     "experiencia": "Experiencia mínima de 5 años gestionando proyectos tecnológicos o de transformación digital."
-    }
-   },
-   "fingerprint": "project manager|ct solutions",
-   "notified_at": "2026-09-11T09:37:24+00:00"
-  },
   {
    "id": "linkedin:4458161901",
    "source": "linkedin",
@@ -69187,22 +68474,22 @@
   }
  ],
  "last_run": {
-  "at": "2026-12-10T07:05:13+00:00",
+  "at": "2026-12-10T23:44:27+00:00",
   "stats": {
    "linkedin": {
-    "fetched": 49,
+    "fetched": 0,
     "candidates": 0,
     "accepted": 0,
     "discarded": 0,
     "queued": 0,
     "ai_rejected": 0,
     "errors": [
-     "rate limited during 'project manager' page 2"
+     "rate limited during 'project manager' page 0"
     ]
    },
    "indeed": {
-    "fetched": 43,
-    "candidates": 0,
+    "fetched": 62,
+    "candidates": 2,
     "accepted": 0,
     "discarded": 0,
     "queued": 0,
@@ -69210,7 +68497,7 @@
     "errors": []
    },
    "tecnoempleo": {
-    "fetched": 44,
+    "fetched": 80,
     "candidates": 0,
     "accepted": 0,
     "discarded": 0,
