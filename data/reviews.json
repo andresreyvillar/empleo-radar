@@ -1,38 +1,3 @@
 {
- "reviews": {
-  "linkedin:4499363963": {
-   "apta": false,
-   "encaje": 25,
-   "modalidad": "sin especificar",
-   "motivo": "Aunque está en Vigo y es junior, el título «Transferencia industrial de utillajes» en una ingeniería (Talentum Engineering Solutions) apunta a un puesto de ingeniería industrial, y el anuncio no trae descripción que lo desmienta.",
-   "fortalezas": [
-    "Ubicación en Vigo (provincia de Pontevedra), vale cualquier modalidad",
-    "Puesto junior, abierto a un primer rol como jefa de proyecto",
-    "Experiencia en entorno industrial coordinando fábrica, proveedores, transportistas y plazos"
-   ],
-   "carencias": [
-    "Probable formación en ingeniería industrial o mecánica",
-    "Conocimiento técnico de utillajes y procesos de fabricación",
-    "Sin descripción: no se pueden confirmar idiomas, modalidad ni tareas"
-   ],
-   "reviewed_at": "2026-12-10T08:02:44+01:00"
-  },
-  "tecnoempleo:rf-e88f10bba227330c8c42": {
-   "apta": true,
-   "encaje": 35,
-   "modalidad": "remoto",
-   "motivo": "Cumple los criterios obligatorios: es «100% remoto» (ver la oficina de Sant Cugat es solo opcional), no pide inglés y aclara que «No se requiere un perfil técnico especialista». Aun así, el encaje es bajo porque exige «al menos 4-5 años como Project Manager en programas/proyectos de IT», además de conocimientos de infraestructura IT y de las normas ISO 22301/27031.",
-   "fortalezas": [
-    "Coordinación de muchas partes a la vez (clientes, proveedores, bancos, aseguradoras), equivalente a sponsor, equipos y proveedores",
-    "Seguimiento de plazos, incidencias y escalados, y preparación de documentación y reporting",
-    "Google Project Management Certificate y proyectos internos con IT (CRM, gestión documental)"
-   ],
-   "carencias": [
-    "4-5 años como PM en proyectos de IT (no tiene experiencia formal como PM)",
-    "Conocimientos básicos de infraestructura IT (servidores, redes, cloud, backup) y del ciclo de desarrollo",
-    "Conocimiento de continuidad de negocio y disaster recovery (ISO 22301, ISO/IEC 27031)"
-   ],
-   "reviewed_at": "2026-12-10T08:02:52+01:00"
-  }
- }
+ "reviews": {}
 }
