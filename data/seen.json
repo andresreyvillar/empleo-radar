@@ -1,245 +1,5 @@
 {
  "seen": {
-  "linkedin:4408450714": {
-   "first_seen": "2026-09-13T12:31:50+00:00",
-   "title": "Strategy & Operations Project Manager",
-   "accepted": false,
-   "reason": "location:sin especificar-outside-allowed-area"
-  },
-  "linkedin:4416844047": {
-   "first_seen": "2026-09-13T12:31:52+00:00",
-   "title": "Project Manager - Calderería Industrial y Equipos a Presión",
-   "accepted": false,
-   "reason": "text:excluded:ingeniero tecnico"
-  },
-  "linkedin:4465409626": {
-   "first_seen": "2026-09-13T12:31:53+00:00",
-   "title": "IT project manager Cobol",
-   "accepted": false,
-   "reason": "location:sin especificar-outside-allowed-area"
-  },
-  "linkedin:4465199489": {
-   "first_seen": "2026-09-13T12:31:53+00:00",
-   "title": "Project Manager Internacional (Infraestructura IT) | €39K - €44K",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4466320102": {
-   "first_seen": "2026-09-13T12:31:53+00:00",
-   "title": "Project Manager Infraestructuras Workplace",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4463979697": {
-   "first_seen": "2026-09-13T12:31:55+00:00",
-   "title": "IT Project Manager | End Client | Barcelona",
-   "accepted": false,
-   "reason": "text:excluded:experiencia previa como desarrollador"
-  },
-  "linkedin:4466072666": {
-   "first_seen": "2026-09-13T12:31:57+00:00",
-   "title": "Project Manager",
-   "accepted": false,
-   "reason": "text:excluded:ingles: c1"
-  },
-  "linkedin:4464253003": {
-   "first_seen": "2026-09-13T12:31:57+00:00",
-   "title": "Senior manager",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4317086013": {
-   "first_seen": "2026-09-13T12:31:58+00:00",
-   "title": "TALENT & ORGANIZATION PROJECT MANAGER",
-   "accepted": false,
-   "reason": "text:excluded:fluent english"
-  },
-  "linkedin:4455006663": {
-   "first_seen": "2026-09-13T12:32:00+00:00",
-   "title": "IT Run & Support Project Manager - MADRID 50% Teletrabajo",
-   "accepted": false,
-   "reason": "text:excluded:ingles c1"
-  },
-  "linkedin:4466333528": {
-   "first_seen": "2026-09-13T12:32:00+00:00",
-   "title": "AI / Software Solutions Engineer (m/w/d)",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4427870756": {
-   "first_seen": "2026-09-13T12:32:00+00:00",
-   "title": "Project & Construction manager - Engineer/Architect",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4464215574": {
-   "first_seen": "2026-09-13T12:32:00+00:00",
-   "title": "JEFE/A DE OBRA DE INSTALACIONES Y REFORMAS",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4466330608": {
-   "first_seen": "2026-09-13T12:32:00+00:00",
-   "title": "Senior Data Engineer (m/w/d) Databricks",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4466328585": {
-   "first_seen": "2026-09-13T12:32:00+00:00",
-   "title": "Senior Data Engineer (m/w/d) Databricks",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4447542741": {
-   "first_seen": "2026-09-13T12:32:00+00:00",
-   "title": "Junior Supply Chain",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4429510934": {
-   "first_seen": "2026-09-13T12:32:00+00:00",
-   "title": "Coordinador/a SP3D - Madrid o Bilbao",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4463986831": {
-   "first_seen": "2026-09-13T12:32:00+00:00",
-   "title": "Delivery Operation Center (DOC) Assistant",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4464882319": {
-   "first_seen": "2026-09-13T12:32:00+00:00",
-   "title": "Coordinador/a Territorial de Experiencia y Transformación Cultural",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4466090356": {
-   "first_seen": "2026-09-13T12:32:00+00:00",
-   "title": "Jefe/a de obras/instalaciones (viajes internacionales)",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4465127056": {
-   "first_seen": "2026-09-13T12:32:00+00:00",
-   "title": "PLANNER - FLIX | CENTRO DE DATOS",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4447520919": {
-   "first_seen": "2026-09-13T12:32:00+00:00",
-   "title": "Project Management Support | 12-Months Training Contract",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4438608772": {
-   "first_seen": "2026-09-13T12:32:00+00:00",
-   "title": "Técnico/a Junior - Gestión Técnica de Proyectos de Obra Civil",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4466310612": {
-   "first_seen": "2026-09-13T12:32:00+00:00",
-   "title": "Aparejador de Obra y Proyectos Junior — Madrid",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4465154339": {
-   "first_seen": "2026-09-13T12:32:00+00:00",
-   "title": "Técnico/a para Ingeniería de Servicios Técnicos Centrales",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4429655976": {
-   "first_seen": "2026-09-13T12:32:02+00:00",
-   "title": "Project Manager - Ofertas de Plantas Fotovoltaicas",
-   "accepted": false,
-   "reason": "text:excluded:ingles avanzado"
-  },
-  "linkedin:4456002593": {
-   "first_seen": "2026-09-13T12:32:03+00:00",
-   "title": "Deputy Project Manager - Mobility Projects",
-   "accepted": false,
-   "reason": "location:hibrido-outside-allowed-area"
-  },
-  "linkedin:4438598210": {
-   "first_seen": "2026-09-13T12:32:03+00:00",
-   "title": "Gestor/a de Proyectos RETAIL (H/M/X)",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4463990579": {
-   "first_seen": "2026-09-13T12:32:03+00:00",
-   "title": "Jefe de obra Junior",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4465431246": {
-   "first_seen": "2026-09-13T12:32:03+00:00",
-   "title": "Coordinador/a de compras - sector naval",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4422034044": {
-   "first_seen": "2026-09-13T12:32:03+00:00",
-   "title": "Perfiles PMO Ingeniería / IT",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4456004695": {
-   "first_seen": "2026-09-13T12:32:05+00:00",
-   "title": "Commercial Project Manager",
-   "accepted": false,
-   "reason": "location:sin especificar-outside-allowed-area"
-  },
-  "linkedin:4466475826": {
-   "first_seen": "2026-09-13T12:32:07+00:00",
-   "title": "Associate Program Manager - Strategic Initiatives",
-   "accepted": false,
-   "reason": "location:sin especificar-outside-allowed-area"
-  },
-  "linkedin:4464705163": {
-   "first_seen": "2026-09-13T12:32:09+00:00",
-   "title": "Technical Program Manager - Assisted Channels",
-   "accepted": false,
-   "reason": "location:sin especificar-outside-allowed-area"
-  },
-  "linkedin:4466312207": {
-   "first_seen": "2026-09-13T12:32:10+00:00",
-   "title": "Responsable de Programa - Retail",
-   "accepted": false,
-   "reason": "degree:ingenieria tecnica"
-  },
-  "linkedin:4464216105": {
-   "first_seen": "2026-09-13T12:32:10+00:00",
-   "title": "Manager Transformación Digital y Procesos",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4464254587": {
-   "first_seen": "2026-09-13T12:32:10+00:00",
-   "title": "M&L Technical Publications (Technical Data Steering Organization Expert)",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4466314516": {
-   "first_seen": "2026-09-13T12:32:10+00:00",
-   "title": "CaaS Release Train Engineer",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4466352701": {
-   "first_seen": "2026-09-13T12:32:10+00:00",
-   "title": "Integration Manager – People & Transformation",
-   "accepted": false,
-   "reason": "title"
-  },
-  "indeed:5b96fdc02a92341b": {
-   "first_seen": "2026-09-13T12:32:15+00:00",
-   "title": "LÍDER MUNDO LOGÍSTICA (MANAGER - RESPONSABLE) - LEROY MERLIN PONFERRADA",
-   "accepted": false,
-   "reason": "title"
-  },
   "linkedin:4464754357": {
    "first_seen": "2026-09-13T19:11:40+00:00",
    "title": "Scientific Publications Project Manager",
@@ -65387,6 +65147,108 @@
    "title": "Consultor SAP SD",
    "accepted": false,
    "reason": "title"
+  },
+  "linkedin:4499538989": {
+   "first_seen": "2026-12-12T13:15:06+00:00",
+   "title": "Project Manager Paisajismo",
+   "accepted": false,
+   "reason": "location:sin especificar-outside-allowed-area"
+  },
+  "linkedin:4501330486": {
+   "first_seen": "2026-12-12T13:15:06+00:00",
+   "title": "Sales Project Manager",
+   "accepted": false,
+   "reason": "location:sin especificar-outside-allowed-area"
+  },
+  "linkedin:4501345072": {
+   "first_seen": "2026-12-12T13:15:06+00:00",
+   "title": "PMO DE PROYECTOS IT / CIBERSEGURIDAD // HIBRIDO // CRECIMIENTO // FLEXIBILIDAD",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4499147162": {
+   "first_seen": "2026-12-12T13:15:06+00:00",
+   "title": "Engineering Project Manager  - Sector Farmacéutico",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4501317959": {
+   "first_seen": "2026-12-12T13:15:06+00:00",
+   "title": "Sales Coordination/Processes Junior Project Manager",
+   "accepted": false,
+   "reason": "location:sin especificar-outside-allowed-area"
+  },
+  "linkedin:4499730357": {
+   "first_seen": "2026-12-12T13:15:06+00:00",
+   "title": "Project Manager - Transformación Industrial",
+   "accepted": false,
+   "reason": "location:sin especificar-outside-allowed-area"
+  },
+  "linkedin:4499150546": {
+   "first_seen": "2026-12-12T13:15:06+00:00",
+   "title": "Project Manager CRM",
+   "accepted": false,
+   "reason": "location:sin especificar-outside-allowed-area"
+  },
+  "linkedin:4501397174": {
+   "first_seen": "2026-12-12T13:15:06+00:00",
+   "title": "PROJECT MANAGER (m/f)",
+   "accepted": false,
+   "reason": "location:sin especificar-outside-allowed-area"
+  },
+  "linkedin:4501382139": {
+   "first_seen": "2026-12-12T13:15:06+00:00",
+   "title": "PMO (Project Management Office)",
+   "accepted": false,
+   "reason": "location:sin especificar-outside-allowed-area"
+  },
+  "linkedin:4499566107": {
+   "first_seen": "2026-12-12T13:15:06+00:00",
+   "title": "Ingeniero eléctrico - Project manager",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4501316801": {
+   "first_seen": "2026-12-12T13:15:06+00:00",
+   "title": "Project Manager Ingeniería",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4501366043": {
+   "first_seen": "2026-12-12T13:15:06+00:00",
+   "title": "Coordinador/a de proyectos de obras lineales",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4499148509": {
+   "first_seen": "2026-12-12T13:15:06+00:00",
+   "title": "Técnico/a de Licitaciones y Proyectos Públicos",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4499153317": {
+   "first_seen": "2026-12-12T13:15:06+00:00",
+   "title": "Jefe/a de Obra – Edificación",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4501395804": {
+   "first_seen": "2026-12-12T13:15:06+00:00",
+   "title": "Director Facultativo.,",
+   "accepted": false,
+   "reason": "title"
+  },
+  "indeed:a3eb44233a95985c": {
+   "first_seen": "2026-12-12T13:15:12+00:00",
+   "title": "Project Manager Interiorismo Retail",
+   "accepted": true,
+   "reason": ""
+  },
+  "indeed:db924ab2c1dafa9f": {
+   "first_seen": "2026-12-12T13:15:12+00:00",
+   "title": "Gestor de Marketing Digital y Redes Sociales",
+   "accepted": false,
+   "reason": "title"
   }
  },
  "matches": [
@@ -68672,30 +68534,30 @@
   }
  ],
  "last_run": {
-  "at": "2026-12-12T00:08:11+00:00",
+  "at": "2026-12-12T13:15:14+00:00",
   "stats": {
    "linkedin": {
-    "fetched": 20,
-    "candidates": 6,
-    "accepted": 0,
-    "discarded": 0,
-    "queued": 1,
-    "ai_rejected": 0,
-    "errors": [
-     "rate limited during 'project manager' page 2"
-    ]
-   },
-   "indeed": {
-    "fetched": 45,
-    "candidates": 1,
+    "fetched": 39,
+    "candidates": 7,
     "accepted": 0,
     "discarded": 0,
     "queued": 0,
     "ai_rejected": 0,
+    "errors": [
+     "rate limited during 'project manager' page 1"
+    ]
+   },
+   "indeed": {
+    "fetched": 37,
+    "candidates": 1,
+    "accepted": 0,
+    "discarded": 0,
+    "queued": 1,
+    "ai_rejected": 0,
     "errors": []
    },
    "tecnoempleo": {
-    "fetched": 86,
+    "fetched": 82,
     "candidates": 0,
     "accepted": 0,
     "discarded": 0,
@@ -68710,7 +68572,7 @@
    "sent": 0,
    "pending": 0
   },
-  "review_pending": 3
+  "review_pending": 4
  },
  "pending_email": [],
  "review_queue": [
@@ -68789,6 +68651,53 @@
    },
    "ai_reason": "",
    "queued_at": "2026-12-12T00:08:01+00:00"
+  },
+  {
+   "id": "indeed:a3eb44233a95985c",
+   "source": "indeed",
+   "title": "Project Manager Interiorismo Retail",
+   "company": "El Corte Inglés",
+   "location": "Vigo, GA, ES",
+   "url": "https://es.indeed.com/viewjob?jk=a3eb44233a95985c",
+   "description": "¿Buscas desarrollar tu talento y un lugar dónde tu esfuerzo sea reconocido? Te ofrecemos un entorno dinámico, cercano y de futuro. Aquí, cada día es una nueva oportunidad para aprender, crecer y brillar. Imagina formar parte de un equipo diverso, donde la evolución y el servicio al cliente son nuestra prioridad. En El Corte Inglés, nuestro trabajo es una pasión compartida.\n\nEl proyecto que te espera.\n\nEn el área de Real Estate de El Corte Inglés buscamos incorporar un/a PROJECT MANAGER INTERIORISMO RETAIL para participar en proyectos de construcción, reforma y adecuación de espacios comerciales. Serás la persona responsable de garantizar la correcta implantación de los criterios de interiorismo, acabados, mobiliario e imagen corporativa, asegurando que cada proyecto refleje los estándares de calidad, diseño y experiencia de cliente de la compañía. Tu labor será clave para transformar los espacios comerciales en entornos atractivos, funcionales y alineados con la identidad de nuestras marcas y negocios.\n\nFunciones principales y requisitos.\n\nFunciones:\n\nSupervisar la correcta ejecución de los acabados interiores definidos en los proyectos de reforma y construcción.\nGarantizar el cumplimiento de los estándares corporativos de imagen, diseño y calidad de El Corte Inglés.\nCoordinar la implantación de materiales, revestimientos, pavimentos, falsos techos, carpinterías, mobiliario y elementos decorativos.\nRealizar el seguimiento de obra para asegurar la correcta ejecución de los detalles constructivos vinculados al interiorismo.\nCoordinar contratistas, industriales, proveedores de mobiliario y empresas especializadas en implantación comercial.\nValidar muestras, materiales, prototipos y soluciones constructivas antes de su ejecución.\nDetectar desviaciones respecto al proyecto aprobado y proponer acciones correctoras\nCoordinar la integración entre arquitectura, instalaciones, equipamiento comercial y elementos de imagen.\nParticipar en reuniones de obra representando los intereses de la propiedad en aspectos relacionados con interiorismo y acabados.\nSupervisar la implantación del mobiliario comercial, elementos decorativos y criterios de visual merchandising asociados al proyecto.\nGestionar incidencias técnicas relacionadas con materiales, acabados o ejecución de espacios comerciales.\nRealizar controles de calidad durante todas las fases de la obra y elaborar informes de seguimiento.\nCoordinar la recepción de las zonas terminadas y asegurar la correcta resolución de incidencias antes de la apertura.\n\nRequisitos:\n\nFormación en Interiorismo, Arquitectura Técnica o titulación similar relacionada con diseño de espacios, edificación o ejecución de obra.\nExperiencia de entre 2 y 3 años en gestión de proyectos de interiorismo, retail, implantación comercial o ejecución de obras de adecuación de espacios.\nConocimiento de materiales, acabados, mobiliario comercial y sistemas constructivos aplicados al sector retail.\nExperiencia en coordinación de proveedores, contratistas y equipos multidisciplinares.\nSensibilidad por el diseño, la imagen de marca y la experiencia de cliente en entornos comerciales.\nCapacidad para interpretar planos, memorias técnicas y documentación de proyecto.\nHabilidades de planificación, organización y seguimiento de proyectos.\nCapacidad para gestionar múltiples interlocutores y resolver incidencias en obra.\nManejo de herramientas de diseño y gestión de proyectos.\nOrientación al detalle, la calidad y el cumplimiento de plazos.\nCarnet de conducir en vigor.\nVehículo propio.\nDisponibilidad para realizar desplazamientos en la región, según las necesidades de los proyectos.\n\nTe ofrecemos una variedad de beneficios sociales que contribuirán a tu bienestar.\n\nDescuentos exclusivos y opciones de financiación.\nSeguro de vida.\nUniversidad Corporativa.\nFormación continua para el desarrollo profesional.\nAyudas al estudio para hijos e hijas de empleados.\nServicio Médico propio.\nPlan de retribución flexible.\n\nSi te resulta interesante este puesto, te invitamos a que apliques, ya que tu experiencia podría ser muy valiosa para nosotros. En nuestra empresa todas las personas son bienvenidas.",
+   "posted": "2026-12-11",
+   "remote_flag": false,
+   "labels": [],
+   "score": 49,
+   "modality": "galicia",
+   "workplace": "sin especificar",
+   "signals": [
+    "+Encaja con perfil admin",
+    "+Gestión operativa",
+    "-Componente IT",
+    "-Sector industrial / obra / ingeniería"
+   ],
+   "details": {
+    "requisitos": [
+     "Formación en Interiorismo, Arquitectura Técnica o titulación similar relacionada con diseño de espacios, edificación o ejecución de obra.",
+     "Experiencia de entre 2 y 3 años en gestión de proyectos de interiorismo, retail, implantación comercial o ejecución de obras de adecuación de espacios.",
+     "Conocimiento de materiales, acabados, mobiliario comercial y sistemas constructivos aplicados al sector retail.",
+     "Experiencia en coordinación de proveedores, contratistas y equipos multidisciplinares.",
+     "Sensibilidad por el diseño, la imagen de marca y la experiencia de cliente en entornos comerciales.",
+     "Capacidad para interpretar planos, memorias técnicas y documentación de proyecto.",
+     "Habilidades de planificación, organización y seguimiento de proyectos.",
+     "Capacidad para gestionar múltiples interlocutores y resolver incidencias en obra.",
+     "Manejo de herramientas de diseño y gestión de proyectos.",
+     "Orientación al detalle, la calidad y el cumplimiento de plazos.",
+     "Carnet de conducir en vigor.",
+     "Vehículo propio."
+    ],
+    "ofrecen": [
+     "Te ofrecemos una variedad de beneficios sociales que contribuirán a tu bienestar.",
+     "Formación continua para el desarrollo profesional.",
+     "Plan de retribución flexible."
+    ],
+    "claves": {
+     "experiencia": "Experiencia de entre 2 y 3 años en gestión de proyectos de interiorismo, retail, implantación comercial o ejecución de obras de adecuación de espacios."
+    }
+   },
+   "ai_reason": "",
+   "queued_at": "2026-12-12T13:15:12+00:00"
   }
  ]
 }
