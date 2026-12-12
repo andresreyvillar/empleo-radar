@@ -1,3 +1,72 @@
 {
- "reviews": {}
+ "reviews": {
+  "linkedin:4499661123": {
+   "apta": true,
+   "encaje": 45,
+   "modalidad": "remoto",
+   "motivo": "El título «Jefe de Proyecto - REMOTO» indica que es un puesto de gestión de proyectos en remoto, así que se acepta aunque esté en Madrid. Como el anuncio no tiene descripción, no se puede saber el sector, los requisitos técnicos, el idioma ni el nivel de experiencia que pide, y por eso el encaje es moderado.",
+   "fortalezas": [
+    "Gestión de proyectos de principio a fin: plazos, proveedores, incidencias y documentación",
+    "Coordinación simultánea de muchas partes implicadas (clientes, fábrica, bancos, aseguradoras y aduanas)",
+    "Google Project Management Certificate y mejora de procesos y sistemas (CRM, portales, gestión documental)"
+   ],
+   "carencias": [
+    "No hay descripción para saber si exige un perfil técnico (ingeniería, obra o sistemas)",
+    "Le falta experiencia formal con el cargo de Jefe de Proyecto; la empresa podría pedir un perfil senior",
+    "No se sabe el sector ni el nivel de inglés que pide"
+   ],
+   "reviewed_at": "2026-12-12T14:53:52+01:00"
+  },
+  "linkedin:4498750700": {
+   "apta": false,
+   "encaje": 10,
+   "modalidad": "sin especificar",
+   "motivo": "El título «Técnico de Proyectos Industriales» en Bureau Veritas apunta a un puesto técnico de ingeniería industrial o inspección. Además, la oferta está en La Coruña y no indica si es en remoto o híbrida, que es lo que se exige fuera de Pontevedra.",
+   "fortalezas": [
+    "Experiencia en una pyme industrial que trabaja con clientes de acería, metalurgia y minería",
+    "Coordinación de proveedores, plazos, documentación e incidencias",
+    "Vive en Galicia, cerca de La Coruña"
+   ],
+   "carencias": [
+    "Probable formación de ingeniería o técnica industrial",
+    "La modalidad no se indica: no consta que sea en remoto ni híbrida",
+    "No es del sector tecnológico ni de consultora de proyectos no técnicos"
+   ],
+   "reviewed_at": "2026-12-12T14:53:59+01:00"
+  },
+  "linkedin:4500147017": {
+   "apta": false,
+   "encaje": 25,
+   "modalidad": "remoto",
+   "motivo": "El título «Jefe de Proyecto LIFERAY» indica la dirección de implantaciones de una plataforma técnica concreta (Liferay DXP, basada en Java), que suele exigir experiencia técnica en esa tecnología; aunque el anuncio dice «REMOTO», no tiene descripción que permita comprobar que acepta perfiles no técnicos.",
+   "fortalezas": [
+    "Gestión integral de proyectos y pedidos con muchas partes implicadas (clientes, proveedores, bancos)",
+    "Experiencia en mejora de CRM y portales de cliente/proveedor junto a IT",
+    "Google Project Management Certificate y conocimiento teórico de Scrum/Jira"
+   ],
+   "carencias": [
+    "Conocimiento técnico de Liferay o desarrollo de portales web (Java)",
+    "Experiencia previa como jefa de proyecto en proyectos de software",
+    "El anuncio no tiene descripción y no se puede verificar el nivel de inglés ni los años de experiencia que pide"
+   ],
+   "reviewed_at": "2026-12-12T14:54:09+01:00"
+  },
+  "indeed:a3eb44233a95985c": {
+   "apta": false,
+   "encaje": 15,
+   "modalidad": "sin especificar",
+   "motivo": "Se descarta porque es un puesto técnico de obra: pide \"Formación en Interiorismo, Arquitectura Técnica o titulación similar relacionada con [...] edificación o ejecución de obra\" y el trabajo consiste en hacer seguimiento de obra e interpretar planos, aunque el puesto esté en Vigo.",
+   "fortalezas": [
+    "Coordina a la vez proveedores, contratistas y a muchas partes distintas",
+    "Gestiona incidencias, plazos y desviaciones de principio a fin",
+    "Ya prepara informes de seguimiento y documentación"
+   ],
+   "carencias": [
+    "Formación en Interiorismo o Arquitectura Técnica",
+    "Experiencia en obra, materiales y sistemas constructivos para tiendas",
+    "Saber interpretar planos y memorias técnicas"
+   ],
+   "reviewed_at": "2026-12-12T14:54:15+01:00"
+  }
+ }
 }
