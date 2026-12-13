@@ -65045,6 +65045,42 @@
    "title": "Agente comercial de seguros",
    "accepted": false,
    "reason": "title"
+  },
+  "linkedin:4501729338": {
+   "first_seen": "2026-12-13T09:34:55+00:00",
+   "title": "Project Manager – Healthcare & Pharma",
+   "accepted": false,
+   "reason": "location:sin especificar-outside-allowed-area"
+  },
+  "linkedin:4501342600": {
+   "first_seen": "2026-12-13T09:34:55+00:00",
+   "title": "Design Project Manager – Bathroom Pods (UK Market)",
+   "accepted": false,
+   "reason": "location:sin especificar-outside-allowed-area"
+  },
+  "linkedin:4474091062": {
+   "first_seen": "2026-12-13T09:34:55+00:00",
+   "title": "Project Delivery Manager",
+   "accepted": false,
+   "reason": "location:sin especificar-outside-allowed-area"
+  },
+  "linkedin:4499154334": {
+   "first_seen": "2026-12-13T09:34:55+00:00",
+   "title": "PROJECT MANAGER PARA PROYECTOS EÓLICOS EN SORIA (Ref.: 2026 785)",
+   "accepted": false,
+   "reason": "location:sin especificar-outside-allowed-area"
+  },
+  "linkedin:4501377063": {
+   "first_seen": "2026-12-13T09:34:55+00:00",
+   "title": "SF Project Manager & Support Specialist (m/f/d)",
+   "accepted": false,
+   "reason": "location:sin especificar-outside-allowed-area"
+  },
+  "indeed:bd6fb326db5a0f01": {
+   "first_seen": "2026-12-13T09:35:02+00:00",
+   "title": "Comercial freelance",
+   "accepted": false,
+   "reason": "title"
   }
  },
  "matches": [
@@ -68361,11 +68397,11 @@
   }
  ],
  "last_run": {
-  "at": "2026-12-12T22:54:17+00:00",
+  "at": "2026-12-13T09:35:08+00:00",
   "stats": {
    "linkedin": {
-    "fetched": 0,
-    "candidates": 0,
+    "fetched": 30,
+    "candidates": 5,
     "accepted": 0,
     "discarded": 0,
     "queued": 0,
@@ -68375,7 +68411,7 @@
     ]
    },
    "indeed": {
-    "fetched": 26,
+    "fetched": 22,
     "candidates": 0,
     "accepted": 0,
     "discarded": 0,
@@ -68384,7 +68420,7 @@
     "errors": []
    },
    "tecnoempleo": {
-    "fetched": 72,
+    "fetched": 49,
     "candidates": 0,
     "accepted": 0,
     "discarded": 0,
