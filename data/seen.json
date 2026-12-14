@@ -63875,6 +63875,12 @@
    "title": "Comercial Autónomo",
    "accepted": false,
    "reason": "title"
+  },
+  "indeed:86576da3dea0609f": {
+   "first_seen": "2026-12-14T07:46:39+00:00",
+   "title": "IT Project Manager",
+   "accepted": false,
+   "reason": "location:hibrido-outside-allowed-area"
   }
  },
  "matches": [
@@ -67132,7 +67138,7 @@
   }
  ],
  "last_run": {
-  "at": "2026-12-13T22:32:41+00:00",
+  "at": "2026-12-14T07:46:44+00:00",
   "stats": {
    "linkedin": {
     "fetched": 0,
@@ -67146,8 +67152,8 @@
     ]
    },
    "indeed": {
-    "fetched": 4,
-    "candidates": 0,
+    "fetched": 5,
+    "candidates": 1,
     "accepted": 0,
     "discarded": 0,
     "queued": 0,
@@ -67155,7 +67161,7 @@
     "errors": []
    },
    "tecnoempleo": {
-    "fetched": 16,
+    "fetched": 0,
     "candidates": 0,
     "accepted": 0,
     "discarded": 0,
