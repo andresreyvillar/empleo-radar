@@ -62629,10 +62629,10 @@
    "reason": "text:excluded:ingles fluido"
   },
   "indeed:8df27b8337aec568": {
-   "first_seen": "2026-12-15T03:08:41+00:00",
+   "first_seen": "2026-12-15T10:47:14+00:00",
    "title": "Technical Project Manager",
-   "accepted": true,
-   "reason": ""
+   "accepted": false,
+   "reason": "ai:Se descarta porque pide «Formación en ASIR, DAM, DAW o formación técnica equivalente» y pruebas de APIs REST con Postman, HTTP, JSON y SQL, que es un perfil técnico. Además está en Madrid con solo "
   },
   "indeed:17e9375ea8152937": {
    "first_seen": "2026-12-15T03:08:41+00:00",
@@ -63567,6 +63567,78 @@
   "tecnoempleo:rf-13531552121bb34ff949": {
    "first_seen": "2026-12-15T10:46:09+00:00",
    "title": "Technical Lead de Data & Analytics",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4502639255": {
+   "first_seen": "2026-12-15T10:47:55+00:00",
+   "title": "Project Manager (Capex)",
+   "accepted": false,
+   "reason": "location:sin especificar-outside-allowed-area"
+  },
+  "linkedin:4500392956": {
+   "first_seen": "2026-12-15T10:47:55+00:00",
+   "title": "IT Infrastructure PMO",
+   "accepted": false,
+   "reason": "location:sin especificar-outside-allowed-area"
+  },
+  "linkedin:4500399607": {
+   "first_seen": "2026-12-15T10:47:55+00:00",
+   "title": "PMO Digital (H/M)",
+   "accepted": false,
+   "reason": "location:sin especificar-outside-allowed-area"
+  },
+  "linkedin:4500389778": {
+   "first_seen": "2026-12-15T10:47:55+00:00",
+   "title": "Técnico/a de Proyectos",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4501462296": {
+   "first_seen": "2026-12-15T10:47:55+00:00",
+   "title": "Técnico/a de Obra Industrial Junior – San Cibrao",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4501291212": {
+   "first_seen": "2026-12-15T10:47:55+00:00",
+   "title": "Operations Supervisor",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4502624825": {
+   "first_seen": "2026-12-15T10:47:55+00:00",
+   "title": "Ingeniero Agrónomo Superior | A Coruña | 16880303",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4501253669": {
+   "first_seen": "2026-12-15T10:47:55+00:00",
+   "title": "Production Planning And Control Manager",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4501944217": {
+   "first_seen": "2026-12-15T10:47:55+00:00",
+   "title": "Jefe/a de taller – Maquinaria generalista y de elevación",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4500312170": {
+   "first_seen": "2026-12-15T10:47:55+00:00",
+   "title": "Arquitecto/a para revisión de proyectos GLC",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4501937767": {
+   "first_seen": "2026-12-15T10:47:55+00:00",
+   "title": "Administrativo/a de Coordinación de actividades empresariales Ourense (f/m/d) 1",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4501971303": {
+   "first_seen": "2026-12-15T10:47:55+00:00",
+   "title": "Técnico/a Ofertas y Licitaciones Junior",
    "accepted": false,
    "reason": "title"
   }
@@ -66740,20 +66812,51 @@
    "ai_reason": "El título «Jefe de Proyecto - REMOTO» indica que es un puesto de gestión de proyectos en remoto, así que se acepta aunque esté en Madrid. Como el anuncio no tiene descripción, no se puede saber el sector, los requisitos técnicos, el idioma ni el nivel de experiencia que pide, y por eso el encaje es moderado.",
    "fingerprint": "jefe de proyecto - remoto|ad4 octogono",
    "notified_at": "2026-12-12T13:54:39+00:00"
+  },
+  {
+   "id": "linkedin:4501995369",
+   "source": "linkedin",
+   "title": "Project Manager – Innovation & Business Growth.",
+   "company": "Startups.st 🐦🔥",
+   "location": "Galicia / Galiza, España",
+   "url": "https://www.linkedin.com/jobs/view/4501995369",
+   "description": "",
+   "posted": "2026-12-14",
+   "remote_flag": false,
+   "labels": [],
+   "score": 50,
+   "modality": "galicia",
+   "workplace": "sin especificar",
+   "signals": [
+    "+Experiencia coordinando a muchas partes a la vez (clientes, proveedores, bancos, aseguradoras y aduanas)",
+    "+Proyectos propios de mejora de procesos: CRM, gestión documental y portales de cliente y proveedor",
+    "+Google Project Management Certificate y reside en Galicia",
+    "-El anuncio no tiene descripción: requisitos, idioma y modalidad desconocidos",
+    "-La parte de «Business Growth» puede tener un componente comercial o de desarrollo de negocio que ella no ha ejercido",
+    "-No ha trabajado antes como PM en tecnología ni con startups"
+   ],
+   "details": {
+    "requisitos": [],
+    "ofrecen": [],
+    "claves": {}
+   },
+   "ai_reason": "El anuncio solo dice «Project Manager – Innovation & Business Growth» en «Galicia / Galiza» y no trae descripción. No se cumple ningún motivo de rechazo, pero tampoco se pueden comprobar la provincia, la modalidad, los requisitos técnicos ni el nivel de inglés: conviene que la candidata lo revise y confirme esos datos.",
+   "fingerprint": "project manager – innovation & business growth.|startups.st 🐦🔥",
+   "notified_at": "2026-12-15T10:47:14+00:00"
   }
  ],
  "last_run": {
-  "at": "2026-12-15T10:46:09+00:00",
+  "at": "2026-12-15T10:48:04+00:00",
   "stats": {
    "linkedin": {
-    "fetched": 20,
-    "candidates": 2,
+    "fetched": 60,
+    "candidates": 3,
     "accepted": 0,
     "discarded": 0,
     "queued": 0,
     "ai_rejected": 0,
     "errors": [
-     "rate limited during 'project manager' page 2"
+     "rate limited during 'gestor de proyectos' page 0"
     ]
    },
    "indeed": {
@@ -66781,88 +66884,8 @@
    "sent": 0,
    "pending": 0
   },
-  "review_pending": 2
+  "review_pending": 0
  },
  "pending_email": [],
- "review_queue": [
-  {
-   "id": "indeed:8df27b8337aec568",
-   "source": "indeed",
-   "title": "Technical Project Manager",
-   "company": "DIGITAL VIRGO",
-   "location": "Madrid, MD, ES",
-   "url": "https://es.indeed.com/viewjob?jk=8df27b8337aec568",
-   "description": "Descripción de la empresa ¿Quiénes somos?\n\nEl Grupo Digital Virgo es especialista mundial en pagos móviles a través de soluciones de facturación de operadores de telecomunicaciones. Respondiendo así, a la creciente necesidad de pagos digitales utilizando un canal transaccional simple que es rápido, seguro y está disponible en todo el mundo.\n\nCuando te unes a Digital Virgo, te estás integrando a un grupo global innovador con equipos locales que colaboran diariamente gracias a sus habilidades complementarias. Nuestros equipos provienen de entornos multiculturales y diversos; Esta diversidad enriquece nuestra empresa. Nos caracterizamos porque nuestro ambiente de trabajo es la mezcla perfecta entre proyectos ambiciosos y buen humor. Nos enorgullece centrarnos en el desarrollo y la iniciativa individual.\n\nSi quieres tener más información sobre nosotros y nuestro negocio puedes encontrarnos en digitalvirgo.com\n\nDescripción del empleo\n\nEn Digital Virgo buscamos un/a Technical Project Manager para participar en proyectos de integración con operadores de telecomunicaciones y partners tecnológicos en un entorno internacional.\n\n✅ ¿Cuáles serán tus funciones en el día a día?\n\nParticipar en la definición de requisitos técnicos y funcionales de los proyectos de integración con operadores de telecomunicaciones y partners.\nCoordinar y realizar el seguimiento de las diferentes fases de los proyectos, asegurando el cumplimiento de los plazos, compromisos y entregables.\nActuar como nexo entre los equipos técnicos, de negocio y partners externos, facilitando la comunicación y coordinación entre las diferentes partes.\nConfigurar nuevos servicios y ejecutar pruebas de APIs REST, pruebas de integración y de extremo a extremo (E2E).\nDocumentar los resultados de las pruebas y validar los ajustes técnicos antes de la puesta en producción de nuevos servicios.\nIdentificar y escalar posibles bloqueos, realizando el seguimiento de incidencias técnicas con operadores y partners hasta su resolución.\nColaborar en la monitorización y operación de la plataforma, revisando alertas y comunicando incidencias y cambios a los equipos implicados.\n\nRequisitos\n\n¿Qué buscamos?\n\nAlrededor de 2 años de experiencia en integraciones técnicas, soporte de aplicaciones, testing de software o gestión de proyectos tecnológicos.\nFormación en ASIR, DAM, DAW o formación técnica equivalente.\nExperiencia práctica en pruebas de APIs REST utilizando Postman, Bruno o herramientas similares.\nConocimientos de HTTP, JSON y SQL para la validación y análisis de datos.\nBuenas habilidades de comunicación, organización y resolución de problemas.\nCapacidad de organización, comunicación y gestión de diferentes proyectos simultáneamente.\nMentalidad analítica, curiosidad tecnológica y orientación a la resolución de problemas.\nIniciativa y ganas de seguir aprendiendo y desarrollándote profesionalmente.\n\n➕ Será un plus si tienes...\n\nExperiencia con herramientas de gestión de proyectos como Jira.\nExperiencia en el sector de las telecomunicaciones o en proyectos de integración con operadores y partners tecnológicos.\nNivel de inglés que te permita colaborar con equipos internacionales.\n\nInformación adicional\n\n¿ Qué ofrecemos?\n\nBuen ambiente laboral.\nCrecimiento profesional.\nHorario Flexible y Jornada Intensiva.\nTeletrabajo 1 día a la semana + una bolsa de 18 días al año.\nBeneficios sociales (ticket restaurante, seguro médico, seguro de vida).\nRemuneración atractiva y estabilidad laboral.\nFormar parte de un equipo en el que te sientas escuchado/a y donde puedas aportar nuevas ideas.",
-   "posted": "2026-12-14",
-   "remote_flag": false,
-   "labels": [],
-   "score": 69,
-   "modality": "remoto",
-   "workplace": "remoto",
-   "signals": [
-    "+Herramientas PM",
-    "+Encaja con perfil admin",
-    "+Gestión operativa",
-    "+Sector tecnológico"
-   ],
-   "details": {
-    "requisitos": [
-     "Alrededor de 2 años de experiencia en integraciones técnicas, soporte de aplicaciones, testing de software o gestión de proyectos tecnológicos.",
-     "Formación en ASIR, DAM, DAW o formación técnica equivalente.",
-     "Experiencia práctica en pruebas de APIs REST utilizando Postman, Bruno o herramientas similares.",
-     "Conocimientos de HTTP, JSON y SQL para la validación y análisis de datos.",
-     "Buenas habilidades de comunicación, organización y resolución de problemas.",
-     "Capacidad de organización, comunicación y gestión de diferentes proyectos simultáneamente.",
-     "Mentalidad analítica, curiosidad tecnológica y orientación a la resolución de problemas.",
-     "Iniciativa y ganas de seguir aprendiendo y desarrollándote profesionalmente.",
-     "Será un plus si tienes...",
-     "Experiencia con herramientas de gestión de proyectos como Jira.",
-     "Experiencia en el sector de las telecomunicaciones o en proyectos de integración con operadores y partners tecnológicos.",
-     "Nivel de inglés que te permita colaborar con equipos internacionales."
-    ],
-    "ofrecen": [
-     "Buen ambiente laboral.",
-     "Crecimiento profesional.",
-     "Horario Flexible y Jornada Intensiva.",
-     "Teletrabajo 1 día a la semana + una bolsa de 18 días al año.",
-     "Beneficios sociales (ticket restaurante, seguro médico, seguro de vida).",
-     "Remuneración atractiva y estabilidad laboral.",
-     "Formar parte de un equipo en el que te sientas escuchado/a y donde puedas aportar nuevas ideas."
-    ],
-    "claves": {
-     "salario": "Remuneración atractiva y estabilidad laboral.",
-     "horario": "Horario Flexible y Jornada Intensiva.",
-     "modalidad": "Teletrabajo 1 día a la semana + una bolsa de 18 días al año.",
-     "experiencia": "Alrededor de 2 años de experiencia en integraciones técnicas, soporte de aplicaciones, testing de software o gestión de proyectos tecnológicos."
-    }
-   },
-   "ai_reason": "",
-   "queued_at": "2026-12-15T03:08:41+00:00"
-  },
-  {
-   "id": "linkedin:4501995369",
-   "source": "linkedin",
-   "title": "Project Manager – Innovation & Business Growth.",
-   "company": "Startups.st 🐦🔥",
-   "location": "Galicia / Galiza, España",
-   "url": "https://www.linkedin.com/jobs/view/4501995369",
-   "description": "",
-   "posted": "2026-12-14",
-   "remote_flag": false,
-   "labels": [],
-   "score": 50,
-   "modality": "galicia",
-   "workplace": "sin especificar",
-   "signals": [
-    "Sin descripción disponible"
-   ],
-   "details": {
-    "requisitos": [],
-    "ofrecen": [],
-    "claves": {}
-   },
-   "ai_reason": "",
-   "queued_at": "2026-12-15T08:41:21+00:00"
-  }
- ]
+ "review_queue": []
 }
