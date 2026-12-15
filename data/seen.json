@@ -63431,6 +63431,78 @@
    "title": "Data Engineer con Inglés (Farma)",
    "accepted": false,
    "reason": "title"
+  },
+  "linkedin:4502626749": {
+   "first_seen": "2026-12-15T09:43:29+00:00",
+   "title": "Project Manager",
+   "accepted": false,
+   "reason": "location:sin especificar-outside-allowed-area"
+  },
+  "linkedin:4502637526": {
+   "first_seen": "2026-12-15T09:43:29+00:00",
+   "title": "Junior Project Manager (Real Estate / Tarragona)",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4500385937": {
+   "first_seen": "2026-12-15T09:43:29+00:00",
+   "title": "Ingeniero/a de gestión de proyectos (H/M)",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-2649182c8237d339e94f": {
+   "first_seen": "2026-12-15T09:43:44+00:00",
+   "title": "Business Analyst - Receivables & Factory",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-3ef41cb632eeb3bd8847": {
+   "first_seen": "2026-12-15T09:43:44+00:00",
+   "title": "Técnico/a de procesos",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-4d921b90b25933083447": {
+   "first_seen": "2026-12-15T09:43:44+00:00",
+   "title": "Desarrollador/a de Firmware",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-e4891fc8d23083e09d4b": {
+   "first_seen": "2026-12-15T09:43:44+00:00",
+   "title": "Técnico/a de Automatización y Robótica",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-38bd1d940290d3430c41": {
+   "first_seen": "2026-12-15T09:43:44+00:00",
+   "title": "SAP Funcional",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-3ffe19f462d3735ff64c": {
+   "first_seen": "2026-12-15T09:43:44+00:00",
+   "title": "Programador/a PLC Siemens Freelance",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-8b851d7dc22de3344243": {
+   "first_seen": "2026-12-15T09:43:44+00:00",
+   "title": "Programador/a Dynamics 365",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-a88b1cc8028ac3896d48": {
+   "first_seen": "2026-12-15T09:43:44+00:00",
+   "title": "Consultor/a Funcional Business Central",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-b31b1cab1214f33aae4e": {
+   "first_seen": "2026-12-15T09:43:44+00:00",
+   "title": "AI Software Engineer",
+   "accepted": false,
+   "reason": "title"
   }
  },
  "matches": [
@@ -66605,21 +66677,21 @@
   }
  ],
  "last_run": {
-  "at": "2026-12-15T08:41:29+00:00",
+  "at": "2026-12-15T09:43:44+00:00",
   "stats": {
    "linkedin": {
-    "fetched": 50,
-    "candidates": 4,
+    "fetched": 30,
+    "candidates": 1,
     "accepted": 0,
     "discarded": 0,
-    "queued": 1,
+    "queued": 0,
     "ai_rejected": 0,
     "errors": [
-     "rate limited during 'project manager' page 2"
+     "rate limited during 'project manager' page 0"
     ]
    },
    "indeed": {
-    "fetched": 38,
+    "fetched": 40,
     "candidates": 0,
     "accepted": 0,
     "discarded": 0,
@@ -66628,8 +66700,8 @@
     "errors": []
    },
    "tecnoempleo": {
-    "fetched": 53,
-    "candidates": 1,
+    "fetched": 61,
+    "candidates": 0,
     "accepted": 0,
     "discarded": 0,
     "queued": 0,
