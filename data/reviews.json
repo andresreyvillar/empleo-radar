@@ -1,3 +1,38 @@
 {
- "reviews": {}
+ "reviews": {
+  "indeed:8df27b8337aec568": {
+   "apta": false,
+   "encaje": 15,
+   "modalidad": "hibrido",
+   "motivo": "Se descarta porque pide «Formación en ASIR, DAM, DAW o formación técnica equivalente» y pruebas de APIs REST con Postman, HTTP, JSON y SQL, que es un perfil técnico. Además está en Madrid con solo «Teletrabajo 1 día a la semana», así que habría que ir a la oficina con regularidad.",
+   "fortalezas": [
+    "Coordinación de muchas partes externas (clientes, proveedores, bancos, aduanas) a la vez",
+    "Seguimiento de incidencias y retrasos con terceros hasta resolverlos",
+    "Control de plazos, entregables y documentación en un entorno internacional"
+   ],
+   "carencias": [
+    "Formación técnica en ASIR, DAM, DAW o equivalente",
+    "Experiencia práctica en pruebas de APIs REST (Postman) y conocimientos de HTTP, JSON y SQL",
+    "Presencia en Madrid casi toda la semana, incompatible con vivir en Pontevedra"
+   ],
+   "reviewed_at": "2026-12-15T08:39:18+01:00"
+  },
+  "linkedin:4501995369": {
+   "apta": true,
+   "encaje": 50,
+   "modalidad": "sin especificar",
+   "motivo": "El anuncio solo dice «Project Manager – Innovation & Business Growth» en «Galicia / Galiza» y no trae descripción. No se cumple ningún motivo de rechazo, pero tampoco se pueden comprobar la provincia, la modalidad, los requisitos técnicos ni el nivel de inglés: conviene que la candidata lo revise y confirme esos datos.",
+   "fortalezas": [
+    "Experiencia coordinando a muchas partes a la vez (clientes, proveedores, bancos, aseguradoras y aduanas)",
+    "Proyectos propios de mejora de procesos: CRM, gestión documental y portales de cliente y proveedor",
+    "Google Project Management Certificate y reside en Galicia"
+   ],
+   "carencias": [
+    "El anuncio no tiene descripción: requisitos, idioma y modalidad desconocidos",
+    "La parte de «Business Growth» puede tener un componente comercial o de desarrollo de negocio que ella no ha ejercido",
+    "No ha trabajado antes como PM en tecnología ni con startups"
+   ],
+   "reviewed_at": "2026-12-15T09:41:57+01:00"
+  }
+ }
 }
