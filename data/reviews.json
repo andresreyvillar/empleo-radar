@@ -1,38 +1,38 @@
 {
  "reviews": {
-  "indeed:8df27b8337aec568": {
-   "apta": false,
-   "encaje": 15,
-   "modalidad": "hibrido",
-   "motivo": "Se descarta porque pide «Formación en ASIR, DAM, DAW o formación técnica equivalente» y pruebas de APIs REST con Postman, HTTP, JSON y SQL, que es un perfil técnico. Además está en Madrid con solo «Teletrabajo 1 día a la semana», así que habría que ir a la oficina con regularidad.",
-   "fortalezas": [
-    "Coordinación de muchas partes externas (clientes, proveedores, bancos, aduanas) a la vez",
-    "Seguimiento de incidencias y retrasos con terceros hasta resolverlos",
-    "Control de plazos, entregables y documentación en un entorno internacional"
-   ],
-   "carencias": [
-    "Formación técnica en ASIR, DAM, DAW o equivalente",
-    "Experiencia práctica en pruebas de APIs REST (Postman) y conocimientos de HTTP, JSON y SQL",
-    "Presencia en Madrid casi toda la semana, incompatible con vivir en Pontevedra"
-   ],
-   "reviewed_at": "2026-12-15T08:39:18+01:00"
-  },
-  "linkedin:4501995369": {
+  "indeed:dfcd7a1d6b5e5566": {
    "apta": true,
-   "encaje": 50,
-   "modalidad": "sin especificar",
-   "motivo": "El anuncio solo dice «Project Manager – Innovation & Business Growth» en «Galicia / Galiza» y no trae descripción. No se cumple ningún motivo de rechazo, pero tampoco se pueden comprobar la provincia, la modalidad, los requisitos técnicos ni el nivel de inglés: conviene que la candidata lo revise y confirme esos datos.",
+   "encaje": 40,
+   "modalidad": "remoto",
+   "motivo": "Cumple los criterios porque ofrece \"100 % teletrabajo\" y es un puesto de dirección de proyectos no técnico (\"no necesitas configurar\"), pero el encaje es bajo porque pide \"al menos 5 años dirigiendo implantaciones ERP\" y montar una PMO desde cero.",
    "fortalezas": [
-    "Experiencia coordinando a muchas partes a la vez (clientes, proveedores, bancos, aseguradoras y aduanas)",
-    "Proyectos propios de mejora de procesos: CRM, gestión documental y portales de cliente y proveedor",
-    "Google Project Management Certificate y reside en Galicia"
+    "Experiencia real en la parte contractual y económica: plazos, facturación, cobro, avales e incidencias con clientes",
+    "Negociación con clientes y coordinación de muchas partes a la vez, gestionando retrasos sin romper la relación",
+    "Rigor documental y procesos propios (gestión documental, formación de compañeras), útil para definir plantillas e informes"
    ],
    "carencias": [
-    "El anuncio no tiene descripción: requisitos, idioma y modalidad desconocidos",
-    "La parte de «Business Growth» puede tener un componente comercial o de desarrollo de negocio que ella no ha ejercido",
-    "No ha trabajado antes como PM en tecnología ni con startups"
+    "5+ años dirigiendo implantaciones ERP; no tiene experiencia formal como PM",
+    "Conocimiento funcional de Business Central/NAV; ella es usuaria de SAP",
+    "Experiencia definiendo e implantando metodologías (SureStep, PMI, Prince2); solo tiene el certificado de Google"
    ],
-   "reviewed_at": "2026-12-15T09:41:57+01:00"
+   "reviewed_at": "2026-12-16T09:17:44+01:00"
+  },
+  "indeed:5774ca07fc50b363": {
+   "apta": false,
+   "encaje": 45,
+   "modalidad": "remoto",
+   "motivo": "Es 100 % remoto y para perfil junior, pero entre los requisitos mínimos exige \"Grado en Informática, Tecnologías de la Información o un campo relacionado\" y \"al menos dos años de experiencia en el sector de la consultoría tecnológica\", además de una entrevista técnica. Pide formación técnica, y su Derecho Económico-Empresarial no la cubre.",
+   "fortalezas": [
+    "Seguimiento de incidencias, riesgos, plazos y reporting en pedidos internacionales con 7+ partes implicadas",
+    "Excel avanzado, experiencia con CRM y proyecto de mejora del CRM con IT",
+    "Google Project Management Certificate e inglés B2, el nivel que pide la oferta"
+   ],
+   "carencias": [
+    "Grado en Informática/TI (requisito mínimo)",
+    "2 años en consultoría tecnológica",
+    "Power BI y análisis de modelos de datos en sistemas complejos (también Power Automate y Azure deseables)"
+   ],
+   "reviewed_at": "2026-12-16T09:17:53+01:00"
   }
  }
 }
