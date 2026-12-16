@@ -63049,10 +63049,10 @@
    "reason": "title"
   },
   "indeed:5774ca07fc50b363": {
-   "first_seen": "2026-12-16T08:16:49+00:00",
+   "first_seen": "2026-12-16T08:18:23+00:00",
    "title": "PMO Analyst",
-   "accepted": true,
-   "reason": ""
+   "accepted": false,
+   "reason": "ai:Es 100 % remoto y para perfil junior, pero entre los requisitos mínimos exige \"Grado en Informática, Tecnologías de la Información o un campo relacionado\" y \"al menos dos años de experiencia en el "
   },
   "tecnoempleo:rf-00f31192424153deb945": {
    "first_seen": "2026-12-16T08:16:55+00:00",
@@ -66315,51 +66315,7 @@
    "ai_reason": "El anuncio solo dice «Project Manager – Innovation & Business Growth» en «Galicia / Galiza» y no trae descripción. No se cumple ningún motivo de rechazo, pero tampoco se pueden comprobar la provincia, la modalidad, los requisitos técnicos ni el nivel de inglés: conviene que la candidata lo revise y confirme esos datos.",
    "fingerprint": "project manager – innovation & business growth.|startups.st 🐦🔥",
    "notified_at": "2026-12-15T10:47:14+00:00"
-  }
- ],
- "last_run": {
-  "at": "2026-12-16T08:16:55+00:00",
-  "stats": {
-   "linkedin": {
-    "fetched": 10,
-    "candidates": 0,
-    "accepted": 0,
-    "discarded": 0,
-    "queued": 0,
-    "ai_rejected": 0,
-    "errors": [
-     "rate limited during 'project manager' page 1"
-    ]
-   },
-   "indeed": {
-    "fetched": 88,
-    "candidates": 1,
-    "accepted": 0,
-    "discarded": 0,
-    "queued": 1,
-    "ai_rejected": 0,
-    "errors": []
-   },
-   "tecnoempleo": {
-    "fetched": 83,
-    "candidates": 1,
-    "accepted": 0,
-    "discarded": 0,
-    "queued": 0,
-    "ai_rejected": 0,
-    "errors": []
-   }
   },
-  "mail": {
-   "status": "desactivado (--no-mail)",
-   "error": "",
-   "sent": 0,
-   "pending": 0
-  },
-  "review_pending": 2
- },
- "pending_email": [],
- "review_queue": [
   {
    "id": "indeed:dfcd7a1d6b5e5566",
    "source": "indeed",
@@ -66367,18 +66323,20 @@
    "company": "Innova Advanced Consulting",
    "location": "Madrid, MD, ES",
    "url": "https://es.indeed.com/viewjob?jk=dfcd7a1d6b5e5566",
-   "description": "¿Crees que un proyecto ERP sale bien cuando se cumple lo firmado (alcance, hitos, plazos y facturación) y el cliente acaba contento? ¿Y te apetece construir desde cero cómo se dirigen los proyectos en una empresa que está creciendo? Sigue leyendo.\n\nEn Innova llevamos más de 23 años en el ecosistema Microsoft Dynamics, de Navision a Business Central. Somos cerca de 50 personas, trabajamos con pymes y, además del ERP, cubrimos Microsoft 365, Azure e IA. En los últimos años hemos pasado a trabajar directamente con el cliente final y el equipo de consultoría ha crecido rápido. Ahora necesitamos a alguien que dirija y controle nuestra cartera de implantaciones y que nos ayude a definir cómo queremos hacerlo.\n\nEl reto\n\nNo vas a heredar una PMO montada: la vas a construir tú. Metodología, plantillas, actas, informes de estado, proceso de cambios de alcance… Queremos que traigas lo que te ha funcionado y lo hagas calar en el equipo.\n\nTu día a día\n\nDirigir de forma transversal nuestras implantaciones y migraciones de Business Central (unos 20 proyectos activos), partiendo del contrato: alcance, hitos, entregas y calendario.\nSer la referencia del cliente en la dirección del proyecto: seguimientos, comités y relación con sus responsables, incluida su dirección.\nAnticipar riesgos y retrasos, averiguar sus causas y actuar antes de que afecten a la planificación, a los recursos o a la facturación.\nGestionar con firmeza y mano izquierda los retrasos del cliente y sus consecuencias, dejando constancia de todo lo que quede fuera de alcance.\nNegociar y formalizar cambios de alcance, ampliaciones y anexos al contrato.\nAsegurar el cierre y la aceptación de los hitos para que la facturación salga cuando toca.\nControlar horas, desviaciones y rentabilidad, e informar a dirección del estado de la cartera.\nCoordinarte con consultoría, que se encarga de la ejecución y la calidad de la solución, y con comercial, que te traspasa el proyecto una vez vendido.\n\nLo que buscamos\n\nAl menos 5 años dirigiendo implantaciones ERP, idealmente de Business Central / NAV y en un partner.\nExperiencia real en la parte contractual y económica: hitos, facturación, peticiones de cambio y anexos.\nCapacidad de negociación y soltura para decirle a un cliente \"esto no entra\" o \"esto tiene un impacto\" sin romper la relación.\nConocimiento funcional de BC suficiente para discutir el alcance con criterio (no necesitas configurar).\nExperiencia definiendo o implantando metodología de proyectos (SureStep, PMI, Prince2 o híbridas).\nRigor y orden: actas, informes y seguimiento son tu forma natural de trabajar.\nNo buscamos a un consultor funcional que además lleve proyectos. La ejecución de la solución es responsabilidad de consultoría; la tuya es que el proyecto se cumpla tal como se firmó. Si además te gusta aportar en el diseño de soluciones, habrá espacio, pero no es el foco.\n\nLo que ofrecemos\n\nContrato indefinido.\nUn puesto nuevo, con impacto directo en cómo crece la compañía.\nJornada intensiva en julio y agosto y todos los viernes del año.\n24 días laborables de vacaciones.\n100 % teletrabajo.\nFormación y certificaciones Microsoft.\nUn equipo cercano en una empresa que está creciendo.",
+   "description": "¿Crees que un proyecto ERP sale bien cuando se cumple lo firmado (alcance, hitos, plazos y facturación) y el cliente acaba contento? ¿Y te apetece construir desde cero cómo se dirigen los proyectos en una empresa que está creciendo? Sigue leyendo.\n\nEn Innova llevamos más de 23 años en el ecosistema Microsoft Dynamics, de Navision a Business Central. Somos cerca de 50 personas, trabajamos con pymes",
    "posted": "2026-12-15",
    "remote_flag": true,
    "labels": [],
-   "score": 61,
+   "score": 40,
    "modality": "remoto",
    "workplace": "remoto",
    "signals": [
-    "+Certificación PM",
-    "+Encaja con perfil admin",
-    "+Gestión operativa",
-    "-Componente IT"
+    "+Experiencia real en la parte contractual y económica: plazos, facturación, cobro, avales e incidencias con clientes",
+    "+Negociación con clientes y coordinación de muchas partes a la vez, gestionando retrasos sin romper la relación",
+    "+Rigor documental y procesos propios (gestión documental, formación de compañeras), útil para definir plantillas e informes",
+    "-5+ años dirigiendo implantaciones ERP; no tiene experiencia formal como PM",
+    "-Conocimiento funcional de Business Central/NAV; ella es usuaria de SAP",
+    "-Experiencia definiendo e implantando metodologías (SureStep, PMI, Prince2); solo tiene el certificado de Google"
    ],
    "details": {
     "requisitos": [
@@ -66405,58 +66363,52 @@
      "contrato": "Dirigir de forma transversal nuestras implantaciones y migraciones de Business Central (unos 20 proyectos activos), partiendo del contrato: alcance, hitos, entregas y calendario."
     }
    },
-   "ai_reason": "",
-   "queued_at": "2026-12-16T02:47:45+00:00"
-  },
-  {
-   "id": "indeed:5774ca07fc50b363",
-   "source": "indeed",
-   "title": "PMO Analyst",
-   "company": "Expertos en Ciberseguridad, Red Team y Ciberinteligencia",
-   "location": "Madrid, MD, ES",
-   "url": "https://es.indeed.com/viewjob?jk=5774ca07fc50b363",
-   "description": "Resumen\n===========\n\nEn Tarlogic nos enfocamos en la mejora continua y nuestro equipo de PMO juega un papel esencial en este proceso.\n\nBuscamos un/a Junior PMO que apoye la gestión transversal de incidencias y riesgos en la ejecución de proyectos dentro de nuestros departamentos operativos. Serás parte del equipo encargado de mejorar los procesos y mantener informada a la Dirección Corporativa sobre el rendimiento de las áreas a través de la recopilación y análisis de información , métricas e indicadores del progresos de los proyectos.\n\n¿Cuáles serán tus funciones principales?\n--------------------------------------------\n\nDar apoyo en el seguimiento de proyectos .\nApoyar el análisis de la carga de trabajo y de las performances de los equipos.\nColaborar en el análisis y seguimiento del grado de avance de los proyectos, junto con en la identificación de riesgos e incidencias.\nApoyo en la identificación y gestión de riesgos e incidencias .\nRecopilar, mantener y comunicar de las lecciones aprendidas en cada análisis.\nDesarrollar y mantener las herramientas de análisis de datos utilizadas por la PMO.\nElaborar reportes y documentación relacionada con el estado de los proyectos.\n\n¿Por qué unirte a Tarlogic?\n-------------------------------\n\nOfrecemos contrato indefinido, salario entre 28.000€ - 33.000€ brutos anuales, trabajo 100 % remoto con acceso a nuestras oficinas en Santiago y Madrid, plus de teletrabajo y retribución flexible (tarjeta restaurante, guardería, transporte, seguro médico).\n\nAdemás en Tarlogic, trabajar en proyectos que te desafían, aprender y crecer mientras disfrutas del equilibrio entre vida personal y profesional no son solo palabras: es lo que vivimos cada día.\n\nTu tiempo importa. Podrás organizar tu semana en 4 o 5 días, disfrutar de flexibilidad horaria real , jornada intensiva los viernes y durante el verano, 24 días de vacaciones más 6 festivos de libre elección y el día de tu cumpleaños libre.\n\nBuscamos tu desarrollo profesional. Tendrás formación continua, acceso a certificaciones, clases de inglés y presupuesto para acudir a congresos o eventos del sector. Además, contarás con un plan de carrera con objetivos definidos y seguimiento individualizado , pensado para que tu crecimiento sea claro y medible.\n\n¿Cómo será el proceso de selección?\n---------------------------------------\n\nQueremos que descubras cómo es trabajar en Tarlogic desde el primer momento. El proceso será online y consta de:\n\nEntrevista con HR en la que te explicaremos más información sobre Tarlogic y la vacante.\nEntrevista técnica en la que el equipo podrá valorar tus conocimientos técnicos y tendréis la oportunidad de conoceros.\n\nRequisitos\n==============\n\nRequisitos mínimos:\n-----------------------\n\nGrado en Informática , Tecnologías de la Información o un campo relacionado.\nAl menos dos años de experiencia en el sector de la consultoría tecnológica.\nConocimiento de los principios de gestión de proyecto .\nCapacidad de análisis de datos y comprensión de modelos de datos y cómo fluyen a través de sistemas complejos.\nUso avanzado de Excel y PowerBI .\nHabilidades organizativas, proactividad y comunicación fluida.\nNivel de inglés B2 (se realizará una prueba durante la entrevista).\n\nRequisitos deseables:\n-------------------------\n\nConocimientos en el ámbito de la ciberseguridad .\nExperiencia en gestión de grupos de usuarios y perfiles .\nFamiliaridad con herramientas como Power Automate y Azure Functions .\nExperiencia como usuario avanzado en soluciones PPM .\nExperiencia trabajando con herramientas CRM .\nExperiencia en análisis de riesgos .\nHabilidad para elaborar informes y comunicaciones dirigidas a perfiles ejecutivos.",
-   "posted": "2026-12-15",
-   "remote_flag": true,
-   "labels": [],
-   "score": 70,
-   "modality": "remoto",
-   "workplace": "remoto",
-   "signals": [
-    "+Junior / sin experiencia previa",
-    "+Encaja con perfil admin",
-    "+Gestión operativa",
-    "+Sector tecnológico",
-    "+Inglés intermedio suficiente",
-    "-Componente IT"
-   ],
-   "details": {
-    "requisitos": [
-     "Grado en Informática , Tecnologías de la Información o un campo relacionado.",
-     "Al menos dos años de experiencia en el sector de la consultoría tecnológica.",
-     "Conocimiento de los principios de gestión de proyecto .",
-     "Capacidad de análisis de datos y comprensión de modelos de datos y cómo fluyen a través de sistemas complejos.",
-     "Uso avanzado de Excel y PowerBI .",
-     "Habilidades organizativas, proactividad y comunicación fluida.",
-     "Nivel de inglés B2 (se realizará una prueba durante la entrevista).",
-     "Conocimientos en el ámbito de la ciberseguridad .",
-     "Experiencia en gestión de grupos de usuarios y perfiles .",
-     "Familiaridad con herramientas como Power Automate y Azure Functions .",
-     "Experiencia como usuario avanzado en soluciones PPM .",
-     "Experiencia trabajando con herramientas CRM ."
-    ],
-    "ofrecen": [
-     "Ofrecemos contrato indefinido, salario entre 28.000€ - 33.000€ brutos anuales, trabajo 100 % remoto con acceso a nuestras oficinas en Santiago y Madrid, plus de teletrabajo y retribución flexible (tarjeta restaurante, gu",
-     "Además en Tarlogic, trabajar en proyectos que te desafían, aprender y crecer mientras disfrutas del equilibrio entre vida personal y profesional no son solo palabras: es lo que vivimos cada día.",
-     "Tu tiempo importa. Podrás organizar tu semana en 4 o 5 días, disfrutar de flexibilidad horaria real , jornada intensiva los viernes y durante el verano, 24 días de vacaciones más 6 festivos de libre elección y el día de ",
-     "Buscamos tu desarrollo profesional. Tendrás formación continua, acceso a certificaciones, clases de inglés y presupuesto para acudir a congresos o eventos del sector. Además, contarás con un plan de carrera con objetivos"
-    ],
-    "claves": {
-     "experiencia": "Al menos dos años de experiencia en el sector de la consultoría tecnológica."
-    }
-   },
-   "ai_reason": "",
-   "queued_at": "2026-12-16T08:16:49+00:00"
+   "ai_reason": "Cumple los criterios porque ofrece \"100 % teletrabajo\" y es un puesto de dirección de proyectos no técnico (\"no necesitas configurar\"), pero el encaje es bajo porque pide \"al menos 5 años dirigiendo implantaciones ERP\" y montar una PMO desde cero.",
+   "fingerprint": "delivery manager erps|innova advanced",
+   "notified_at": "2026-12-16T08:18:23+00:00"
   }
- ]
+ ],
+ "last_run": {
+  "at": "2026-12-16T08:19:06+00:00",
+  "stats": {
+   "linkedin": {
+    "fetched": 10,
+    "candidates": 0,
+    "accepted": 0,
+    "discarded": 0,
+    "queued": 0,
+    "ai_rejected": 0,
+    "errors": [
+     "rate limited during 'project manager' page 1"
+    ]
+   },
+   "indeed": {
+    "fetched": 88,
+    "candidates": 0,
+    "accepted": 0,
+    "discarded": 0,
+    "queued": 0,
+    "ai_rejected": 0,
+    "errors": []
+   },
+   "tecnoempleo": {
+    "fetched": 83,
+    "candidates": 0,
+    "accepted": 0,
+    "discarded": 0,
+    "queued": 0,
+    "ai_rejected": 0,
+    "errors": []
+   }
+  },
+  "mail": {
+   "status": "desactivado (--no-mail)",
+   "error": "",
+   "sent": 0,
+   "pending": 0
+  },
+  "review_pending": 0
+ },
+ "pending_email": [],
+ "review_queue": []
 }
