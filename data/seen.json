@@ -62053,10 +62053,10 @@
    "reason": "location:sin especificar-outside-allowed-area"
   },
   "linkedin:4500725849": {
-   "first_seen": "2026-12-16T17:46:55+00:00",
+   "first_seen": "2026-12-17T07:13:36+00:00",
    "title": "Project Manager Interiorismo Retail",
-   "accepted": true,
-   "reason": ""
+   "accepted": false,
+   "reason": "ai:El título «Project Manager Interiorismo Retail» indica que el puesto consiste en gestionar obras e interiorismo de tiendas, lo que suele exigir un perfil técnico de obra o instalaciones. La ubicaci"
   },
   "linkedin:4501148828": {
    "first_seen": "2026-12-16T17:46:55+00:00",
@@ -62065,10 +62065,10 @@
    "reason": ""
   },
   "linkedin:4502163527": {
-   "first_seen": "2026-12-16T17:46:55+00:00",
+   "first_seen": "2026-12-17T07:13:36+00:00",
    "title": "Project Manager",
-   "accepted": true,
-   "reason": ""
+   "accepted": false,
+   "reason": "ai:El anuncio sitúa el puesto en «La Coruña», que está fuera de la provincia de Pontevedra, pero no tiene descripción ni dice la modalidad, así que no se puede confirmar que sea remoto o híbrido. Tamp"
   },
   "linkedin:4500766814": {
    "first_seen": "2026-12-16T17:46:55+00:00",
@@ -62083,10 +62083,10 @@
    "reason": "title"
   },
   "linkedin:4501830039": {
-   "first_seen": "2026-12-16T17:46:55+00:00",
+   "first_seen": "2026-12-17T07:13:36+00:00",
    "title": "Program Manager",
-   "accepted": true,
-   "reason": ""
+   "accepted": false,
+   "reason": "ai:La oferta está en La Coruña, fuera de Pontevedra, y como no tiene descripción no confirma que sea remota o híbrida; además, Chubb Fire & Security se dedica a instalaciones de protección contra ince"
   },
   "linkedin:4503039568": {
    "first_seen": "2026-12-16T17:46:55+00:00",
@@ -62727,6 +62727,30 @@
   "indeed:94f5843b7881a274": {
    "first_seen": "2026-12-17T07:12:12+00:00",
    "title": "VENDEDOR/A DEPORTISTA CICLISMO Decathlon Vigo",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4501612701": {
+   "first_seen": "2026-12-17T07:14:09+00:00",
+   "title": "Project Manager (French speaking)",
+   "accepted": false,
+   "reason": "location:sin especificar-outside-allowed-area"
+  },
+  "linkedin:4502165642": {
+   "first_seen": "2026-12-17T07:14:09+00:00",
+   "title": "HR Project Manager",
+   "accepted": false,
+   "reason": "location:sin especificar-outside-allowed-area"
+  },
+  "linkedin:4501638916": {
+   "first_seen": "2026-12-17T07:14:09+00:00",
+   "title": "Gestor de proyectos con inglés",
+   "accepted": false,
+   "reason": "location:sin especificar-outside-allowed-area"
+  },
+  "indeed:48b385403d4c2e9c": {
+   "first_seen": "2026-12-17T07:14:19+00:00",
+   "title": "Coordinador/a SAD - División ELA",
    "accepted": false,
    "reason": "title"
   }
@@ -65930,24 +65954,55 @@
    "ai_reason": "Cumple los criterios porque ofrece \"100 % teletrabajo\" y es un puesto de dirección de proyectos no técnico (\"no necesitas configurar\"), pero el encaje es bajo porque pide \"al menos 5 años dirigiendo implantaciones ERP\" y montar una PMO desde cero.",
    "fingerprint": "delivery manager erps|innova advanced",
    "notified_at": "2026-12-16T08:18:23+00:00"
+  },
+  {
+   "id": "linkedin:4501148828",
+   "source": "linkedin",
+   "title": "PMO junior (H/M)",
+   "company": "MIGSO-PCUBED",
+   "location": "Vigo",
+   "url": "https://www.linkedin.com/jobs/view/4501148828",
+   "description": "",
+   "posted": "2026-12-16",
+   "remote_flag": true,
+   "labels": [],
+   "score": 70,
+   "modality": "galicia",
+   "workplace": "sin especificar",
+   "signals": [
+    "+Puesto junior de PMO en una consultora con clientes externos, adecuado para un primer paso hacia Project Manager",
+    "+Experiencia coordinando a muchas partes, plazos, proveedores, incidencias y documentación en pedidos internacionales",
+    "+Google Project Management Certificate y manejo avanzado de Excel, SAP y CRM, útiles para el seguimiento y el reporting de un PMO",
+    "-El anuncio no tiene descripción: no se saben los requisitos de formación, idioma ni modalidad",
+    "-MIGSO-PCUBED suele trabajar en proyectos industriales (automoción, aeronáutica, energía) y podría preferir perfiles de ingeniería",
+    "-No tiene experiencia formal en un puesto de PMO o Project Manager"
+   ],
+   "details": {
+    "requisitos": [],
+    "ofrecen": [],
+    "claves": {}
+   },
+   "ai_reason": "El anuncio «PMO junior» en Vigo (provincia de Pontevedra, donde vale cualquier modalidad) es de una consultora de gestión de proyectos y no incumple ningún criterio obligatorio; como no tiene descripción, conviene comprobar si pide titulación técnica o un nivel de inglés superior al B2.",
+   "fingerprint": "pmo junior (h/m)|migso pcubed",
+   "notified_at": "2026-12-17T07:13:36+00:00"
   }
  ],
  "last_run": {
-  "at": "2026-12-17T07:12:15+00:00",
+  "at": "2026-12-17T07:14:25+00:00",
   "stats": {
    "linkedin": {
-    "fetched": 0,
-    "candidates": 0,
+    "fetched": 20,
+    "candidates": 3,
     "accepted": 0,
     "discarded": 0,
     "queued": 0,
     "ai_rejected": 0,
     "errors": [
-     "rate limited during 'project manager' page 0"
+     "rate limited during 'project manager' page 2"
     ]
    },
    "indeed": {
-    "fetched": 83,
+    "fetched": 74,
     "candidates": 0,
     "accepted": 0,
     "discarded": 0,
@@ -65971,110 +66026,8 @@
    "sent": 0,
    "pending": 0
   },
-  "review_pending": 4
+  "review_pending": 0
  },
  "pending_email": [],
- "review_queue": [
-  {
-   "id": "linkedin:4500725849",
-   "source": "linkedin",
-   "title": "Project Manager Interiorismo Retail",
-   "company": "El Corte Inglés",
-   "location": "Vigo",
-   "url": "https://www.linkedin.com/jobs/view/4500725849",
-   "description": "",
-   "posted": "2026-12-15",
-   "remote_flag": true,
-   "labels": [],
-   "score": 50,
-   "modality": "galicia",
-   "workplace": "sin especificar",
-   "signals": [
-    "Sin descripción disponible"
-   ],
-   "details": {
-    "requisitos": [],
-    "ofrecen": [],
-    "claves": {}
-   },
-   "ai_reason": "",
-   "queued_at": "2026-12-16T17:46:55+00:00"
-  },
-  {
-   "id": "linkedin:4501148828",
-   "source": "linkedin",
-   "title": "PMO junior (H/M)",
-   "company": "MIGSO-PCUBED",
-   "location": "Vigo",
-   "url": "https://www.linkedin.com/jobs/view/4501148828",
-   "description": "",
-   "posted": "2026-12-16",
-   "remote_flag": true,
-   "labels": [],
-   "score": 58,
-   "modality": "galicia",
-   "workplace": "sin especificar",
-   "signals": [
-    "+Junior / sin experiencia previa",
-    "Sin descripción disponible"
-   ],
-   "details": {
-    "requisitos": [],
-    "ofrecen": [],
-    "claves": {}
-   },
-   "ai_reason": "",
-   "queued_at": "2026-12-16T17:46:55+00:00"
-  },
-  {
-   "id": "linkedin:4502163527",
-   "source": "linkedin",
-   "title": "Project Manager",
-   "company": "EGA CONSULTORES",
-   "location": "La Coruña",
-   "url": "https://www.linkedin.com/jobs/view/4502163527",
-   "description": "",
-   "posted": "2026-12-16",
-   "remote_flag": true,
-   "labels": [],
-   "score": 50,
-   "modality": "galicia",
-   "workplace": "sin especificar",
-   "signals": [
-    "Sin descripción disponible"
-   ],
-   "details": {
-    "requisitos": [],
-    "ofrecen": [],
-    "claves": {}
-   },
-   "ai_reason": "",
-   "queued_at": "2026-12-16T17:46:55+00:00"
-  },
-  {
-   "id": "linkedin:4501830039",
-   "source": "linkedin",
-   "title": "Program Manager",
-   "company": "Chubb Fire & Security",
-   "location": "La Coruña",
-   "url": "https://www.linkedin.com/jobs/view/4501830039",
-   "description": "",
-   "posted": "2026-12-15",
-   "remote_flag": false,
-   "labels": [],
-   "score": 50,
-   "modality": "galicia",
-   "workplace": "sin especificar",
-   "signals": [
-    "Sin descripción disponible"
-   ],
-   "details": {
-    "requisitos": [],
-    "ofrecen": [],
-    "claves": {}
-   },
-   "ai_reason": "",
-   "queued_at": "2026-12-16T17:46:55+00:00"
-  }
- ]
+ "review_queue": []
 }
