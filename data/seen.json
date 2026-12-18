@@ -1,125 +1,5 @@
 {
  "seen": {
-  "linkedin:4449466890": {
-   "first_seen": "2026-09-19T11:46:59+00:00",
-   "title": "CSA Project Manager",
-   "accepted": false,
-   "reason": "degree:licenciatura en ingenier"
-  },
-  "linkedin:4469529106": {
-   "first_seen": "2026-09-19T11:46:59+00:00",
-   "title": "SUPERVISOR/A MECÁNICO/A - PROYECTOS INDUSTRIALES",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4469519331": {
-   "first_seen": "2026-09-19T11:46:59+00:00",
-   "title": "SUPERVISOR/A CIVIL - PROYECTOS INDUSTRIALES",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4468085653": {
-   "first_seen": "2026-09-19T11:46:59+00:00",
-   "title": "Key Account Manager — Contratación Internacional en Origen",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4467823594": {
-   "first_seen": "2026-09-19T11:46:59+00:00",
-   "title": "Senior Process Engineer: Epitaxy (III-V Foundry)",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4449463896": {
-   "first_seen": "2026-09-19T11:47:00+00:00",
-   "title": "Project Manager",
-   "accepted": false,
-   "reason": "location:sin especificar-outside-allowed-area"
-  },
-  "linkedin:4469172898": {
-   "first_seen": "2026-09-19T11:47:00+00:00",
-   "title": "Site Activation  Coordinator, Spain",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4469136000": {
-   "first_seen": "2026-09-19T11:47:00+00:00",
-   "title": "Técnico/a de Organización y Coordinación de Eventos Sociales y Educativos",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4469181655": {
-   "first_seen": "2026-09-19T11:47:00+00:00",
-   "title": "Site Activation  Coordinator, Spain",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4467825239": {
-   "first_seen": "2026-09-19T11:47:00+00:00",
-   "title": "Gestor/a de Proyectos - Albacete",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4468014271": {
-   "first_seen": "2026-09-19T11:47:02+00:00",
-   "title": "Clinical Research Project Officer",
-   "accepted": false,
-   "reason": "location:presencial-outside-allowed-area"
-  },
-  "linkedin:4458953996": {
-   "first_seen": "2026-09-19T11:47:02+00:00",
-   "title": "Beca Dpto. Producción",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4466957889": {
-   "first_seen": "2026-09-19T11:47:02+00:00",
-   "title": "Consultor Agile Tecnológico (Microsoft 365 & Power BI)",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4469244642": {
-   "first_seen": "2026-09-19T11:47:02+00:00",
-   "title": "Project (R&D) Manager",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4466690150": {
-   "first_seen": "2026-09-19T11:47:02+00:00",
-   "title": "Senior Digital Transformation",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4447269921": {
-   "first_seen": "2026-09-19T11:47:04+00:00",
-   "title": "Health Program Manager en Barcelona (m/f/d)",
-   "accepted": false,
-   "reason": "text:excluded:idiomas (ingles, espanol y aleman"
-  },
-  "linkedin:4469199007": {
-   "first_seen": "2026-09-19T11:47:04+00:00",
-   "title": "Operational Excellence Partner",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4449752908": {
-   "first_seen": "2026-09-19T11:47:05+00:00",
-   "title": "Senior Program Manager.",
-   "accepted": false,
-   "reason": "text:excluded:fluent in english"
-  },
-  "linkedin:4466279325": {
-   "first_seen": "2026-09-19T11:47:05+00:00",
-   "title": "AD, Tech Product Management -Solution Delivery (Authoring & Planning)",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4429697217": {
-   "first_seen": "2026-09-19T11:47:05+00:00",
-   "title": "Project Controls Manager",
-   "accepted": false,
-   "reason": "title"
-  },
   "linkedin:4469536591": {
    "first_seen": "2026-09-19T15:16:36+00:00",
    "title": "Jefe/a de proyecto SAP para Sector Sanitario (m/f/d)",
@@ -62369,6 +62249,240 @@
    "title": "Técnico/a informático/a (sust. IT)",
    "accepted": false,
    "reason": "title"
+  },
+  "indeed:d69fadec2bedc0d4": {
+   "first_seen": "2026-12-18T13:36:34+00:00",
+   "title": "Digital Project Manager",
+   "accepted": false,
+   "reason": "location:hibrido-outside-allowed-area"
+  },
+  "indeed:38cb94134ac291d6": {
+   "first_seen": "2026-12-18T13:36:34+00:00",
+   "title": "PROJECT MANAGER PARA TRABAJAR EN ARGENTINA",
+   "accepted": true,
+   "reason": ""
+  },
+  "indeed:b0a1475374a92ed1": {
+   "first_seen": "2026-12-18T13:36:34+00:00",
+   "title": "Desarrollador/a Frontend Angular, Remoto",
+   "accepted": false,
+   "reason": "title"
+  },
+  "indeed:74ac7fed8f52ca4b": {
+   "first_seen": "2026-12-18T13:36:34+00:00",
+   "title": "Docente de Electricidad, Fontanería y Climatización",
+   "accepted": false,
+   "reason": "title"
+  },
+  "indeed:9a12cf7b5b61c281": {
+   "first_seen": "2026-12-18T13:36:34+00:00",
+   "title": "Docente de Electricidad, Fontanería y Climatización",
+   "accepted": false,
+   "reason": "title"
+  },
+  "indeed:73b16306dd86693d": {
+   "first_seen": "2026-12-18T13:36:34+00:00",
+   "title": "Coordinador de Gestión económica y financiera",
+   "accepted": false,
+   "reason": "title"
+  },
+  "indeed:fb177a1ca2861292": {
+   "first_seen": "2026-12-18T13:36:34+00:00",
+   "title": "Ingeniero/a Eléctrico/a- Proyectos Industriales",
+   "accepted": false,
+   "reason": "title"
+  },
+  "indeed:4ff49257e7c7a876": {
+   "first_seen": "2026-12-18T13:36:34+00:00",
+   "title": "Data & AI Engineer",
+   "accepted": false,
+   "reason": "title"
+  },
+  "indeed:25e91c84feb17496": {
+   "first_seen": "2026-12-18T13:36:34+00:00",
+   "title": "Desarrollador /a Senior Java – Producto Propio",
+   "accepted": false,
+   "reason": "title"
+  },
+  "indeed:496ab51d40a6d576": {
+   "first_seen": "2026-12-18T13:36:34+00:00",
+   "title": "Cocinero",
+   "accepted": false,
+   "reason": "title"
+  },
+  "indeed:552aa629e31f0326": {
+   "first_seen": "2026-12-18T13:36:34+00:00",
+   "title": "Coordinador/a de Eventos",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-81481c162213d3734840": {
+   "first_seen": "2026-12-18T13:36:40+00:00",
+   "title": "Programador/a en Adobe Campaign Classic",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-468b189bb2a4636ddc40": {
+   "first_seen": "2026-12-18T13:36:40+00:00",
+   "title": "Administrador/a BBDD IBM DB2 LUW",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-0fb7132ae2eda370db41": {
+   "first_seen": "2026-12-18T13:36:40+00:00",
+   "title": "Analista Programador NAVISION",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-d3d3160f023a13670844": {
+   "first_seen": "2026-12-18T13:36:40+00:00",
+   "title": "Administrador/a API Platform / Apigee",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-4f8510a7d2c6d3f1d448": {
+   "first_seen": "2026-12-18T13:36:40+00:00",
+   "title": "Project Manager Disaster Recovery Plan (DRP)",
+   "accepted": true,
+   "reason": ""
+  },
+  "tecnoempleo:rf-64091c14328fc35b614e": {
+   "first_seen": "2026-12-18T13:36:40+00:00",
+   "title": "Ingeniero/a de Stress",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-bc4f1dde42b2b3c9194c": {
+   "first_seen": "2026-12-18T13:36:40+00:00",
+   "title": "Consultor/a SAP SuccessFactors Employee Central",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-2d0a1c5c42200324a44e": {
+   "first_seen": "2026-12-18T13:36:40+00:00",
+   "title": "DevOps Technician (Public Cloud AWS) Inglés",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-dc9f10fd621213261441": {
+   "first_seen": "2026-12-18T13:36:40+00:00",
+   "title": "Consultor/a Senior Power Platform y Copilot",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-fcbc157962bef3f1994a": {
+   "first_seen": "2026-12-18T13:36:40+00:00",
+   "title": "Incident Manager",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-5a7815a0c2dde3535549": {
+   "first_seen": "2026-12-18T13:36:40+00:00",
+   "title": "Data Integration Administrador",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-f6e51bff0284a30da34d": {
+   "first_seen": "2026-12-18T13:36:40+00:00",
+   "title": "Desarrollador/a Administrador/a Dynatrace",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-3c611da992988336114e": {
+   "first_seen": "2026-12-18T13:36:40+00:00",
+   "title": "Ingeniero/a C++",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-2a2d1286f2c3d30a0e40": {
+   "first_seen": "2026-12-18T13:36:40+00:00",
+   "title": "Programador/a Web - React, Node.js y JavaScript",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-7d8b15a6c2c1533c864f": {
+   "first_seen": "2026-12-18T13:36:40+00:00",
+   "title": "Administrador/a Senior Middleware",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-c8a318baf2df23cc7448": {
+   "first_seen": "2026-12-18T13:36:40+00:00",
+   "title": "Consultor/a Funcional Senior - Banca e IA",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-e36713e1d2a7f33eb14f": {
+   "first_seen": "2026-12-18T13:36:40+00:00",
+   "title": "Técnico/a de Soporte (vacaciones)",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-6c56167302eae32f534b": {
+   "first_seen": "2026-12-18T13:36:40+00:00",
+   "title": "Consultor/a SAP Ariba SLP",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-d92c155b7253430cdd4b": {
+   "first_seen": "2026-12-18T13:36:40+00:00",
+   "title": "Product and Innovation Manager",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-0c8311b1f2ca93b97148": {
+   "first_seen": "2026-12-18T13:36:40+00:00",
+   "title": "Responsable de Tecnología",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-36001362c24e13f7ba44": {
+   "first_seen": "2026-12-18T13:36:40+00:00",
+   "title": "Programador Analista Java / .Net",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-a026122d9299c3ab0f4e": {
+   "first_seen": "2026-12-18T13:36:40+00:00",
+   "title": "Analista Programador Java",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-20401edca205c30a5648": {
+   "first_seen": "2026-12-18T13:36:40+00:00",
+   "title": "Técnico/a de Electrónica Naval",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-7b031a5872b3933f0b44": {
+   "first_seen": "2026-12-18T13:36:40+00:00",
+   "title": "Embedded Software Engineer + inglés",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-39b51871126003ca6c40": {
+   "first_seen": "2026-12-18T13:36:40+00:00",
+   "title": "Java / Kotlin Software Engineer",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-2fdf1917d2ac03253b4c": {
+   "first_seen": "2026-12-18T13:36:40+00:00",
+   "title": "Consultor Funcional Business Central",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-438b1ea88205a3bcdf46": {
+   "first_seen": "2026-12-18T13:36:40+00:00",
+   "title": "Analista Programador Fullstack",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-173814070241e36e4943": {
+   "first_seen": "2026-12-18T13:36:40+00:00",
+   "title": "Técnico/a de Automatización Sénior",
+   "accepted": false,
+   "reason": "title"
   }
  },
  "matches": [
@@ -65604,7 +65718,7 @@
   }
  ],
  "last_run": {
-  "at": "2026-12-18T07:57:31+00:00",
+  "at": "2026-12-18T13:36:40+00:00",
   "stats": {
    "linkedin": {
     "fetched": 0,
@@ -65618,17 +65732,17 @@
     ]
    },
    "indeed": {
-    "fetched": 38,
-    "candidates": 0,
+    "fetched": 71,
+    "candidates": 2,
     "accepted": 0,
     "discarded": 0,
-    "queued": 0,
+    "queued": 1,
     "ai_rejected": 0,
     "errors": []
    },
    "tecnoempleo": {
-    "fetched": 80,
-    "candidates": 0,
+    "fetched": 91,
+    "candidates": 1,
     "accepted": 0,
     "discarded": 0,
     "queued": 0,
@@ -65642,8 +65756,55 @@
    "sent": 0,
    "pending": 0
   },
-  "review_pending": 0
+  "review_pending": 1
  },
  "pending_email": [],
- "review_queue": []
+ "review_queue": [
+  {
+   "id": "indeed:38cb94134ac291d6",
+   "source": "indeed",
+   "title": "PROJECT MANAGER PARA TRABAJAR EN ARGENTINA",
+   "company": "Isprox",
+   "location": "Madrid, MD, ES",
+   "url": "https://es.indeed.com/viewjob?jk=38cb94134ac291d6",
+   "description": "DESCRIPCIóN\n\nPROJECT MANAGER PARA TRABAJAR EN ARGENTINA\n==============================================\n\nDescripción de la Empresa\n-----------------------------\n\nISPROX España busca incorporar a un/a Arquitecto/a o Project Manager con sólida experiencia en el sector retail para liderar nuestras operaciones en Argentina. Ofrecemos una oportunidad única de desarrollo profesional internacional con un contrato de expatriación inicial de un año para trabajar en el país, con la posibilidad posterior de continuar en modalidad remota desde España.\n\nRequisitos del Puesto\n-------------------------\n\nTitulación en Arquitectura o disciplina afín.\nExperiencia mínima de 3 a 4 años gestionando proyectos, específicamente en el sector retail.\nDisponibilidad para residir en Argentina durante el primer año bajo la modalidad de contrato de expatriación.\nCapacidad demostrada de liderazgo y gestión de equipos técnicos.\nPerfil orientado a resultados, con excelentes habilidades de comunicación y negociación con clientes.\n\nResponsabilidades Principales\n---------------------------------\n\nEsta persona será el máximo responsable de todos los proyectos en el país, actuando como principal interlocutor con nuestros clientes y coordinador del equipo técnico en Argentina.\n\nDirigir y supervisar todos los proyectos en curso, abarcando desde la fase inicial hasta la entrega final.\nActuar como principal representante de la empresa frente a los clientes, manteniendo relaciones sólidas, profesionales y de confianza.\nCoordinar y liderar al equipo técnico local, compuesto por entre 4 y 6 personas, estableciendo prioridades claras y asegurando el cumplimiento riguroso de los objetivos.\nGarantizar la excelencia en la calidad técnica, la eficiencia operativa y la rentabilidad financiera de cada proyecto.\nParticipar activamente en la planificación estratégica y en el desarrollo de nuevos negocios dentro del mercado de Argentina.\nColaborar estrechamente con la dirección general en España para asegurar la correcta alineación de estándares, procesos y políticas corporativas.\n\nCondiciones de la Oferta\n----------------------------\n\nContrato de expatriación para trabajar en Argentina durante el primer año.\nPosterior transición a modalidad de trabajo remoto desde España en 2028.\nOportunidad de formar parte de una compañía en expansión internacional con proyectos altamente desafiantes.\nSalario estimado 60.000 anuales\nLa empresa además paga dos vuelos a España al año.\nFormación inicial en Vigo en la central de la empresa, de 2 semanas\n\nREQUISITOS\n\nExperiencia mínima como project manager 3 años.\n\nExperiencia imprescindible en sector Retail\n\nPosibilidad de incorporación en febrero 2027",
+   "posted": "2026-12-18",
+   "remote_flag": true,
+   "labels": [],
+   "score": 59,
+   "modality": "remoto",
+   "workplace": "remoto",
+   "signals": [
+    "+Encaja con perfil admin",
+    "+Gestión operativa"
+   ],
+   "details": {
+    "requisitos": [
+     "Titulación en Arquitectura o disciplina afín.",
+     "Experiencia mínima de 3 a 4 años gestionando proyectos, específicamente en el sector retail.",
+     "Disponibilidad para residir en Argentina durante el primer año bajo la modalidad de contrato de expatriación.",
+     "Capacidad demostrada de liderazgo y gestión de equipos técnicos.",
+     "Perfil orientado a resultados, con excelentes habilidades de comunicación y negociación con clientes.",
+     "Experiencia mínima como project manager 3 años.",
+     "Experiencia imprescindible en sector Retail",
+     "Posibilidad de incorporación en febrero 2027"
+    ],
+    "ofrecen": [
+     "Contrato de expatriación para trabajar en Argentina durante el primer año.",
+     "Posterior transición a modalidad de trabajo remoto desde España en 2028.",
+     "Oportunidad de formar parte de una compañía en expansión internacional con proyectos altamente desafiantes.",
+     "Salario estimado 60.000 anuales",
+     "La empresa además paga dos vuelos a España al año.",
+     "Formación inicial en Vigo en la central de la empresa, de 2 semanas"
+    ],
+    "claves": {
+     "salario": "Salario estimado 60.000 anuales",
+     "modalidad": "Disponibilidad para residir en Argentina durante el primer año bajo la modalidad de contrato de expatriación.",
+     "experiencia": "Experiencia mínima de 3 a 4 años gestionando proyectos, específicamente en el sector retail."
+    }
+   },
+   "ai_reason": "",
+   "queued_at": "2026-12-18T13:36:34+00:00"
+  }
+ ]
 }
