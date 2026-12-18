@@ -62279,6 +62279,96 @@
    "title": "Técnico/a IT senior, inglés alto (30h)",
    "accepted": false,
    "reason": "title"
+  },
+  "indeed:bf1745b55baa6401": {
+   "first_seen": "2026-12-18T07:55:31+00:00",
+   "title": "Cybersecurity Consultant - IA Specialist",
+   "accepted": false,
+   "reason": "title"
+  },
+  "indeed:8b3c0f79fa8fc949": {
+   "first_seen": "2026-12-18T07:55:31+00:00",
+   "title": "Gestor/a de Mejora Continua Supply Chain logística",
+   "accepted": false,
+   "reason": "title"
+  },
+  "indeed:fac7b2590c940857": {
+   "first_seen": "2026-12-18T07:55:31+00:00",
+   "title": "Observability Engineer Datadog",
+   "accepted": false,
+   "reason": "title"
+  },
+  "indeed:8850848b1d12f32c": {
+   "first_seen": "2026-12-18T07:55:31+00:00",
+   "title": "Senior Analyst MLOps",
+   "accepted": false,
+   "reason": "title"
+  },
+  "indeed:d11483baf3f42b64": {
+   "first_seen": "2026-12-18T07:55:31+00:00",
+   "title": "ARQUITECTO/A BUSINESS CENTRAL",
+   "accepted": false,
+   "reason": "title"
+  },
+  "indeed:f104fd0816520ebd": {
+   "first_seen": "2026-12-18T07:55:31+00:00",
+   "title": "UX Research ( Tres Cantos)",
+   "accepted": false,
+   "reason": "title"
+  },
+  "indeed:ed9c22458959736f": {
+   "first_seen": "2026-12-18T07:55:31+00:00",
+   "title": "Software Engineer IA",
+   "accepted": false,
+   "reason": "title"
+  },
+  "indeed:f921d568866e8e05": {
+   "first_seen": "2026-12-18T07:55:31+00:00",
+   "title": "Asistente de Seguridad Alimentaria y Medios de Vida-1",
+   "accepted": false,
+   "reason": "title"
+  },
+  "indeed:d6da01dcc4349f67": {
+   "first_seen": "2026-12-18T07:55:31+00:00",
+   "title": "Técnico/a de Montaje Electromecánico",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-bb281cfe82d023389f41": {
+   "first_seen": "2026-12-18T07:55:37+00:00",
+   "title": "Trade Marketing Manager | Gran Consumo",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-9e151909b23df36b674f": {
+   "first_seen": "2026-12-18T07:55:37+00:00",
+   "title": "Track & Trace",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-f6451f58e2d483539a4b": {
+   "first_seen": "2026-12-18T07:55:37+00:00",
+   "title": "Consultor/a Funcional Senior SAP TRM",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-cf0911e872bf6345bc4c": {
+   "first_seen": "2026-12-18T07:55:37+00:00",
+   "title": "Consultor/a SAP SuccessFactors Employee Central",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-e8cd191392406312dc41": {
+   "first_seen": "2026-12-18T07:55:37+00:00",
+   "title": "Arquitecto/a Java - Oracle Exadata",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-fe0a1dd492e9135f5845": {
+   "first_seen": "2026-12-18T07:55:37+00:00",
+   "title": "Técnico/a informático/a (sust. IT)",
+   "accepted": false,
+   "reason": "title"
   }
  },
  "matches": [
@@ -65514,22 +65604,22 @@
   }
  ],
  "last_run": {
-  "at": "2026-12-17T20:55:30+00:00",
+  "at": "2026-12-18T07:55:37+00:00",
   "stats": {
    "linkedin": {
-    "fetched": 30,
-    "candidates": 7,
+    "fetched": 10,
+    "candidates": 0,
     "accepted": 0,
     "discarded": 0,
     "queued": 0,
     "ai_rejected": 0,
     "errors": [
-     "rate limited during 'project manager' page 0"
+     "rate limited during 'project manager' page 1"
     ]
    },
    "indeed": {
-    "fetched": 69,
-    "candidates": 1,
+    "fetched": 55,
+    "candidates": 0,
     "accepted": 0,
     "discarded": 0,
     "queued": 0,
@@ -65537,7 +65627,7 @@
     "errors": []
    },
    "tecnoempleo": {
-    "fetched": 89,
+    "fetched": 80,
     "candidates": 0,
     "accepted": 0,
     "discarded": 0,
