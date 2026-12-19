@@ -1,227 +1,5 @@
 {
  "seen": {
-  "linkedin:4243818819": {
-   "first_seen": "2026-09-20T12:00:12+00:00",
-   "title": "Jefe/a de proyecto Optrónica",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4469582899": {
-   "first_seen": "2026-09-20T12:00:12+00:00",
-   "title": "GESTOR/A DE PROYECTOS",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4469201483": {
-   "first_seen": "2026-09-20T12:00:14+00:00",
-   "title": "Senior Project Manager - Global Distribution Projects",
-   "accepted": false,
-   "reason": "location:sin especificar-outside-allowed-area"
-  },
-  "linkedin:4438750032": {
-   "first_seen": "2026-09-20T12:00:16+00:00",
-   "title": "PROJECT MANAGER",
-   "accepted": false,
-   "reason": "location:sin especificar-outside-allowed-area"
-  },
-  "linkedin:4392423304": {
-   "first_seen": "2026-09-20T12:00:17+00:00",
-   "title": "Project Manager Ofertas Ferroviarias - Electrificación",
-   "accepted": false,
-   "reason": "text:excluded:ingles fluido, c1"
-  },
-  "linkedin:4469163222": {
-   "first_seen": "2026-09-20T12:00:19+00:00",
-   "title": "Jefe de proyecto",
-   "accepted": false,
-   "reason": "degree:formacion academica titulacion universitaria en ingenier"
-  },
-  "linkedin:4468405328": {
-   "first_seen": "2026-09-20T12:00:21+00:00",
-   "title": "Project Manager - BESS (Spain)",
-   "accepted": false,
-   "reason": "location:sin especificar-outside-allowed-area"
-  },
-  "linkedin:4420195669": {
-   "first_seen": "2026-09-20T12:00:22+00:00",
-   "title": "Project Manager Sistemas de Seguridad en Aeropuertos",
-   "accepted": false,
-   "reason": "text:excluded:ingles alto (c1"
-  },
-  "linkedin:4458464150": {
-   "first_seen": "2026-09-20T12:00:22+00:00",
-   "title": "Project Manager Team Leader - BMS",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4466687752": {
-   "first_seen": "2026-09-20T12:00:22+00:00",
-   "title": "Gestor/a de Proyectos (Gobierno del Dato)",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4468094571": {
-   "first_seen": "2026-09-20T12:00:22+00:00",
-   "title": "Clinical Affairs Manager (Medtech Saas)",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4467881051": {
-   "first_seen": "2026-09-20T12:00:22+00:00",
-   "title": "Ingeniero mecánico",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4469589699": {
-   "first_seen": "2026-09-20T12:00:24+00:00",
-   "title": "Integrated Logistics Project Manager",
-   "accepted": false,
-   "reason": "text:excluded:fluido de ingles"
-  },
-  "linkedin:4466675956": {
-   "first_seen": "2026-09-20T12:00:24+00:00",
-   "title": "Director/a y Coordinador/a de Proyectos EPC",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4466907732": {
-   "first_seen": "2026-09-20T12:00:24+00:00",
-   "title": "Product Engineer - Automoción",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4467887904": {
-   "first_seen": "2026-09-20T12:00:24+00:00",
-   "title": "Senior Project Engineer (English & German Speaker)",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4468449589": {
-   "first_seen": "2026-09-20T12:00:24+00:00",
-   "title": "Ingeniero/a proyecto industrialización ( sector automoción)",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4466928335": {
-   "first_seen": "2026-09-20T12:00:24+00:00",
-   "title": "ENCARGADO DE OBRA INSTALACIONES",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4466984848": {
-   "first_seen": "2026-09-20T12:00:24+00:00",
-   "title": "Coordinador/a de Servicios de Ciberseguridad SOC",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4448783837": {
-   "first_seen": "2026-09-20T12:00:24+00:00",
-   "title": "Technical Project Manager - Data Center Spain",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4450341072": {
-   "first_seen": "2026-09-20T12:00:24+00:00",
-   "title": "Encargado/a de Obra",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4466675970": {
-   "first_seen": "2026-09-20T12:00:24+00:00",
-   "title": "Encargado/a de Vía Proyecto Ferroviario de Alta Complejidad",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4466696432": {
-   "first_seen": "2026-09-20T12:00:26+00:00",
-   "title": "Technical Software Project Manager",
-   "accepted": false,
-   "reason": "location:presencial-outside-allowed-area"
-  },
-  "linkedin:4441988654": {
-   "first_seen": "2026-09-20T12:00:26+00:00",
-   "title": "Production Lead (External Art)",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4466985609": {
-   "first_seen": "2026-09-20T12:00:26+00:00",
-   "title": "Coordinador/a ITIL Sistemas ITSM Windows",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4467899206": {
-   "first_seen": "2026-09-20T12:00:27+00:00",
-   "title": "R&D Project Manager",
-   "accepted": false,
-   "reason": "location:hibrido-outside-allowed-area"
-  },
-  "linkedin:4468454540": {
-   "first_seen": "2026-09-20T12:00:27+00:00",
-   "title": "Coordinador/a de compras - sector naval",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4430265531": {
-   "first_seen": "2026-09-20T12:00:27+00:00",
-   "title": "Tech Program - Prácticas Forensic Engineering Vigo Octubre 2026",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4469804036": {
-   "first_seen": "2026-09-20T12:00:27+00:00",
-   "title": "Director of Operations, Slate Development",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4441186127": {
-   "first_seen": "2026-09-20T12:00:27+00:00",
-   "title": "R&D Project Controller – Group Projects",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4458474062": {
-   "first_seen": "2026-09-20T12:00:27+00:00",
-   "title": "Project Execution Lead - BMS",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4450697972": {
-   "first_seen": "2026-09-20T12:00:29+00:00",
-   "title": "Project Manager",
-   "accepted": false,
-   "reason": "text:excluded:fluent in english"
-  },
-  "linkedin:4430277391": {
-   "first_seen": "2026-09-20T12:00:31+00:00",
-   "title": "Senior Project Manager, Business Integration",
-   "accepted": false,
-   "reason": "location:sin especificar-outside-allowed-area"
-  },
-  "linkedin:4460347685": {
-   "first_seen": "2026-09-20T12:00:31+00:00",
-   "title": "Head of Tech & Product Operations (Maternity cover, 1 year contract)",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4469505789": {
-   "first_seen": "2026-09-20T12:00:32+00:00",
-   "title": "Associate Program Manager - Strategic Initiatives",
-   "accepted": false,
-   "reason": "location:sin especificar-outside-allowed-area"
-  },
-  "linkedin:4469533150": {
-   "first_seen": "2026-09-20T12:00:32+00:00",
-   "title": "Digital Product and Transformation Expert",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4468008410": {
-   "first_seen": "2026-09-20T12:00:32+00:00",
-   "title": "INGENIERO DE PLANIFICACIÓN",
-   "accepted": false,
-   "reason": "title"
-  },
   "linkedin:4433835559": {
    "first_seen": "2026-09-20T15:53:38+00:00",
    "title": "Senior / Project Manager - Oncology - Europe - Remote",
@@ -62741,6 +62519,246 @@
    "title": "Técnico/a de Administración de Personal",
    "accepted": false,
    "reason": "title"
+  },
+  "linkedin:4504331679": {
+   "first_seen": "2026-12-19T12:56:07+00:00",
+   "title": "Project Manager Paisajismo",
+   "accepted": false,
+   "reason": "location:sin especificar-outside-allowed-area"
+  },
+  "linkedin:4503358852": {
+   "first_seen": "2026-12-19T12:56:09+00:00",
+   "title": "Regulatory Project Manager, Submissions",
+   "accepted": false,
+   "reason": "location:sin especificar-outside-allowed-area"
+  },
+  "linkedin:4503373373": {
+   "first_seen": "2026-12-19T12:56:09+00:00",
+   "title": "Encargado/a Obra. Edificación. La Coruña",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4503353945": {
+   "first_seen": "2026-12-19T12:56:09+00:00",
+   "title": "Project Management Analyst, Patient Centered Solutions",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4502594148": {
+   "first_seen": "2026-12-19T12:56:09+00:00",
+   "title": "PMO - Coordinador proyectos formación en IA",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4504103425": {
+   "first_seen": "2026-12-19T12:56:10+00:00",
+   "title": "Project Manager",
+   "accepted": false,
+   "reason": "degree:grado en ingenier"
+  },
+  "linkedin:4502038482": {
+   "first_seen": "2026-12-19T12:56:12+00:00",
+   "title": "Service Project Manager",
+   "accepted": false,
+   "reason": "location:hibrido-outside-allowed-area"
+  },
+  "linkedin:4503367434": {
+   "first_seen": "2026-12-19T12:56:12+00:00",
+   "title": "Project Management Analyst, Patient Centered Solutions",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4504111656": {
+   "first_seen": "2026-12-19T12:56:14+00:00",
+   "title": "Delivery Project Coordinator",
+   "accepted": false,
+   "reason": "location:hibrido-outside-allowed-area"
+  },
+  "linkedin:4384328977": {
+   "first_seen": "2026-12-19T12:56:14+00:00",
+   "title": "Posproduction Coordinator",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4503964899": {
+   "first_seen": "2026-12-19T12:56:15+00:00",
+   "title": "Técnico/a de Gestión de Proyectos de I+D+i",
+   "accepted": false,
+   "reason": "degree:formacion universitaria, preferentemente en ingenier"
+  },
+  "linkedin:4504347011": {
+   "first_seen": "2026-12-19T12:56:15+00:00",
+   "title": "Architect – Technical Operations Coordinator",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4502592076": {
+   "first_seen": "2026-12-19T12:56:15+00:00",
+   "title": "Commercial Operations & Projects Specialist",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4502517551": {
+   "first_seen": "2026-12-19T12:56:15+00:00",
+   "title": "Technical Coordination Engineer – SDR Tactical Radios Program",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4504106258": {
+   "first_seen": "2026-12-19T12:56:15+00:00",
+   "title": "Técnico/a de obra y gestión de proyectos de obra lineal",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4502918446": {
+   "first_seen": "2026-12-19T12:56:15+00:00",
+   "title": "Técnico/a de Oficina Técnica",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4502490069": {
+   "first_seen": "2026-12-19T12:56:15+00:00",
+   "title": "Social Innova Programme Support Officer, Ref. 45-2026",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4502459406": {
+   "first_seen": "2026-12-19T12:56:15+00:00",
+   "title": "Program Associate, Accelerators",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4502454920": {
+   "first_seen": "2026-12-19T12:56:15+00:00",
+   "title": "coordinador de produccion",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4494826380": {
+   "first_seen": "2026-12-19T12:56:15+00:00",
+   "title": "Project Engineer - Robótica y Automatización (sector aeronáutico)",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4503962554": {
+   "first_seen": "2026-12-19T12:56:15+00:00",
+   "title": "Consultor/a IT",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4502520149": {
+   "first_seen": "2026-12-19T12:56:15+00:00",
+   "title": "Gestor@ de Obras",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4504351293": {
+   "first_seen": "2026-12-19T12:56:17+00:00",
+   "title": "Consultor PMO",
+   "accepted": false,
+   "reason": "location:hibrido-outside-allowed-area"
+  },
+  "linkedin:4502427715": {
+   "first_seen": "2026-12-19T12:56:17+00:00",
+   "title": "Junior Assistant Project Manager/ Document Controller - Data Centres Construction Projects",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4504335924": {
+   "first_seen": "2026-12-19T12:56:17+00:00",
+   "title": "Analista de programación",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4504124071": {
+   "first_seen": "2026-12-19T12:56:17+00:00",
+   "title": "Project Controls & Planning Manager – Data Centres",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4502584654": {
+   "first_seen": "2026-12-19T12:56:17+00:00",
+   "title": "Change Operational Deployment Officer - PMTD & ERP (m/f/d)",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4504120894": {
+   "first_seen": "2026-12-19T12:56:17+00:00",
+   "title": "Head of Strategic Commercial Projects",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4501696418": {
+   "first_seen": "2026-12-19T12:56:19+00:00",
+   "title": "Programme Manager",
+   "accepted": false,
+   "reason": "location:hibrido-outside-allowed-area"
+  },
+  "linkedin:4503970490": {
+   "first_seen": "2026-12-19T12:56:19+00:00",
+   "title": "Especialista  en Transformación (Proyectos Entrega IT)",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4503734524": {
+   "first_seen": "2026-12-19T12:56:19+00:00",
+   "title": "Head of Strategic Tech and Product Projects",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4502538899": {
+   "first_seen": "2026-12-19T12:56:19+00:00",
+   "title": "Ingeniero/a de Procesos Industriales / PMO",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4502464372": {
+   "first_seen": "2026-12-19T12:56:19+00:00",
+   "title": "Regional Implementation Manager",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4504116453": {
+   "first_seen": "2026-12-19T12:56:20+00:00",
+   "title": "Program Manager",
+   "accepted": false,
+   "reason": "location:sin especificar-outside-allowed-area"
+  },
+  "linkedin:4503743062": {
+   "first_seen": "2026-12-19T12:56:20+00:00",
+   "title": "Strategic Transformation & Program Lead",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4504163966": {
+   "first_seen": "2026-12-19T12:56:20+00:00",
+   "title": "IS Operations Manager for Operational Technology Service Onboarding Support",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4504152431": {
+   "first_seen": "2026-12-19T12:56:20+00:00",
+   "title": "Solution Partner, Healthcare Solutions & Partnerships Spain",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4502053815": {
+   "first_seen": "2026-12-19T12:56:20+00:00",
+   "title": "SENIOR OPERATIONS EXCELLENCE & TRANSFORMATION MANAGER",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4504186276": {
+   "first_seen": "2026-12-19T12:56:20+00:00",
+   "title": "Accessibility Program Lead (F2P Mobile, Live Ops & Events)",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4504124615": {
+   "first_seen": "2026-12-19T12:56:20+00:00",
+   "title": "Gestor/a de Programa de Recerca",
+   "accepted": false,
+   "reason": "title"
   }
  },
  "matches": [
@@ -66038,21 +66056,19 @@
   }
  ],
  "last_run": {
-  "at": "2026-12-19T08:01:21+00:00",
+  "at": "2026-12-19T12:56:29+00:00",
   "stats": {
    "linkedin": {
-    "fetched": 40,
-    "candidates": 0,
+    "fetched": 107,
+    "candidates": 9,
     "accepted": 0,
     "discarded": 0,
     "queued": 0,
     "ai_rejected": 0,
-    "errors": [
-     "rate limited during 'project manager' page 1"
-    ]
+    "errors": []
    },
    "indeed": {
-    "fetched": 59,
+    "fetched": 52,
     "candidates": 0,
     "accepted": 0,
     "discarded": 0,
