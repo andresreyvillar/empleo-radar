@@ -62077,10 +62077,10 @@
    "reason": "location:hibrido-outside-allowed-area"
   },
   "indeed:38cb94134ac291d6": {
-   "first_seen": "2026-12-18T13:36:34+00:00",
+   "first_seen": "2026-12-19T08:00:05+00:00",
    "title": "PROJECT MANAGER PARA TRABAJAR EN ARGENTINA",
-   "accepted": true,
-   "reason": ""
+   "accepted": false,
+   "reason": "ai:No es apta porque el anuncio exige «Titulación en Arquitectura o disciplina afín», es decir, un perfil técnico, y además «residir en Argentina durante el primer año» con contrato de expatriación. E"
   },
   "indeed:b0a1475374a92ed1": {
    "first_seen": "2026-12-18T13:36:34+00:00",
@@ -62401,16 +62401,16 @@
    "reason": "location:sin especificar-outside-allowed-area"
   },
   "linkedin:4503964704": {
-   "first_seen": "2026-12-18T20:56:26+00:00",
+   "first_seen": "2026-12-19T08:00:05+00:00",
    "title": "Consultor PMO Salud Digital",
-   "accepted": true,
-   "reason": ""
+   "accepted": false,
+   "reason": "ai:La oferta está en «La Coruña y alrededores», que queda fuera de la provincia de Pontevedra, así que solo valdría si fuese en remoto o híbrida. Al estar «(sin descripción)», no se puede confirmar la"
   },
   "linkedin:4502456645": {
-   "first_seen": "2026-12-18T20:56:26+00:00",
+   "first_seen": "2026-12-19T08:00:05+00:00",
    "title": "IT Project Manager (SW development)",
-   "accepted": true,
-   "reason": ""
+   "accepted": false,
+   "reason": "ai:La oferta está en La Coruña, fuera de la provincia de Pontevedra, y como no tiene descripción no confirma que sea remota o híbrida. Además, el título «IT Project Manager (SW development)» apunta a "
   },
   "linkedin:4503983147": {
    "first_seen": "2026-12-18T20:56:26+00:00",
@@ -62479,10 +62479,10 @@
    "reason": "title"
   },
   "indeed:d9047902514c5d0e": {
-   "first_seen": "2026-12-18T20:56:35+00:00",
+   "first_seen": "2026-12-19T08:00:05+00:00",
    "title": "Project Manager (Sector Farmacéutico + Gran Consumo)",
-   "accepted": true,
-   "reason": ""
+   "accepted": false,
+   "reason": "ai:El puesto está en Barcelona y el anuncio solo indica «Horario flexible + Teletrabajo», sin confirmar que sea 100 % remoto o la modalidad principal; además, es un puesto de cuentas en farmacéutico y"
   },
   "indeed:5092f5374092461e": {
    "first_seen": "2026-12-18T20:56:35+00:00",
@@ -65973,24 +65973,86 @@
    "ai_reason": "El anuncio «PMO junior» en Vigo (provincia de Pontevedra, donde vale cualquier modalidad) es de una consultora de gestión de proyectos y no incumple ningún criterio obligatorio; como no tiene descripción, conviene comprobar si pide titulación técnica o un nivel de inglés superior al B2.",
    "fingerprint": "pmo junior (h/m)|migso pcubed",
    "notified_at": "2026-12-17T07:13:36+00:00"
+  },
+  {
+   "id": "linkedin:4502505811",
+   "source": "linkedin",
+   "title": "FULL REMOTE - Project Manager",
+   "company": "Capitole",
+   "location": "España",
+   "url": "https://www.linkedin.com/jobs/view/4502505811",
+   "description": "",
+   "posted": "2026-12-18",
+   "remote_flag": true,
+   "labels": [],
+   "score": 60,
+   "modality": "remoto",
+   "workplace": "remoto",
+   "signals": [
+    "+Mucha experiencia coordinando a varias partes a la vez: clientes, proveedores, bancos, aseguradoras y aduanas",
+    "+Lleva de principio a fin el control de plazos, incidencias, documentación y facturación de pedidos internacionales",
+    "+Google Project Management Certificate y proyectos propios de mejora de CRM con IT y de portales de cliente y proveedor",
+    "-No ha trabajado antes como Project Manager",
+    "-Jira y Scrum solo a nivel teórico; en una consultora tecnológica es probable que se pidan",
+    "-Sin descripción no se sabe si exigirá inglés por encima de B2 ni experiencia técnica"
+   ],
+   "details": {
+    "requisitos": [],
+    "ofrecen": [],
+    "claves": {}
+   },
+   "ai_reason": "El título dice «FULL REMOTE - Project Manager» en Capitole, una consultora tecnológica, así que cumple el requisito de ubicación aunque esté fuera de Galicia. Pero el anuncio no tiene descripción, por lo que no se puede confirmar si pide perfil técnico, inglés por encima de B2 o años de experiencia como PM.",
+   "fingerprint": "full remote - project manager|capitole",
+   "notified_at": "2026-12-19T08:00:05+00:00"
+  },
+  {
+   "id": "linkedin:4503976451",
+   "source": "linkedin",
+   "title": "IT Project Management Office (PMO) Remoto 90%",
+   "company": "keapps",
+   "location": "Madrid",
+   "url": "https://www.linkedin.com/jobs/view/4503976451",
+   "description": "",
+   "posted": "2026-12-18",
+   "remote_flag": true,
+   "labels": [],
+   "score": 55,
+   "modality": "remoto",
+   "workplace": "remoto",
+   "signals": [
+    "+Coordinación de muchas partes (clientes, proveedores, bancos, aseguradoras), útil para la función de PMO",
+    "+Seguimiento de plazos, incidencias, documentación y reporting en procesos de principio a fin",
+    "+Google Project Management Certificate y conocimiento teórico de Jira y Scrum",
+    "-Sin experiencia previa demostrable como PM o PMO en proyectos IT",
+    "-Puede pedir conocimientos técnicos o de metodologías IT que no se pueden comprobar porque el anuncio no tiene descripción",
+    "-El 10 % presencial en Madrid podría suponer desplazamientos regulares"
+   ],
+   "details": {
+    "requisitos": [],
+    "ofrecen": [],
+    "claves": {}
+   },
+   "ai_reason": "El título indica «Remoto 90%», así que el trabajo es sobre todo en remoto aunque la oficina esté en Madrid, y es un puesto de PMO en el sector IT; como no hay descripción, no se puede comprobar si pide perfil técnico, nivel de inglés o años de experiencia, ni qué presencia supone el 10 % restante.",
+   "fingerprint": "it project management office (pmo) remoto 90%|keapps",
+   "notified_at": "2026-12-19T08:00:05+00:00"
   }
  ],
  "last_run": {
-  "at": "2026-12-19T07:58:04+00:00",
+  "at": "2026-12-19T08:01:21+00:00",
   "stats": {
    "linkedin": {
-    "fetched": 74,
-    "candidates": 11,
+    "fetched": 40,
+    "candidates": 0,
     "accepted": 0,
     "discarded": 0,
     "queued": 0,
     "ai_rejected": 0,
     "errors": [
-     "rate limited during 'responsable de proyecto' page 0"
+     "rate limited during 'project manager' page 1"
     ]
    },
    "indeed": {
-    "fetched": 60,
+    "fetched": 59,
     "candidates": 0,
     "accepted": 0,
     "discarded": 0,
@@ -66014,198 +66076,8 @@
    "sent": 0,
    "pending": 0
   },
-  "review_pending": 6
+  "review_pending": 0
  },
  "pending_email": [],
- "review_queue": [
-  {
-   "id": "indeed:38cb94134ac291d6",
-   "source": "indeed",
-   "title": "PROJECT MANAGER PARA TRABAJAR EN ARGENTINA",
-   "company": "Isprox",
-   "location": "Madrid, MD, ES",
-   "url": "https://es.indeed.com/viewjob?jk=38cb94134ac291d6",
-   "description": "DESCRIPCIóN\n\nPROJECT MANAGER PARA TRABAJAR EN ARGENTINA\n==============================================\n\nDescripción de la Empresa\n-----------------------------\n\nISPROX España busca incorporar a un/a Arquitecto/a o Project Manager con sólida experiencia en el sector retail para liderar nuestras operaciones en Argentina. Ofrecemos una oportunidad única de desarrollo profesional internacional con un contrato de expatriación inicial de un año para trabajar en el país, con la posibilidad posterior de continuar en modalidad remota desde España.\n\nRequisitos del Puesto\n-------------------------\n\nTitulación en Arquitectura o disciplina afín.\nExperiencia mínima de 3 a 4 años gestionando proyectos, específicamente en el sector retail.\nDisponibilidad para residir en Argentina durante el primer año bajo la modalidad de contrato de expatriación.\nCapacidad demostrada de liderazgo y gestión de equipos técnicos.\nPerfil orientado a resultados, con excelentes habilidades de comunicación y negociación con clientes.\n\nResponsabilidades Principales\n---------------------------------\n\nEsta persona será el máximo responsable de todos los proyectos en el país, actuando como principal interlocutor con nuestros clientes y coordinador del equipo técnico en Argentina.\n\nDirigir y supervisar todos los proyectos en curso, abarcando desde la fase inicial hasta la entrega final.\nActuar como principal representante de la empresa frente a los clientes, manteniendo relaciones sólidas, profesionales y de confianza.\nCoordinar y liderar al equipo técnico local, compuesto por entre 4 y 6 personas, estableciendo prioridades claras y asegurando el cumplimiento riguroso de los objetivos.\nGarantizar la excelencia en la calidad técnica, la eficiencia operativa y la rentabilidad financiera de cada proyecto.\nParticipar activamente en la planificación estratégica y en el desarrollo de nuevos negocios dentro del mercado de Argentina.\nColaborar estrechamente con la dirección general en España para asegurar la correcta alineación de estándares, procesos y políticas corporativas.\n\nCondiciones de la Oferta\n----------------------------\n\nContrato de expatriación para trabajar en Argentina durante el primer año.\nPosterior transición a modalidad de trabajo remoto desde España en 2028.\nOportunidad de formar parte de una compañía en expansión internacional con proyectos altamente desafiantes.\nSalario estimado 60.000 anuales\nLa empresa además paga dos vuelos a España al año.\nFormación inicial en Vigo en la central de la empresa, de 2 semanas\n\nREQUISITOS\n\nExperiencia mínima como project manager 3 años.\n\nExperiencia imprescindible en sector Retail\n\nPosibilidad de incorporación en febrero 2027",
-   "posted": "2026-12-18",
-   "remote_flag": true,
-   "labels": [],
-   "score": 59,
-   "modality": "remoto",
-   "workplace": "remoto",
-   "signals": [
-    "+Encaja con perfil admin",
-    "+Gestión operativa"
-   ],
-   "details": {
-    "requisitos": [
-     "Titulación en Arquitectura o disciplina afín.",
-     "Experiencia mínima de 3 a 4 años gestionando proyectos, específicamente en el sector retail.",
-     "Disponibilidad para residir en Argentina durante el primer año bajo la modalidad de contrato de expatriación.",
-     "Capacidad demostrada de liderazgo y gestión de equipos técnicos.",
-     "Perfil orientado a resultados, con excelentes habilidades de comunicación y negociación con clientes.",
-     "Experiencia mínima como project manager 3 años.",
-     "Experiencia imprescindible en sector Retail",
-     "Posibilidad de incorporación en febrero 2027"
-    ],
-    "ofrecen": [
-     "Contrato de expatriación para trabajar en Argentina durante el primer año.",
-     "Posterior transición a modalidad de trabajo remoto desde España en 2028.",
-     "Oportunidad de formar parte de una compañía en expansión internacional con proyectos altamente desafiantes.",
-     "Salario estimado 60.000 anuales",
-     "La empresa además paga dos vuelos a España al año.",
-     "Formación inicial en Vigo en la central de la empresa, de 2 semanas"
-    ],
-    "claves": {
-     "salario": "Salario estimado 60.000 anuales",
-     "modalidad": "Disponibilidad para residir en Argentina durante el primer año bajo la modalidad de contrato de expatriación.",
-     "experiencia": "Experiencia mínima de 3 a 4 años gestionando proyectos, específicamente en el sector retail."
-    }
-   },
-   "ai_reason": "",
-   "queued_at": "2026-12-18T13:36:34+00:00"
-  },
-  {
-   "id": "linkedin:4502505811",
-   "source": "linkedin",
-   "title": "FULL REMOTE - Project Manager",
-   "company": "Capitole",
-   "location": "España",
-   "url": "https://www.linkedin.com/jobs/view/4502505811",
-   "description": "",
-   "posted": "2026-12-18",
-   "remote_flag": true,
-   "labels": [],
-   "score": 50,
-   "modality": "remoto",
-   "workplace": "remoto",
-   "signals": [
-    "Sin descripción disponible"
-   ],
-   "details": {
-    "requisitos": [],
-    "ofrecen": [],
-    "claves": {}
-   },
-   "ai_reason": "",
-   "queued_at": "2026-12-18T20:56:26+00:00"
-  },
-  {
-   "id": "linkedin:4503976451",
-   "source": "linkedin",
-   "title": "IT Project Management Office (PMO) Remoto 90%",
-   "company": "keapps",
-   "location": "Madrid",
-   "url": "https://www.linkedin.com/jobs/view/4503976451",
-   "description": "",
-   "posted": "2026-12-18",
-   "remote_flag": true,
-   "labels": [],
-   "score": 50,
-   "modality": "remoto",
-   "workplace": "remoto",
-   "signals": [
-    "Sin descripción disponible"
-   ],
-   "details": {
-    "requisitos": [],
-    "ofrecen": [],
-    "claves": {}
-   },
-   "ai_reason": "",
-   "queued_at": "2026-12-18T20:56:26+00:00"
-  },
-  {
-   "id": "linkedin:4503964704",
-   "source": "linkedin",
-   "title": "Consultor PMO Salud Digital",
-   "company": "PM4gov",
-   "location": "La Coruña y alrededores",
-   "url": "https://www.linkedin.com/jobs/view/4503964704",
-   "description": "",
-   "posted": "2026-12-18",
-   "remote_flag": false,
-   "labels": [],
-   "score": 54,
-   "modality": "galicia",
-   "workplace": "sin especificar",
-   "signals": [
-    "+Sector tecnológico",
-    "Sin descripción disponible"
-   ],
-   "details": {
-    "requisitos": [],
-    "ofrecen": [],
-    "claves": {}
-   },
-   "ai_reason": "",
-   "queued_at": "2026-12-18T20:56:26+00:00"
-  },
-  {
-   "id": "linkedin:4502456645",
-   "source": "linkedin",
-   "title": "IT Project Manager (SW development)",
-   "company": "Altia",
-   "location": "La Coruña",
-   "url": "https://www.linkedin.com/jobs/view/4502456645",
-   "description": "",
-   "posted": "2026-12-17",
-   "remote_flag": false,
-   "labels": [],
-   "score": 50,
-   "modality": "galicia",
-   "workplace": "sin especificar",
-   "signals": [
-    "Sin descripción disponible"
-   ],
-   "details": {
-    "requisitos": [],
-    "ofrecen": [],
-    "claves": {}
-   },
-   "ai_reason": "",
-   "queued_at": "2026-12-18T20:56:26+00:00"
-  },
-  {
-   "id": "indeed:d9047902514c5d0e",
-   "source": "indeed",
-   "title": "Project Manager (Sector Farmacéutico + Gran Consumo)",
-   "company": "Primer Impacto",
-   "location": "Barcelona, CT, ES",
-   "url": "https://es.indeed.com/viewjob?jk=d9047902514c5d0e",
-   "description": "¿Te apasiona liderar la relación con clientes estratégicos y asegurar la fidelización y satisfacción en el sector Farmacéutico/Gran Consumo ?\n\n¡Esta oferta es para ti!\n\nEn Primer Impacto estamos buscando un/a Project Manager para nuestras relaciones clave.\n\n¡Únete a la aventura de Primer Impacto! En Primer Impacto, no solo gestionamos marcas en el punto de venta, nos especializamos en enriquecer la conexión entre marcas y clientes, creando un entorno que fomente el desarrollo personal y permita a las personas alcanzar sus metas más ambiciosas.\n\n¿Que buscamos?\n\nBuscamos un/a Project Manager con experiencia en el sector Farmacéutico o Gran Consumo que desee tomar las riendas de la relación con nuestros clientes más importantes. Serás el encargado de asegurar la visibilidad y éxito de las marcas que representamos en el sector.\n\nFunciones Clave:\n\nAnalizar las necesidades de los clientes y proponer soluciones que aporten valor a su negocio.\nGestionar la relación con los clientes del sector, asegurando su satisfacción y retención.\nOperativa diaria con el equipo comercial.\nSupervisar la implementación de proyectos y asegurar el cumplimiento de los objetivos y plazos establecidos.\nActuar como punto de contacto principal para los clientes, resolviendo cualquier problema o inquietud que puedan tener.\nHacer seguimiento de los KPIs clave relacionados con los objetivos del cliente y el desempeño del equipo.\nRelación con departamentos internos para asegurar la entrega eficiente del servicio.\n\n¿Qué te hace el/la candidato/a perfecto/a?\n\nEres nuestra persona si te consideras un/a líder con visión estratégica, capaz de identificar oportunidades de negocio y aportar valor para nuestros clientes. Tus habilidades de negociación y comunicación hablan por sí solas. Además, dominas Excel a un nivel excepcional (se realizará una prueba de nivel).\n\n¿Qué ofrecemos?\n\nContrato indefinido para formar parte de nuestro gran equipo.\nHorario flexible + Teletrabajo\nFormación continua a cargo de Primer Impacto para asegurar tu desarrollo y crecimiento profesional.\nRequisitos mínimos:\nConocimiento del sector Promotores, Farmacéutico o Gran Consumo\nHabilidades excepcionales de comunicación y negociación.\nExperiencia en la coordinación y gestión de proyectos.\nHabilidades analíticas y capacidad para trabajar con KPIs.\nOrientación al cliente y habilidades para resolver problemas de manera efectiva.\n\n¡Prepárate para una travesía emocionante donde tu impacto hará historia! Envía tu candidatura ahora y sé parte de Primer Impacto.\n\nEn Primer Impacto, fomentamos la diversidad y garantizamos igualdad de oportunidades en todas nuestras ofertas laborales.",
-   "posted": "2026-12-18",
-   "remote_flag": false,
-   "labels": [],
-   "score": 39,
-   "modality": "remoto",
-   "workplace": "remoto",
-   "signals": [
-    "+Gestión operativa",
-    "-Sector clínico"
-   ],
-   "details": {
-    "requisitos": [
-     "Buscamos un/a Project Manager con experiencia en el sector Farmacéutico o Gran Consumo que desee tomar las riendas de la relación con nuestros clientes más importantes. Serás el encargado de asegurar la visibilidad y éxi",
-     "Conocimiento del sector Promotores, Farmacéutico o Gran Consumo",
-     "Habilidades excepcionales de comunicación y negociación.",
-     "Experiencia en la coordinación y gestión de proyectos.",
-     "Habilidades analíticas y capacidad para trabajar con KPIs.",
-     "Orientación al cliente y habilidades para resolver problemas de manera efectiva.",
-     "¡Prepárate para una travesía emocionante donde tu impacto hará historia! Envía tu candidatura ahora y sé parte de Primer Impacto.",
-     "En Primer Impacto, fomentamos la diversidad y garantizamos igualdad de oportunidades en todas nuestras ofertas laborales."
-    ],
-    "ofrecen": [
-     "Contrato indefinido para formar parte de nuestro gran equipo.",
-     "Horario flexible + Teletrabajo",
-     "Formación continua a cargo de Primer Impacto para asegurar tu desarrollo y crecimiento profesional."
-    ],
-    "claves": {
-     "horario": "Horario flexible + Teletrabajo",
-     "contrato": "Contrato indefinido para formar parte de nuestro gran equipo."
-    }
-   },
-   "ai_reason": "",
-   "queued_at": "2026-12-18T20:56:35+00:00"
-  }
- ]
+ "review_queue": []
 }
