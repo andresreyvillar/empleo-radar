@@ -65828,17 +65828,17 @@
   }
  ],
  "last_run": {
-  "at": "2026-12-20T08:02:56+00:00",
+  "at": "2026-12-20T08:04:26+00:00",
   "stats": {
    "linkedin": {
-    "fetched": 50,
+    "fetched": 20,
     "candidates": 0,
     "accepted": 0,
     "discarded": 0,
     "queued": 0,
     "ai_rejected": 0,
     "errors": [
-     "rate limited during 'gestor de proyectos' page 2"
+     "rate limited during 'project manager' page 2"
     ]
    },
    "indeed": {
