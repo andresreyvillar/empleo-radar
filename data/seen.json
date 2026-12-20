@@ -62531,6 +62531,12 @@
    "title": "Cuadrista y montaje eléctrico",
    "accepted": false,
    "reason": "title"
+  },
+  "indeed:f2407b0cc92c5c76": {
+   "first_seen": "2026-12-20T13:00:48+00:00",
+   "title": "Ingeniero/a de Sistemas y Virtualización",
+   "accepted": false,
+   "reason": "title"
   }
  },
  "matches": [
@@ -65828,21 +65834,21 @@
   }
  ],
  "last_run": {
-  "at": "2026-12-20T08:04:26+00:00",
+  "at": "2026-12-20T13:00:53+00:00",
   "stats": {
    "linkedin": {
-    "fetched": 20,
+    "fetched": 0,
     "candidates": 0,
     "accepted": 0,
     "discarded": 0,
     "queued": 0,
     "ai_rejected": 0,
     "errors": [
-     "rate limited during 'project manager' page 2"
+     "rate limited during 'project manager' page 0"
     ]
    },
    "indeed": {
-    "fetched": 26,
+    "fetched": 19,
     "candidates": 0,
     "accepted": 0,
     "discarded": 0,
