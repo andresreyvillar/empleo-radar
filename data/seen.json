@@ -62525,6 +62525,12 @@
    "title": "Labeling Manager. German speaker. International Project.",
    "accepted": false,
    "reason": "title"
+  },
+  "indeed:755c80f214eccc08": {
+   "first_seen": "2026-12-20T08:02:53+00:00",
+   "title": "Cuadrista y montaje eléctrico",
+   "accepted": false,
+   "reason": "title"
   }
  },
  "matches": [
@@ -65822,21 +65828,21 @@
   }
  ],
  "last_run": {
-  "at": "2026-12-19T20:01:55+00:00",
+  "at": "2026-12-20T08:02:56+00:00",
   "stats": {
    "linkedin": {
-    "fetched": 57,
-    "candidates": 2,
+    "fetched": 50,
+    "candidates": 0,
     "accepted": 0,
     "discarded": 0,
     "queued": 0,
     "ai_rejected": 0,
     "errors": [
-     "rate limited during 'jefe de proyecto' page 0"
+     "rate limited during 'gestor de proyectos' page 2"
     ]
    },
    "indeed": {
-    "fetched": 35,
+    "fetched": 26,
     "candidates": 0,
     "accepted": 0,
     "discarded": 0,
@@ -65845,7 +65851,7 @@
     "errors": []
    },
    "tecnoempleo": {
-    "fetched": 69,
+    "fetched": 34,
     "candidates": 0,
     "accepted": 0,
     "discarded": 0,
