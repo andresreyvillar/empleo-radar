@@ -1,3 +1,21 @@
 {
- "reviews": {}
+ "reviews": {
+  "linkedin:4502994610": {
+   "apta": false,
+   "encaje": 35,
+   "modalidad": "sin especificar",
+   "motivo": "El puesto está en Barcelona, fuera de Galicia, y el anuncio solo dice «Horario flexible + Teletrabajo»: no confirma que el teletrabajo sea al 100 % ni la modalidad principal, así que no cumple el criterio de ubicación. Además, el sector farmacéutico y el foco en gestión de cuentas comerciales restan encaje.",
+   "fortalezas": [
+    "Mucha experiencia como interlocutora principal con clientes, resolviendo incidencias y gestionando plazos",
+    "Excel avanzado, que el anuncio pide con prueba de nivel",
+    "Experiencia previa en distribución alimentaria, cercana al gran consumo"
+   ],
+   "carencias": [
+    "No tiene experiencia en el sector farmacéutico, en promotores ni en trade marketing en punto de venta",
+    "No tiene trayectoria como Project Manager ni liderando equipos comerciales",
+    "No tiene experiencia con KPIs de desempeño de marcas en punto de venta"
+   ],
+   "reviewed_at": "2026-12-21T08:04:53+01:00"
+  }
+ }
 }
