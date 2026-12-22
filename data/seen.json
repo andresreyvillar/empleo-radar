@@ -60673,10 +60673,10 @@
    "reason": "title"
   },
   "indeed:a9ed7db68163d042": {
-   "first_seen": "2026-12-21T23:25:43+00:00",
+   "first_seen": "2026-12-22T07:21:16+00:00",
    "title": "Project Manager UAS & Movilidad Aérea Autónoma",
-   "accepted": true,
-   "reason": ""
+   "accepted": false,
+   "reason": "ai:Se descarta porque exige \"Formación en ingeniería o gestión aeronáutica, aeroespacial, teleco o afines\" y \"liderar la definición técnica de soluciones hardware para drones\", que es un perfil técnic"
   },
   "indeed:567f722475395cf1": {
    "first_seen": "2026-12-21T23:25:43+00:00",
@@ -60795,6 +60795,96 @@
   "indeed:556d5e5dc5b5f1e1": {
    "first_seen": "2026-12-22T07:20:20+00:00",
    "title": "Coordinador/a de educación para la ciudadanía global en unrwa euskadi (sustitución)",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4503108192": {
+   "first_seen": "2026-12-22T07:22:32+00:00",
+   "title": "Responsable Técnico/a de Instalaciones Fotovoltaicas",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4504815032": {
+   "first_seen": "2026-12-22T07:22:32+00:00",
+   "title": "Coordinador/a para Proyectos de Obras Lineales",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4504847778": {
+   "first_seen": "2026-12-22T07:22:32+00:00",
+   "title": "Jefe/a de Obra (León)",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4502886102": {
+   "first_seen": "2026-12-22T07:22:32+00:00",
+   "title": "Coordinador/a  servicio IT",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4502871622": {
+   "first_seen": "2026-12-22T07:22:32+00:00",
+   "title": "Jefe/a de obra | Responsable de proyecto",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4502880661": {
+   "first_seen": "2026-12-22T07:22:32+00:00",
+   "title": "Project Manager Técnico – Frontend & Backend (TEMPORAL)",
+   "accepted": true,
+   "reason": ""
+  },
+  "linkedin:4503121418": {
+   "first_seen": "2026-12-22T07:22:32+00:00",
+   "title": "Técnico/a de Oficina Técnica – Obra Civil",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4504026205": {
+   "first_seen": "2026-12-22T07:22:32+00:00",
+   "title": "Encargado de obra",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4502897930": {
+   "first_seen": "2026-12-22T07:22:32+00:00",
+   "title": "INGENIERO/A PRODUCTO AUTOMOCIÓN",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4453526905": {
+   "first_seen": "2026-12-22T07:22:32+00:00",
+   "title": "RCM Automation, Data & CMMS Specialist",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4503665597": {
+   "first_seen": "2026-12-22T07:22:32+00:00",
+   "title": "Beca Gestión Servicios",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4503670715": {
+   "first_seen": "2026-12-22T07:22:32+00:00",
+   "title": "INGENIERO/A DE INDUSTRIALIZACIÓN",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4504852224": {
+   "first_seen": "2026-12-22T07:22:32+00:00",
+   "title": "Consultor/a de Fondos Europeos – Freelance",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4493634601": {
+   "first_seen": "2026-12-22T07:22:32+00:00",
+   "title": "Planning Manager (Administración de RRHH y gestión de cuadrantes)",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4502871216": {
+   "first_seen": "2026-12-22T07:22:32+00:00",
+   "title": "PM ANALISTA - MADRID HÍBRIDO (H/M/X)",
    "accepted": false,
    "reason": "title"
   }
@@ -63720,22 +63810,22 @@
   }
  ],
  "last_run": {
-  "at": "2026-12-22T07:20:25+00:00",
+  "at": "2026-12-22T07:22:39+00:00",
   "stats": {
    "linkedin": {
-    "fetched": 20,
-    "candidates": 0,
+    "fetched": 53,
+    "candidates": 1,
     "accepted": 0,
     "discarded": 0,
-    "queued": 0,
+    "queued": 1,
     "ai_rejected": 0,
     "errors": [
-     "rate limited during 'project manager' page 2"
+     "rate limited during 'gestor de proyectos' page 2"
     ]
    },
    "indeed": {
     "fetched": 37,
-    "candidates": 1,
+    "candidates": 0,
     "accepted": 0,
     "discarded": 0,
     "queued": 0,
@@ -63763,50 +63853,29 @@
  "pending_email": [],
  "review_queue": [
   {
-   "id": "indeed:a9ed7db68163d042",
-   "source": "indeed",
-   "title": "Project Manager UAS & Movilidad Aérea Autónoma",
-   "company": "BlueLeaders",
-   "location": "A Coruña, GA, ES",
-   "url": "https://es.indeed.com/viewjob?jk=a9ed7db68163d042",
-   "description": "Desde BlueLeaders buscamos un/a Project Manager UAS \\& Movilidad Aérea Autónoma para participar en el desarrollo de soluciones tecnológicas avanzadas para la movilidad aérea autónoma en el Centro Tecnológico ITG en A Coruña.\n\n¿Quieres innovar? Imagine. Transform. Grow. -\\ ITG es un centro privado situado en A Coruña y Vigo, especializado en el desarrollo de nuevas tecnologías diferenciales en ámbitos como la industria 4.0, inteligencia artificial, IoT, computación cuántica, gestión inteligente de la energía, digitalización del agua, sostenibilidad en la construcción y movilidad aérea no tripulada.\n\nTe unirás a un equipo formado por más de 200 personas comprometidas con la aportación de valor a la sociedad, impulsando su progreso a través de la innovación tecnológica. La cultura del centro se construye en torno al bienestar, el diálogo abierto y el talento que aporta cada persona, creando el espacio para desarrollar tu mejor versión personal y profesional.\n\nSiendo parte del equipo de Movilidad Aérea Autónoma, situado en la Ciudad de las TIC (A Coruña), tendrás la oportunidad de liderar la definición técnica de soluciones hardware para drones y sistemas de sensórica avanzada, asegurando que cada desarrollo responda a las necesidades específicas de clientes, proyectos y retos tecnológicos.\n\nLos retos ️\n\nApoyar en la planificación y control de cronogramas de proyectos UAS.\nRealizar seguimiento de hitos, entregables y actividades clave.\nElaborar informes de seguimiento y presentaciones de avance.\nControlar presupuestos y gastos asociados a los proyectos.\nDar soporte en la gestión documental y control de versiones.\nParticipar en la preparación, organización y generación de documentación técnica.\n\nLo que esperamos de tu perfil .\n\nFormación en ingeniería o gestión aeronáutica, aeroespacial, teleco o afines.\nInterés en la gestión de proyectos tecnológicos.\nCapacidad organizativa, analítica y atención al detalle.\nManejo de herramientas ofimáticas.\nInglés mínimo B2, con capacidad para desenvolverse en entornos técnicos.\nSe valorará experiencia previa (prácticas o junior) en gestión de proyectos y conocimientos básicos de drones.\nFormación complementaria en gestión de proyectos será un plus.\n\nCondiciones\n\nContribución a la industria y la sociedad desde la innovación tecnológica.\nFormar parte de un clima de trabajo muy positivo, con aprendizaje continuo ydesarrollo profesional, con libertad de elección y autonomía para ejecutar tu trabajo y participando en soluciones con impacto real en la sociedad.\nDefiniremos contigo la propuesta económica en función de cuales sean tus capacidades y el impacto en el equipo, partiendo de un contrato indefinido con periodo de prueba de 6 meses.\nConciliación y flexibilidad. Entre junio y septiembre puedes disfrutar de toda la tarde libre (horario habitual de 8:00 a 15:00). En invierno tienes flexibilidad, siendo una jornada estándar de lunes a jueves entre las 8:00 y las 17:00, y los viernes jornada de mañana.\nModelo presencial en las oficinas de ITG en la Ciudad de las TIC (A Coruña) con posibilidad de combinar con algún dia de trabajo en remoto.\nCrecimiento: cuanto más crezca ITG y las capacidades del centro con tu aportación, más puedes hacerlo tú.\n\n¿Te apuntas?\n\nITG y BlueLeaders garantizamos la igualdad de oportunidades para todas las personas.",
+   "id": "linkedin:4502880661",
+   "source": "linkedin",
+   "title": "Project Manager Técnico – Frontend & Backend (TEMPORAL)",
+   "company": "Akkodis",
+   "location": "La Coruña",
+   "url": "https://www.linkedin.com/jobs/view/4502880661",
+   "description": "",
    "posted": "2026-12-21",
    "remote_flag": false,
    "labels": [],
-   "score": 64,
+   "score": 50,
    "modality": "galicia",
-   "workplace": "hibrido",
+   "workplace": "sin especificar",
    "signals": [
-    "+Junior / sin experiencia previa",
-    "+Encaja con perfil admin",
-    "+Gestión operativa",
-    "+Sector tecnológico",
-    "+Inglés intermedio suficiente",
-    "-Componente IT",
-    "-Sector industrial / obra / ingeniería"
+    "Sin descripción disponible"
    ],
    "details": {
-    "requisitos": [
-     "Formación en ingeniería o gestión aeronáutica, aeroespacial, teleco o afines.",
-     "Inglés mínimo B2, con capacidad para desenvolverse en entornos técnicos.",
-     "Se valorará experiencia previa (prácticas o junior) en gestión de proyectos y conocimientos básicos de drones.",
-     "Formación complementaria en gestión de proyectos será un plus."
-    ],
-    "ofrecen": [
-     "Contribución a la industria y la sociedad desde la innovación tecnológica.",
-     "Formar parte de un clima de trabajo muy positivo, con aprendizaje continuo ydesarrollo profesional, con libertad de elección y autonomía para ejecutar tu trabajo y participando en soluciones con impacto real en la socied",
-     "Definiremos contigo la propuesta económica en función de cuales sean tus capacidades y el impacto en el equipo, partiendo de un contrato indefinido con periodo de prueba de 6 meses.",
-     "Conciliación y flexibilidad. Entre junio y septiembre puedes disfrutar de toda la tarde libre (horario habitual de 8:00 a 15:00). En invierno tienes flexibilidad, siendo una jornada estándar de lunes a jueves entre las 8",
-     "Modelo presencial en las oficinas de ITG en la Ciudad de las TIC (A Coruña) con posibilidad de combinar con algún dia de trabajo en remoto.",
-     "Crecimiento: cuanto más crezca ITG y las capacidades del centro con tu aportación, más puedes hacerlo tú."
-    ],
-    "claves": {
-     "modalidad": "Modelo presencial en las oficinas de ITG en la Ciudad de las TIC (A Coruña) con posibilidad de combinar con algún dia de trabajo en remoto.",
-     "contrato": "Definiremos contigo la propuesta económica en función de cuales sean tus capacidades y el impacto en el equipo, partiendo de un contrato indefinido con periodo de prueba de 6 meses."
-    }
+    "requisitos": [],
+    "ofrecen": [],
+    "claves": {}
    },
    "ai_reason": "",
-   "queued_at": "2026-12-21T23:25:43+00:00"
+   "queued_at": "2026-12-22T07:22:32+00:00"
   }
  ]
 }
