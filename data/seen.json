@@ -60767,6 +60767,36 @@
    "title": "Administrador/a Seguridad de Redes (Remoto)",
    "accepted": false,
    "reason": "title"
+  },
+  "indeed:0592b3aab02aa080": {
+   "first_seen": "2026-12-22T07:20:20+00:00",
+   "title": "Scrum Project Leader",
+   "accepted": false,
+   "reason": "text:excluded:alto de ingles"
+  },
+  "indeed:dc91486b307647d1": {
+   "first_seen": "2026-12-22T07:20:20+00:00",
+   "title": "Administrativo/a de obra (inglés)",
+   "accepted": false,
+   "reason": "title"
+  },
+  "indeed:18362b0fdde16887": {
+   "first_seen": "2026-12-22T07:20:20+00:00",
+   "title": "TÉCNICO/A ESPECIALISTA EN TESTING DE PROCESOS DE RIESGO - MADRID/BARCELONA (4)",
+   "accepted": false,
+   "reason": "title"
+  },
+  "indeed:24341df25a7fcba6": {
+   "first_seen": "2026-12-22T07:20:20+00:00",
+   "title": "Téc. de Animación Sociocultural - Indefinido - Residencia A Zapateira",
+   "accepted": false,
+   "reason": "title"
+  },
+  "indeed:556d5e5dc5b5f1e1": {
+   "first_seen": "2026-12-22T07:20:20+00:00",
+   "title": "Coordinador/a de educación para la ciudadanía global en unrwa euskadi (sustitución)",
+   "accepted": false,
+   "reason": "title"
   }
  },
  "matches": [
@@ -63690,25 +63720,25 @@
   }
  ],
  "last_run": {
-  "at": "2026-12-21T23:25:45+00:00",
+  "at": "2026-12-22T07:20:25+00:00",
   "stats": {
    "linkedin": {
-    "fetched": 30,
-    "candidates": 5,
+    "fetched": 20,
+    "candidates": 0,
     "accepted": 0,
     "discarded": 0,
     "queued": 0,
     "ai_rejected": 0,
     "errors": [
-     "rate limited during 'project manager' page 0"
+     "rate limited during 'project manager' page 2"
     ]
    },
    "indeed": {
-    "fetched": 32,
+    "fetched": 37,
     "candidates": 1,
     "accepted": 0,
     "discarded": 0,
-    "queued": 1,
+    "queued": 0,
     "ai_rejected": 0,
     "errors": []
    },
