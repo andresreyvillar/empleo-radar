@@ -1,21 +1,21 @@
 {
  "reviews": {
-  "linkedin:4502994610": {
+  "indeed:a9ed7db68163d042": {
    "apta": false,
-   "encaje": 35,
-   "modalidad": "sin especificar",
-   "motivo": "El puesto está en Barcelona, fuera de Galicia, y el anuncio solo dice «Horario flexible + Teletrabajo»: no confirma que el teletrabajo sea al 100 % ni la modalidad principal, así que no cumple el criterio de ubicación. Además, el sector farmacéutico y el foco en gestión de cuentas comerciales restan encaje.",
+   "encaje": 25,
+   "modalidad": "presencial",
+   "motivo": "Se descarta porque exige \"Formación en ingeniería o gestión aeronáutica, aeroespacial, teleco o afines\" y \"liderar la definición técnica de soluciones hardware para drones\", que es un perfil técnico; además es un \"Modelo presencial\" en A Coruña con solo algún día de remoto.",
    "fortalezas": [
-    "Mucha experiencia como interlocutora principal con clientes, resolviendo incidencias y gestionando plazos",
-    "Excel avanzado, que el anuncio pide con prueba de nivel",
-    "Experiencia previa en distribución alimentaria, cercana al gran consumo"
+    "Experiencia en seguimiento de plazos, incidencias, presupuestos y reporting en pedidos internacionales",
+    "Gestión documental y control de documentación (proyectos propios de registro aduanero y gestión documental)",
+    "Google Project Management Certificate e inglés B2, que cumple el mínimo pedido"
    ],
    "carencias": [
-    "No tiene experiencia en el sector farmacéutico, en promotores ni en trade marketing en punto de venta",
-    "No tiene trayectoria como Project Manager ni liderando equipos comerciales",
-    "No tiene experiencia con KPIs de desempeño de marcas en punto de venta"
+    "Formación en ingeniería aeronáutica, aeroespacial o teleco",
+    "Capacidad para la definición técnica de hardware para drones y sensórica",
+    "Conocimientos de drones/UAS y de documentación técnica de ingeniería"
    ],
-   "reviewed_at": "2026-12-21T08:04:53+01:00"
+   "reviewed_at": "2026-12-22T08:20:44+01:00"
   }
  }
 }
