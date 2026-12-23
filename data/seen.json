@@ -59599,10 +59599,10 @@
    "reason": "title"
   },
   "linkedin:4502880661": {
-   "first_seen": "2026-12-22T07:22:32+00:00",
+   "first_seen": "2026-12-23T07:23:38+00:00",
    "title": "Project Manager Técnico – Frontend & Backend (TEMPORAL)",
-   "accepted": true,
-   "reason": ""
+   "accepted": false,
+   "reason": "ai:El título «Project Manager Técnico – Frontend & Backend» apunta a un perfil técnico de desarrollo, y el anuncio, en La Coruña (fuera de Pontevedra), no tiene descripción ni indica la modalidad, así"
   },
   "linkedin:4503121418": {
    "first_seen": "2026-12-22T07:22:32+00:00",
@@ -59695,10 +59695,10 @@
    "reason": "location:sin especificar-outside-allowed-area"
   },
   "linkedin:4503506123": {
-   "first_seen": "2026-12-22T14:46:58+00:00",
+   "first_seen": "2026-12-23T07:23:38+00:00",
    "title": "Technical Project Manager",
-   "accepted": true,
-   "reason": ""
+   "accepted": false,
+   "reason": "ai:El anuncio, «Technical Project Manager» en NEVERHACK (ciberseguridad), apunta a un perfil técnico. Además, no tiene descripción, solo indica «Galicia / Galiza» sin confirmar la provincia de Ponteve"
   },
   "linkedin:4504420925": {
    "first_seen": "2026-12-22T14:46:58+00:00",
@@ -60187,10 +60187,10 @@
    "reason": "location:sin especificar-outside-allowed-area"
   },
   "linkedin:4505472685": {
-   "first_seen": "2026-12-23T07:22:03+00:00",
+   "first_seen": "2026-12-23T07:23:38+00:00",
    "title": "Project Manager UAS & Movilidad Aérea Autónoma",
-   "accepted": true,
-   "reason": ""
+   "accepted": false,
+   "reason": "ai:El puesto está en La Coruña (Galicia, fuera de Pontevedra) y el anuncio no tiene descripción ni dice si es remoto o híbrido, que es lo que se exige ahí; además, por el título («UAS & Movilidad Aére"
   },
   "indeed:5d8e6fdce9e621fe": {
    "first_seen": "2026-12-23T07:22:11+00:00",
@@ -60209,6 +60209,12 @@
    "title": "Técnico/a de proyectos y subvenciones",
    "accepted": false,
    "reason": "title"
+  },
+  "linkedin:4503513658": {
+   "first_seen": "2026-12-23T07:24:11+00:00",
+   "title": "Project Manager: Gestió i Justificació econòmica de projectes d'R+D",
+   "accepted": false,
+   "reason": "location:sin especificar-outside-allowed-area"
   }
  },
  "matches": [
@@ -63027,21 +63033,21 @@
   }
  ],
  "last_run": {
-  "at": "2026-12-23T07:22:16+00:00",
+  "at": "2026-12-23T07:24:20+00:00",
   "stats": {
    "linkedin": {
-    "fetched": 50,
-    "candidates": 3,
+    "fetched": 20,
+    "candidates": 1,
     "accepted": 0,
     "discarded": 0,
-    "queued": 1,
+    "queued": 0,
     "ai_rejected": 0,
     "errors": [
      "rate limited during 'project manager' page 2"
     ]
    },
    "indeed": {
-    "fetched": 59,
+    "fetched": 60,
     "candidates": 0,
     "accepted": 0,
     "discarded": 0,
@@ -63065,84 +63071,8 @@
    "sent": 0,
    "pending": 0
   },
-  "review_pending": 3
+  "review_pending": 0
  },
  "pending_email": [],
- "review_queue": [
-  {
-   "id": "linkedin:4502880661",
-   "source": "linkedin",
-   "title": "Project Manager Técnico – Frontend & Backend (TEMPORAL)",
-   "company": "Akkodis",
-   "location": "La Coruña",
-   "url": "https://www.linkedin.com/jobs/view/4502880661",
-   "description": "",
-   "posted": "2026-12-21",
-   "remote_flag": false,
-   "labels": [],
-   "score": 50,
-   "modality": "galicia",
-   "workplace": "sin especificar",
-   "signals": [
-    "Sin descripción disponible"
-   ],
-   "details": {
-    "requisitos": [],
-    "ofrecen": [],
-    "claves": {}
-   },
-   "ai_reason": "",
-   "queued_at": "2026-12-22T07:22:32+00:00"
-  },
-  {
-   "id": "linkedin:4503506123",
-   "source": "linkedin",
-   "title": "Technical Project Manager",
-   "company": "NEVERHACK Spain",
-   "location": "Galicia / Galiza, España",
-   "url": "https://www.linkedin.com/jobs/view/4503506123",
-   "description": "",
-   "posted": "2026-12-22",
-   "remote_flag": false,
-   "labels": [],
-   "score": 50,
-   "modality": "galicia",
-   "workplace": "sin especificar",
-   "signals": [
-    "Sin descripción disponible"
-   ],
-   "details": {
-    "requisitos": [],
-    "ofrecen": [],
-    "claves": {}
-   },
-   "ai_reason": "",
-   "queued_at": "2026-12-22T14:46:58+00:00"
-  },
-  {
-   "id": "linkedin:4505472685",
-   "source": "linkedin",
-   "title": "Project Manager UAS & Movilidad Aérea Autónoma",
-   "company": "ITG Technology Center",
-   "location": "La Coruña",
-   "url": "https://www.linkedin.com/jobs/view/4505472685",
-   "description": "",
-   "posted": "2026-12-22",
-   "remote_flag": false,
-   "labels": [],
-   "score": 50,
-   "modality": "galicia",
-   "workplace": "sin especificar",
-   "signals": [
-    "Sin descripción disponible"
-   ],
-   "details": {
-    "requisitos": [],
-    "ofrecen": [],
-    "claves": {}
-   },
-   "ai_reason": "",
-   "queued_at": "2026-12-23T07:22:03+00:00"
-  }
- ]
+ "review_queue": []
 }
