@@ -60167,6 +60167,48 @@
    "title": "Administrador/a Senior Middleware",
    "accepted": false,
    "reason": "title"
+  },
+  "linkedin:4504633770": {
+   "first_seen": "2026-12-23T07:22:03+00:00",
+   "title": "PMO de Servicios Eléctricos – Sector Aeroportuario (Madrid)",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4505478953": {
+   "first_seen": "2026-12-23T07:22:03+00:00",
+   "title": "Project Manager",
+   "accepted": false,
+   "reason": "location:sin especificar-outside-allowed-area"
+  },
+  "linkedin:4505460960": {
+   "first_seen": "2026-12-23T07:22:03+00:00",
+   "title": "Project Manager",
+   "accepted": false,
+   "reason": "location:sin especificar-outside-allowed-area"
+  },
+  "linkedin:4505472685": {
+   "first_seen": "2026-12-23T07:22:03+00:00",
+   "title": "Project Manager UAS & Movilidad Aérea Autónoma",
+   "accepted": true,
+   "reason": ""
+  },
+  "indeed:5d8e6fdce9e621fe": {
+   "first_seen": "2026-12-23T07:22:11+00:00",
+   "title": "INGENIERO/A DE AUTOMATIZACIÓN Y PROGRAMACIÓN PLC",
+   "accepted": false,
+   "reason": "title"
+  },
+  "indeed:fad519ac713673f5": {
+   "first_seen": "2026-12-23T07:22:11+00:00",
+   "title": "Deloitte SW Engineer - Arquitecto AWS Bilbao",
+   "accepted": false,
+   "reason": "title"
+  },
+  "indeed:bace71044587602a": {
+   "first_seen": "2026-12-23T07:22:11+00:00",
+   "title": "Técnico/a de proyectos y subvenciones",
+   "accepted": false,
+   "reason": "title"
   }
  },
  "matches": [
@@ -62985,14 +63027,14 @@
   }
  ],
  "last_run": {
-  "at": "2026-12-22T21:50:14+00:00",
+  "at": "2026-12-23T07:22:16+00:00",
   "stats": {
    "linkedin": {
     "fetched": 50,
     "candidates": 3,
     "accepted": 0,
     "discarded": 0,
-    "queued": 0,
+    "queued": 1,
     "ai_rejected": 0,
     "errors": [
      "rate limited during 'project manager' page 2"
@@ -63023,7 +63065,7 @@
    "sent": 0,
    "pending": 0
   },
-  "review_pending": 2
+  "review_pending": 3
  },
  "pending_email": [],
  "review_queue": [
@@ -63076,6 +63118,31 @@
    },
    "ai_reason": "",
    "queued_at": "2026-12-22T14:46:58+00:00"
+  },
+  {
+   "id": "linkedin:4505472685",
+   "source": "linkedin",
+   "title": "Project Manager UAS & Movilidad Aérea Autónoma",
+   "company": "ITG Technology Center",
+   "location": "La Coruña",
+   "url": "https://www.linkedin.com/jobs/view/4505472685",
+   "description": "",
+   "posted": "2026-12-22",
+   "remote_flag": false,
+   "labels": [],
+   "score": 50,
+   "modality": "galicia",
+   "workplace": "sin especificar",
+   "signals": [
+    "Sin descripción disponible"
+   ],
+   "details": {
+    "requisitos": [],
+    "ofrecen": [],
+    "claves": {}
+   },
+   "ai_reason": "",
+   "queued_at": "2026-12-23T07:22:03+00:00"
   }
  ]
 }
