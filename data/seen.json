@@ -59747,6 +59747,48 @@
    "title": "Arquitecto/a de Proteccion de Activos Seguridad IT",
    "accepted": false,
    "reason": "title"
+  },
+  "indeed:644207b84e994202": {
+   "first_seen": "2026-12-24T07:24:35+00:00",
+   "title": "Técnico/a de captación, orientación y seguimiento de jóvenes (valladolid y palencia)",
+   "accepted": false,
+   "reason": "title"
+  },
+  "indeed:a222dc7578aa79d7": {
+   "first_seen": "2026-12-24T07:24:35+00:00",
+   "title": "Técnico/a de captación, orientación y seguimiento de jóvenes (valladolid y palencia)",
+   "accepted": false,
+   "reason": "title"
+  },
+  "indeed:cee8073773e6405e": {
+   "first_seen": "2026-12-24T07:24:35+00:00",
+   "title": "Responsable de Seguridad, Redes y Sistemas",
+   "accepted": false,
+   "reason": "title"
+  },
+  "indeed:901cb774f4a86759": {
+   "first_seen": "2026-12-24T07:24:35+00:00",
+   "title": "Coordinador/a pedagógico/a y de gestión (valladolid y palencia)",
+   "accepted": false,
+   "reason": "title"
+  },
+  "indeed:3083d875c59612ac": {
+   "first_seen": "2026-12-24T07:24:35+00:00",
+   "title": "Coordinador/a pedagógico/a y de gestión (valladolid y palencia)",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-051518e2723ba39d504a": {
+   "first_seen": "2026-12-24T07:24:41+00:00",
+   "title": "Especialista en PeopleSoft | Hub Tech",
+   "accepted": false,
+   "reason": "title"
+  },
+  "tecnoempleo:rf-89d61294f25a03a86c44": {
+   "first_seen": "2026-12-24T07:24:41+00:00",
+   "title": "Security Analyst | Hub Tech",
+   "accepted": false,
+   "reason": "title"
   }
  },
  "matches": [
@@ -62565,11 +62607,11 @@
   }
  ],
  "last_run": {
-  "at": "2026-12-23T21:48:33+00:00",
+  "at": "2026-12-24T07:24:41+00:00",
   "stats": {
    "linkedin": {
-    "fetched": 30,
-    "candidates": 3,
+    "fetched": 0,
+    "candidates": 0,
     "accepted": 0,
     "discarded": 0,
     "queued": 0,
@@ -62579,7 +62621,7 @@
     ]
    },
    "indeed": {
-    "fetched": 53,
+    "fetched": 49,
     "candidates": 0,
     "accepted": 0,
     "discarded": 0,
@@ -62588,7 +62630,7 @@
     "errors": []
    },
    "tecnoempleo": {
-    "fetched": 81,
+    "fetched": 76,
     "candidates": 0,
     "accepted": 0,
     "discarded": 0,
