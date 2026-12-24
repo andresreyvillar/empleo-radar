@@ -59221,10 +59221,10 @@
    "reason": "location:sin especificar-outside-allowed-area"
   },
   "linkedin:4505923538": {
-   "first_seen": "2026-12-23T14:40:38+00:00",
+   "first_seen": "2026-12-24T07:25:51+00:00",
    "title": "Project Manager | Retail",
-   "accepted": true,
-   "reason": ""
+   "accepted": false,
+   "reason": "ai:La oferta está en \"La Coruña\", fuera de la provincia de Pontevedra, y como no tiene descripción no confirma que sea remota o híbrida, que es lo que se exige en el resto de Galicia."
   },
   "linkedin:4503596334": {
    "first_seen": "2026-12-23T14:40:38+00:00",
@@ -59789,6 +59789,72 @@
    "title": "Security Analyst | Hub Tech",
    "accepted": false,
    "reason": "title"
+  },
+  "linkedin:4504935864": {
+   "first_seen": "2026-12-24T07:26:35+00:00",
+   "title": "Gestor de proyectos con inglés",
+   "accepted": false,
+   "reason": "location:sin especificar-outside-allowed-area"
+  },
+  "linkedin:4504955137": {
+   "first_seen": "2026-12-24T07:26:35+00:00",
+   "title": "Project Manager | Automatización Industrial",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4504905671": {
+   "first_seen": "2026-12-24T07:26:35+00:00",
+   "title": "Project Manager UAS & Movilidad Aérea Autónoma",
+   "accepted": true,
+   "reason": ""
+  },
+  "linkedin:4503820766": {
+   "first_seen": "2026-12-24T07:26:35+00:00",
+   "title": "PROJECT MANAGER",
+   "accepted": true,
+   "reason": ""
+  },
+  "linkedin:4469462909": {
+   "first_seen": "2026-12-24T07:26:35+00:00",
+   "title": "Associate Director PMI (f/m/d)",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4505961351": {
+   "first_seen": "2026-12-24T07:26:35+00:00",
+   "title": "Responsable de proyectos consultoría I+D+i // Vigo",
+   "accepted": true,
+   "reason": ""
+  },
+  "linkedin:4494898777": {
+   "first_seen": "2026-12-24T07:26:35+00:00",
+   "title": "Associate Director, Financial Planning & Analysis",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4505971885": {
+   "first_seen": "2026-12-24T07:26:35+00:00",
+   "title": "Técnico Producción Gran Formato",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4504933129": {
+   "first_seen": "2026-12-24T07:26:35+00:00",
+   "title": "GESTOR DE SERVICIO TÉCNICO PARA SECTOR PÚBLICO EN SANTIAGO DE COMPOSTELA",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4505966084": {
+   "first_seen": "2026-12-24T07:26:35+00:00",
+   "title": "License Owner / Operator, Santiago",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4495157328": {
+   "first_seen": "2026-12-24T07:26:35+00:00",
+   "title": "Transport & Mission Services Program PMO Manager-TAXSL",
+   "accepted": false,
+   "reason": "location:sin especificar-outside-allowed-area"
   }
  },
  "matches": [
@@ -62607,17 +62673,17 @@
   }
  ],
  "last_run": {
-  "at": "2026-12-24T07:24:41+00:00",
+  "at": "2026-12-24T07:26:49+00:00",
   "stats": {
    "linkedin": {
-    "fetched": 0,
-    "candidates": 0,
+    "fetched": 61,
+    "candidates": 5,
     "accepted": 0,
     "discarded": 0,
-    "queued": 0,
+    "queued": 3,
     "ai_rejected": 0,
     "errors": [
-     "rate limited during 'project manager' page 0"
+     "rate limited during 'gestor de proyectos' page 2"
     ]
    },
    "indeed": {
@@ -62645,20 +62711,20 @@
    "sent": 0,
    "pending": 0
   },
-  "review_pending": 1
+  "review_pending": 3
  },
  "pending_email": [],
  "review_queue": [
   {
-   "id": "linkedin:4505923538",
+   "id": "linkedin:4504905671",
    "source": "linkedin",
-   "title": "Project Manager | Retail",
-   "company": "Aluman",
+   "title": "Project Manager UAS & Movilidad Aérea Autónoma",
+   "company": "BlueLeaders",
    "location": "La Coruña",
-   "url": "https://www.linkedin.com/jobs/view/4505923538",
+   "url": "https://www.linkedin.com/jobs/view/4504905671",
    "description": "",
    "posted": "2026-12-23",
-   "remote_flag": true,
+   "remote_flag": false,
    "labels": [],
    "score": 50,
    "modality": "galicia",
@@ -62672,7 +62738,57 @@
     "claves": {}
    },
    "ai_reason": "",
-   "queued_at": "2026-12-23T14:40:38+00:00"
+   "queued_at": "2026-12-24T07:26:35+00:00"
+  },
+  {
+   "id": "linkedin:4503820766",
+   "source": "linkedin",
+   "title": "PROJECT MANAGER",
+   "company": "TRISON",
+   "location": "La Coruña",
+   "url": "https://www.linkedin.com/jobs/view/4503820766",
+   "description": "",
+   "posted": "2026-12-23",
+   "remote_flag": false,
+   "labels": [],
+   "score": 50,
+   "modality": "galicia",
+   "workplace": "sin especificar",
+   "signals": [
+    "Sin descripción disponible"
+   ],
+   "details": {
+    "requisitos": [],
+    "ofrecen": [],
+    "claves": {}
+   },
+   "ai_reason": "",
+   "queued_at": "2026-12-24T07:26:35+00:00"
+  },
+  {
+   "id": "linkedin:4505961351",
+   "source": "linkedin",
+   "title": "Responsable de proyectos consultoría I+D+i // Vigo",
+   "company": "INCOTEC - Innovación Eficiente",
+   "location": "Vigo y alrededores",
+   "url": "https://www.linkedin.com/jobs/view/4505961351",
+   "description": "",
+   "posted": "2026-12-23",
+   "remote_flag": false,
+   "labels": [],
+   "score": 50,
+   "modality": "galicia",
+   "workplace": "sin especificar",
+   "signals": [
+    "Sin descripción disponible"
+   ],
+   "details": {
+    "requisitos": [],
+    "ofrecen": [],
+    "claves": {}
+   },
+   "ai_reason": "",
+   "queued_at": "2026-12-24T07:26:35+00:00"
   }
  ]
 }
