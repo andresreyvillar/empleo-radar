@@ -1,55 +1,21 @@
 {
  "reviews": {
-  "linkedin:4502880661": {
+  "linkedin:4505923538": {
    "apta": false,
-   "encaje": 15,
+   "encaje": 20,
    "modalidad": "sin especificar",
-   "motivo": "El título «Project Manager Técnico – Frontend & Backend» apunta a un perfil técnico de desarrollo, y el anuncio, en La Coruña (fuera de Pontevedra), no tiene descripción ni indica la modalidad, así que no se puede confirmar que sea remoto o híbrido.",
+   "motivo": "La oferta está en \"La Coruña\", fuera de la provincia de Pontevedra, y como no tiene descripción no confirma que sea remota o híbrida, que es lo que se exige en el resto de Galicia.",
    "fortalezas": [
-    "Experiencia coordinando a muchas partes y gestionando plazos e incidencias",
-    "Google Project Management Certificate",
-    "Akkodis es una consultora tecnológica con clientes externos"
+    "Experiencia coordinando proveedores, transportistas y clientes con plazos e incidencias",
+    "Gestión completa del pedido: presupuestos, documentación y facturación",
+    "Google Project Management Certificate (2026)"
    ],
    "carencias": [
-    "Perfil técnico en frontend y backend",
-    "Experiencia previa como PM en proyectos de software",
-    "Jira y Scrum solo a nivel teórico"
+    "La oferta no tiene descripción y no se pueden comprobar requisitos técnicos ni de idiomas",
+    "Sector retail sin relación directa con tecnología o consultoría",
+    "Falta experiencia previa formal como Project Manager"
    ],
-   "reviewed_at": "2026-12-23T08:22:53+01:00"
-  },
-  "linkedin:4503506123": {
-   "apta": false,
-   "encaje": 15,
-   "modalidad": "sin especificar",
-   "motivo": "El anuncio, «Technical Project Manager» en NEVERHACK (ciberseguridad), apunta a un perfil técnico. Además, no tiene descripción, solo indica «Galicia / Galiza» sin confirmar la provincia de Pontevedra y no dice la modalidad, así que no se cumplen los criterios.",
-   "fortalezas": [
-    "Experiencia coordinando a muchas partes a la vez (clientes, proveedores, bancos, aseguradoras, aduanas)",
-    "Google Project Management Certificate y proyectos internos de mejora de procesos y del CRM",
-    "Reside en Galicia, en la provincia de Pontevedra"
-   ],
-   "carencias": [
-    "Por el título, el puesto pide un perfil técnico (ciberseguridad/IT) que ella no tiene",
-    "No tiene experiencia formal como Project Manager",
-    "Solo conoce Jira y Scrum en teoría"
-   ],
-   "reviewed_at": "2026-12-23T08:23:00+01:00"
-  },
-  "linkedin:4505472685": {
-   "apta": false,
-   "encaje": 15,
-   "modalidad": "sin especificar",
-   "motivo": "El puesto está en La Coruña (Galicia, fuera de Pontevedra) y el anuncio no tiene descripción ni dice si es remoto o híbrido, que es lo que se exige ahí; además, por el título («UAS & Movilidad Aérea Autónoma») parece un puesto de ingeniería en un centro tecnológico.",
-   "fortalezas": [
-    "Coordina a muchas partes a la vez: clientes, proveedores, bancos y aduanas",
-    "Google Project Management Certificate",
-    "Controla plazos, incidencias y documentación"
-   ],
-   "carencias": [
-    "No se sabe si es remoto o híbrido: el anuncio no tiene descripción",
-    "Probablemente pida formación de ingeniería en drones o aeronáutica",
-    "No tiene experiencia en el sector aeroespacial ni en I+D tecnológico"
-   ],
-   "reviewed_at": "2026-12-23T08:23:06+01:00"
+   "reviewed_at": "2026-12-24T08:25:17+01:00"
   }
  }
 }
