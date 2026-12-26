@@ -1,21 +1,54 @@
 {
  "reviews": {
-  "linkedin:4505923538": {
+  "linkedin:4504905671": {
    "apta": false,
-   "encaje": 20,
+   "encaje": 25,
    "modalidad": "sin especificar",
-   "motivo": "La oferta está en \"La Coruña\", fuera de la provincia de Pontevedra, y como no tiene descripción no confirma que sea remota o híbrida, que es lo que se exige en el resto de Galicia.",
+   "motivo": "La oferta está en La Coruña (Galicia, fuera de Pontevedra), donde solo vale remoto o híbrido, y el anuncio no trae descripción ni dice la modalidad. Además, el puesto de 'Project Manager UAS & Movilidad Aérea Autónoma' apunta a un perfil técnico o de ingeniería aeronáutica.",
    "fortalezas": [
-    "Experiencia coordinando proveedores, transportistas y clientes con plazos e incidencias",
-    "Gestión completa del pedido: presupuestos, documentación y facturación",
-    "Google Project Management Certificate (2026)"
+    "Coordinación de muchas partes a la vez: clientes, proveedores, transportistas, bancos y aduanas",
+    "Control de plazos, incidencias y documentación en proyectos internacionales",
+    "Google Project Management Certificate"
    ],
    "carencias": [
-    "La oferta no tiene descripción y no se pueden comprobar requisitos técnicos ni de idiomas",
-    "Sector retail sin relación directa con tecnología o consultoría",
-    "Falta experiencia previa formal como Project Manager"
+    "No se sabe si es remoto o híbrido, condición necesaria fuera de Pontevedra",
+    "Seguramente pide formación técnica en drones, aeronáutica o ingeniería",
+    "Sin experiencia en el sector aeroespacial ni en UAS"
    ],
-   "reviewed_at": "2026-12-24T08:25:17+01:00"
+   "reviewed_at": "2026-12-26T08:43:14+01:00"
+  },
+  "linkedin:4503820766": {
+   "apta": false,
+   "encaje": 25,
+   "modalidad": "sin especificar",
+   "motivo": "El anuncio está en La Coruña, fuera de la provincia de Pontevedra, y no tiene descripción, así que no se puede confirmar que sea remoto o híbrido, que es lo que se exige en el resto de Galicia; tampoco se sabe si pide perfil técnico ni qué nivel de inglés.",
+   "fortalezas": [
+    "Experiencia coordinando a varias partes a la vez: clientes, proveedores, transportistas y bancos",
+    "Seguimiento de plazos, incidencias y documentación de pedidos internacionales",
+    "Google Project Management Certificate"
+   ],
+   "carencias": [
+    "No consta experiencia formal como Project Manager",
+    "Sin descripción, no se sabe si el puesto pide conocimientos técnicos"
+   ],
+   "reviewed_at": "2026-12-26T08:43:21+01:00"
+  },
+  "linkedin:4505961351": {
+   "apta": true,
+   "encaje": 58,
+   "modalidad": "sin especificar",
+   "motivo": "El anuncio no trae descripción, pero el título «Responsable de proyectos consultoría I+D+i // Vigo» indica gestión de proyectos en una consultora con clientes externos. Está en la provincia de Pontevedra, así que vale cualquier modalidad, y no aparece ningún requisito técnico ni de idioma que la descarte. Conviene confirmar si piden formación en ingeniería, algo habitual en la consultoría I+D+i.",
+   "fortalezas": [
+    "Vive en la provincia de Pontevedra, cerca de Vigo, así que vale cualquier modalidad",
+    "Encaja con su objetivo de consultora con clientes externos y coordinación de proyectos",
+    "Tiene experiencia con documentación, plazos, varias partes implicadas y bancos, útil para tramitar ayudas y subvenciones"
+   ],
+   "carencias": [
+    "No hay descripción y no se pueden comprobar requisitos, años de experiencia ni modalidad",
+    "La consultoría I+D+i suele pedir formación técnica o en ingeniería para redactar proyectos",
+    "No tiene experiencia previa en ayudas públicas de I+D+i ni como Project Manager formal"
+   ],
+   "reviewed_at": "2026-12-26T08:43:28+01:00"
   }
  }
 }
