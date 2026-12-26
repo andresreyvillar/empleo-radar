@@ -1,161 +1,5 @@
 {
  "seen": {
-  "linkedin:4472433574": {
-   "first_seen": "2026-09-27T12:41:43+00:00",
-   "title": "Project Manager - Aeroespacial y Defensa H/M",
-   "accepted": false,
-   "reason": "degree:ingenieria industrial"
-  },
-  "linkedin:4470338231": {
-   "first_seen": "2026-09-27T12:41:45+00:00",
-   "title": "PMO / Project Manager Software",
-   "accepted": false,
-   "reason": "text:excluded:catalan: avanzado imprescindible"
-  },
-  "linkedin:4472007162": {
-   "first_seen": "2026-09-27T12:41:47+00:00",
-   "title": "Project Manager",
-   "accepted": false,
-   "reason": "text:excluded:ingles c1"
-  },
-  "linkedin:4470772965": {
-   "first_seen": "2026-09-27T12:41:49+00:00",
-   "title": "Technical Project Manager (BUSY Bar)",
-   "accepted": false,
-   "reason": "language:spanish-ratio=0.01"
-  },
-  "linkedin:4470162352": {
-   "first_seen": "2026-09-27T12:41:50+00:00",
-   "title": "Insurance Project Manager",
-   "accepted": true,
-   "reason": ""
-  },
-  "linkedin:4472037188": {
-   "first_seen": "2026-09-27T12:41:50+00:00",
-   "title": "Project Manager de Infraestructura IT. Remoto.",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4472428929": {
-   "first_seen": "2026-09-27T12:41:52+00:00",
-   "title": "Director de proyecto",
-   "accepted": false,
-   "reason": "location:presencial-outside-allowed-area"
-  },
-  "linkedin:4472094676": {
-   "first_seen": "2026-09-27T12:41:54+00:00",
-   "title": "(Sr.) Project Manager",
-   "accepted": false,
-   "reason": "location:presencial-outside-allowed-area"
-  },
-  "linkedin:4470591766": {
-   "first_seen": "2026-09-27T12:41:54+00:00",
-   "title": "Jefe de obra",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4472032150": {
-   "first_seen": "2026-09-27T12:41:55+00:00",
-   "title": "Project Delivery Manager",
-   "accepted": false,
-   "reason": "text:excluded:fluent in english"
-  },
-  "linkedin:4472075739": {
-   "first_seen": "2026-09-27T12:41:55+00:00",
-   "title": "Project Leader Engineering",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4472052148": {
-   "first_seen": "2026-09-27T12:41:55+00:00",
-   "title": "Supervisor de Proyectos de Redes",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4472054648": {
-   "first_seen": "2026-09-27T12:41:55+00:00",
-   "title": "Producer, Elevated Shopping (éShop)",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4470595845": {
-   "first_seen": "2026-09-27T12:41:55+00:00",
-   "title": "Account Executive Jr | PS21Barna",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4470371088": {
-   "first_seen": "2026-09-27T12:41:55+00:00",
-   "title": "Jefe/A Administrativo/A De Obra | Proyecto Hidráulico De Referencia | Cáceres",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4472018325": {
-   "first_seen": "2026-09-27T12:41:57+00:00",
-   "title": "Technical Project Manager (Transmisión FTTH/DWDM)",
-   "accepted": false,
-   "reason": "location:sin especificar-outside-allowed-area"
-  },
-  "linkedin:4444711317": {
-   "first_seen": "2026-09-27T12:41:57+00:00",
-   "title": "Arquitecto/a Rehabilitación",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4470308722": {
-   "first_seen": "2026-09-27T12:41:57+00:00",
-   "title": "Document Controller con idioma chino",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4472424830": {
-   "first_seen": "2026-09-27T12:41:57+00:00",
-   "title": "Director of Operations, Slate Development",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4470302699": {
-   "first_seen": "2026-09-27T12:41:57+00:00",
-   "title": "Manager Transformación y Procesos",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4472274985": {
-   "first_seen": "2026-09-27T12:41:59+00:00",
-   "title": "Associate Program Manager - Strategic Initiatives",
-   "accepted": false,
-   "reason": "location:sin especificar-outside-allowed-area"
-  },
-  "linkedin:4472059119": {
-   "first_seen": "2026-09-27T12:41:59+00:00",
-   "title": "Digital Product and Transformation Expert - Total Workforce Management",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4443832714": {
-   "first_seen": "2026-09-27T12:41:59+00:00",
-   "title": "ServiceNow Delivery & Transformation Manager",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4304135711": {
-   "first_seen": "2026-09-27T12:41:59+00:00",
-   "title": "Expert Senior Associate Consultant, Tech Transformation",
-   "accepted": false,
-   "reason": "title"
-  },
-  "linkedin:4450162018": {
-   "first_seen": "2026-09-27T12:42:01+00:00",
-   "title": "Senior OT Project Manager",
-   "accepted": false,
-   "reason": "location:hibrido-outside-allowed-area"
-  },
-  "linkedin:4470188954": {
-   "first_seen": "2026-09-27T12:42:01+00:00",
-   "title": "Privacy & Process Improvement SME, People Team",
-   "accepted": false,
-   "reason": "title"
-  },
   "linkedin:4472438977": {
    "first_seen": "2026-09-27T19:57:42+00:00",
    "title": "Cloud Project Manager (m/f/d)",
@@ -59129,60 +58973,27 @@
    "title": "IT Process Specialist",
    "accepted": false,
    "reason": "title"
+  },
+  "linkedin:4504290875": {
+   "first_seen": "2026-12-26T13:56:56+00:00",
+   "title": "Project Manager Paisajismo",
+   "accepted": false,
+   "reason": "location:sin especificar-outside-allowed-area"
+  },
+  "linkedin:4445746969": {
+   "first_seen": "2026-12-26T13:56:56+00:00",
+   "title": "Coordinador/a Proyectos IT",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4381110149": {
+   "first_seen": "2026-12-26T13:56:56+00:00",
+   "title": "Telecom Project Manager",
+   "accepted": false,
+   "reason": "location:sin especificar-outside-allowed-area"
   }
  },
  "matches": [
-  {
-   "id": "linkedin:4470162352",
-   "source": "linkedin",
-   "title": "Insurance Project Manager",
-   "company": "Matchtech",
-   "location": "Madrid y alrededores",
-   "url": "https://www.linkedin.com/jobs/view/4470162352",
-   "description": "En Matchtech estamos colaborando con uno de nuestros clientes del sector InsurTech en la búsqueda de un Insurance Project Manager para incorporarse a un proyecto estratégico de transformación tecnológica dentro de una compañía líder del sector asegurador.\nBuscamos un perfil con experiencia en la gestión de proyectos complejos de transformación en seguros, capaz de actuar como nexo entre negocio y ",
-   "posted": "2026-09-25",
-   "remote_flag": true,
-   "labels": [],
-   "score": 60,
-   "modality": "remoto",
-   "workplace": "remoto",
-   "signals": [
-    "+Agile",
-    "+Stakeholders",
-    "+Encaja con perfil admin",
-    "+Gestión operativa",
-    "+Sector tecnológico",
-    "-Pide 5+ años",
-    "-Componente IT"
-   ],
-   "details": {
-    "requisitos": [
-     "Entre 5 y 10 años de experiencia en Project Management o Program Management.",
-     "Experiencia demostrable en proyectos de transformación digital dentro del sector asegurador.",
-     "Experiencia en implantación o transformación de plataformas Core Insurance.",
-     "Experiencia en migración de sistemas legacy y/o transformación de carteras de pólizas.",
-     "Más que un Project Manager tradicional, buscamos una persona capaz de comprender tanto el negocio asegurador como la funcionalidad y arquitectura de una plataforma core insurance, aportando visión, anticipando riesgos y ",
-     "Modalidad de trabajo",
-     "Ubicación: España.",
-     "Modelo de trabajo mayoritariamente remoto.",
-     "Desplazamientos ocasionales a cliente o a Portugal cuando sea necesario.",
-     "Si cuentas con experiencia en transformación tecnológica dentro del sector seguros y buscas un nuevo reto profesional con impacto estratégico, estaremos encantados de hablar contigo.",
-     "Nivel: Intermedio",
-     "Tipo de empleo: Jornada completa"
-    ],
-    "ofrecen": [
-     "Modelo de trabajo mayoritariamente remoto.",
-     "Tipo de empleo: Jornada completa"
-    ],
-    "claves": {
-     "horario": "Tipo de empleo: Jornada completa",
-     "modalidad": "Modalidad de trabajo",
-     "experiencia": "Entre 5 y 10 años de experiencia en Project Management o Program Management."
-    }
-   },
-   "fingerprint": "insurance project manager|matchtech",
-   "notified_at": "2026-09-27T12:41:50+00:00"
-  },
   {
    "id": "linkedin:4471388101",
    "source": "linkedin",
@@ -61656,21 +61467,21 @@
   }
  ],
  "last_run": {
-  "at": "2026-12-26T07:48:12+00:00",
+  "at": "2026-12-26T13:57:01+00:00",
   "stats": {
    "linkedin": {
-    "fetched": 82,
-    "candidates": 4,
+    "fetched": 20,
+    "candidates": 2,
     "accepted": 0,
     "discarded": 0,
     "queued": 0,
     "ai_rejected": 0,
     "errors": [
-     "rate limited fetching 4498223713"
+     "rate limited during 'project manager' page 2"
     ]
    },
    "indeed": {
-    "fetched": 9,
+    "fetched": 6,
     "candidates": 0,
     "accepted": 0,
     "discarded": 0,
@@ -61679,7 +61490,7 @@
     "errors": []
    },
    "tecnoempleo": {
-    "fetched": 8,
+    "fetched": 7,
     "candidates": 0,
     "accepted": 0,
     "discarded": 0,
