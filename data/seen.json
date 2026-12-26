@@ -58423,16 +58423,16 @@
    "reason": "title"
   },
   "linkedin:4504905671": {
-   "first_seen": "2026-12-24T07:26:35+00:00",
+   "first_seen": "2026-12-26T07:44:14+00:00",
    "title": "Project Manager UAS & Movilidad Aérea Autónoma",
-   "accepted": true,
-   "reason": ""
+   "accepted": false,
+   "reason": "ai:La oferta está en La Coruña (Galicia, fuera de Pontevedra), donde solo vale remoto o híbrido, y el anuncio no trae descripción ni dice la modalidad. Además, el puesto de 'Project Manager UAS & Movi"
   },
   "linkedin:4503820766": {
-   "first_seen": "2026-12-24T07:26:35+00:00",
+   "first_seen": "2026-12-26T07:44:14+00:00",
    "title": "PROJECT MANAGER",
-   "accepted": true,
-   "reason": ""
+   "accepted": false,
+   "reason": "ai:El anuncio está en La Coruña, fuera de la provincia de Pontevedra, y no tiene descripción, así que no se puede confirmar que sea remoto o híbrido, que es lo que se exige en el resto de Galicia; tam"
   },
   "linkedin:4469462909": {
    "first_seen": "2026-12-24T07:26:35+00:00",
@@ -58965,6 +58965,168 @@
   "linkedin:4498259919": {
    "first_seen": "2026-12-26T07:42:46+00:00",
    "title": "Global Patient Care Demand Manager",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4505213652": {
+   "first_seen": "2026-12-26T07:47:31+00:00",
+   "title": "Postdoctoral Project Manager en malalties neuromusculars i cardiologia pediàtrica, Ref. S66-2026",
+   "accepted": false,
+   "reason": "location:sin especificar-outside-allowed-area"
+  },
+  "linkedin:4454906810": {
+   "first_seen": "2026-12-26T07:47:31+00:00",
+   "title": "Senior Consultant - Operaciones",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4497325024": {
+   "first_seen": "2026-12-26T07:47:31+00:00",
+   "title": "Junior Assistant Project Manager/ Document Controller - Data Centres Construction Projects",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4505257801": {
+   "first_seen": "2026-12-26T07:47:31+00:00",
+   "title": "Specialist Brand",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4470093086": {
+   "first_seen": "2026-12-26T07:47:31+00:00",
+   "title": "Innovative Project Planner (Data Centres/Buildings/High-tech/Infrastructure) - Spain and Portugal (Hybrid)",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4495187117": {
+   "first_seen": "2026-12-26T07:47:31+00:00",
+   "title": "Coordinador/a de Pruebas y Puesta en Servicio Ferroviaria",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4505224140": {
+   "first_seen": "2026-12-26T07:47:31+00:00",
+   "title": "TÈCNIC/A GRADUADA PEL DEPARTAMENT DE COL·LABORACIONS INSTITUCIONALS AL BARRI DEL RAVAL (BARCELONA)",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4505217564": {
+   "first_seen": "2026-12-26T07:47:31+00:00",
+   "title": "Técnica/a Back Office PEX (FTTH)",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4470304752": {
+   "first_seen": "2026-12-26T07:47:31+00:00",
+   "title": "Engagement Operations Specialist",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4489989429": {
+   "first_seen": "2026-12-26T07:47:31+00:00",
+   "title": "National Expo & Events Logistics Project Expert",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4498187632": {
+   "first_seen": "2026-12-26T07:47:31+00:00",
+   "title": "Técnico de operaciones",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4489607747": {
+   "first_seen": "2026-12-26T07:47:31+00:00",
+   "title": "Ingeniero/a Junior Obra ferroviaria",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4505215611": {
+   "first_seen": "2026-12-26T07:47:32+00:00",
+   "title": "Responsable de Transformación & PMO",
+   "accepted": false,
+   "reason": "text:excluded:ingles fluido"
+  },
+  "linkedin:4498223713": {
+   "first_seen": "2026-12-26T07:48:02+00:00",
+   "title": "Technical Programme Manager",
+   "accepted": false,
+   "reason": "location:sin especificar-outside-allowed-area"
+  },
+  "linkedin:4506373833": {
+   "first_seen": "2026-12-26T07:48:02+00:00",
+   "title": "AI Enablement Lead",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4506359904": {
+   "first_seen": "2026-12-26T07:48:02+00:00",
+   "title": "IS Operations Manager for Operational Technology Service Onboarding Support",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4504206209": {
+   "first_seen": "2026-12-26T07:48:02+00:00",
+   "title": "Program Manager (PM) #RO",
+   "accepted": false,
+   "reason": "location:sin especificar-outside-allowed-area"
+  },
+  "linkedin:4506164956": {
+   "first_seen": "2026-12-26T07:48:02+00:00",
+   "title": "NPI Operations Manager",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4493664410": {
+   "first_seen": "2026-12-26T07:48:02+00:00",
+   "title": "Integrity Program Management Lead",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4495718528": {
+   "first_seen": "2026-12-26T07:48:02+00:00",
+   "title": "Senior Process Excellency Manager",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4504996182": {
+   "first_seen": "2026-12-26T07:48:02+00:00",
+   "title": "Upskilling Coordinator | Pharma (Hybrid)",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4504978933": {
+   "first_seen": "2026-12-26T07:48:02+00:00",
+   "title": "Upskilling Coordinator | Pharma (Hybrid)",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4494684186": {
+   "first_seen": "2026-12-26T07:48:02+00:00",
+   "title": "IT Business Partner, Madrid",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4464005319": {
+   "first_seen": "2026-12-26T07:48:02+00:00",
+   "title": "Controller de Costes (Proyectos Aeroespacial y Defensa)",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4503883937": {
+   "first_seen": "2026-12-26T07:48:02+00:00",
+   "title": "Founders' Associate",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4503593879": {
+   "first_seen": "2026-12-26T07:48:02+00:00",
+   "title": "Tècnic/a de suport en digitalització de processos",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4497661477": {
+   "first_seen": "2026-12-26T07:48:02+00:00",
+   "title": "IT Process Specialist",
    "accepted": false,
    "reason": "title"
   }
@@ -61460,20 +61622,51 @@
    "ai_reason": "El título indica «Remoto 90%», así que el trabajo es sobre todo en remoto aunque la oficina esté en Madrid, y es un puesto de PMO en el sector IT; como no hay descripción, no se puede comprobar si pide perfil técnico, nivel de inglés o años de experiencia, ni qué presencia supone el 10 % restante.",
    "fingerprint": "it project management office (pmo) remoto 90%|keapps",
    "notified_at": "2026-12-19T08:00:05+00:00"
+  },
+  {
+   "id": "linkedin:4505961351",
+   "source": "linkedin",
+   "title": "Responsable de proyectos consultoría I+D+i // Vigo",
+   "company": "INCOTEC - Innovación Eficiente",
+   "location": "Vigo y alrededores",
+   "url": "https://www.linkedin.com/jobs/view/4505961351",
+   "description": "",
+   "posted": "2026-12-23",
+   "remote_flag": false,
+   "labels": [],
+   "score": 58,
+   "modality": "galicia",
+   "workplace": "sin especificar",
+   "signals": [
+    "+Vive en la provincia de Pontevedra, cerca de Vigo, así que vale cualquier modalidad",
+    "+Encaja con su objetivo de consultora con clientes externos y coordinación de proyectos",
+    "+Tiene experiencia con documentación, plazos, varias partes implicadas y bancos, útil para tramitar ayudas y subvenciones",
+    "-No hay descripción y no se pueden comprobar requisitos, años de experiencia ni modalidad",
+    "-La consultoría I+D+i suele pedir formación técnica o en ingeniería para redactar proyectos",
+    "-No tiene experiencia previa en ayudas públicas de I+D+i ni como Project Manager formal"
+   ],
+   "details": {
+    "requisitos": [],
+    "ofrecen": [],
+    "claves": {}
+   },
+   "ai_reason": "El anuncio no trae descripción, pero el título «Responsable de proyectos consultoría I+D+i // Vigo» indica gestión de proyectos en una consultora con clientes externos. Está en la provincia de Pontevedra, así que vale cualquier modalidad, y no aparece ningún requisito técnico ni de idioma que la descarte. Conviene confirmar si piden formación en ingeniería, algo habitual en la consultoría I+D+i.",
+   "fingerprint": "responsable de proyectos consultoria i+d+i // vigo|incotec innovacion eficiente",
+   "notified_at": "2026-12-26T07:44:14+00:00"
   }
  ],
  "last_run": {
-  "at": "2026-12-26T07:42:53+00:00",
+  "at": "2026-12-26T07:48:12+00:00",
   "stats": {
    "linkedin": {
-    "fetched": 46,
-    "candidates": 0,
+    "fetched": 82,
+    "candidates": 4,
     "accepted": 0,
     "discarded": 0,
     "queued": 0,
     "ai_rejected": 0,
     "errors": [
-     "rate limited during 'gestor de proyectos' page 0"
+     "rate limited fetching 4498223713"
     ]
    },
    "indeed": {
@@ -61501,84 +61694,8 @@
    "sent": 0,
    "pending": 0
   },
-  "review_pending": 3
+  "review_pending": 0
  },
  "pending_email": [],
- "review_queue": [
-  {
-   "id": "linkedin:4504905671",
-   "source": "linkedin",
-   "title": "Project Manager UAS & Movilidad Aérea Autónoma",
-   "company": "BlueLeaders",
-   "location": "La Coruña",
-   "url": "https://www.linkedin.com/jobs/view/4504905671",
-   "description": "",
-   "posted": "2026-12-23",
-   "remote_flag": false,
-   "labels": [],
-   "score": 50,
-   "modality": "galicia",
-   "workplace": "sin especificar",
-   "signals": [
-    "Sin descripción disponible"
-   ],
-   "details": {
-    "requisitos": [],
-    "ofrecen": [],
-    "claves": {}
-   },
-   "ai_reason": "",
-   "queued_at": "2026-12-24T07:26:35+00:00"
-  },
-  {
-   "id": "linkedin:4503820766",
-   "source": "linkedin",
-   "title": "PROJECT MANAGER",
-   "company": "TRISON",
-   "location": "La Coruña",
-   "url": "https://www.linkedin.com/jobs/view/4503820766",
-   "description": "",
-   "posted": "2026-12-23",
-   "remote_flag": false,
-   "labels": [],
-   "score": 50,
-   "modality": "galicia",
-   "workplace": "sin especificar",
-   "signals": [
-    "Sin descripción disponible"
-   ],
-   "details": {
-    "requisitos": [],
-    "ofrecen": [],
-    "claves": {}
-   },
-   "ai_reason": "",
-   "queued_at": "2026-12-24T07:26:35+00:00"
-  },
-  {
-   "id": "linkedin:4505961351",
-   "source": "linkedin",
-   "title": "Responsable de proyectos consultoría I+D+i // Vigo",
-   "company": "INCOTEC - Innovación Eficiente",
-   "location": "Vigo y alrededores",
-   "url": "https://www.linkedin.com/jobs/view/4505961351",
-   "description": "",
-   "posted": "2026-12-23",
-   "remote_flag": false,
-   "labels": [],
-   "score": 50,
-   "modality": "galicia",
-   "workplace": "sin especificar",
-   "signals": [
-    "Sin descripción disponible"
-   ],
-   "details": {
-    "requisitos": [],
-    "ofrecen": [],
-    "claves": {}
-   },
-   "ai_reason": "",
-   "queued_at": "2026-12-24T07:26:35+00:00"
-  }
- ]
+ "review_queue": []
 }
