@@ -58961,6 +58961,12 @@
    "title": "Responsable de investigación y desarrollo de software e inteligencia artificial",
    "accepted": false,
    "reason": "title"
+  },
+  "linkedin:4498259919": {
+   "first_seen": "2026-12-26T07:42:46+00:00",
+   "title": "Global Patient Care Demand Manager",
+   "accepted": false,
+   "reason": "title"
   }
  },
  "matches": [
@@ -61457,11 +61463,11 @@
   }
  ],
  "last_run": {
-  "at": "2026-12-25T21:48:48+00:00",
+  "at": "2026-12-26T07:42:53+00:00",
   "stats": {
    "linkedin": {
-    "fetched": 38,
-    "candidates": 2,
+    "fetched": 46,
+    "candidates": 0,
     "accepted": 0,
     "discarded": 0,
     "queued": 0,
@@ -61471,7 +61477,7 @@
     ]
    },
    "indeed": {
-    "fetched": 14,
+    "fetched": 9,
     "candidates": 0,
     "accepted": 0,
     "discarded": 0,
@@ -61480,7 +61486,7 @@
     "errors": []
    },
    "tecnoempleo": {
-    "fetched": 26,
+    "fetched": 8,
     "candidates": 0,
     "accepted": 0,
     "discarded": 0,
