@@ -58913,6 +58913,66 @@
    "title": "Ingeniero de Software Embebido",
    "accepted": false,
    "reason": "title"
+  },
+  "linkedin:4504726588": {
+   "first_seen": "2026-12-27T14:12:09+00:00",
+   "title": "Project Manager Paisajismo",
+   "accepted": false,
+   "reason": "location:sin especificar-outside-allowed-area"
+  },
+  "linkedin:4506642289": {
+   "first_seen": "2026-12-27T14:12:09+00:00",
+   "title": "Arquitecto - PMO",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4463053614": {
+   "first_seen": "2026-12-27T14:12:09+00:00",
+   "title": "IT Project Manager",
+   "accepted": false,
+   "reason": "location:sin especificar-outside-allowed-area"
+  },
+  "linkedin:4446839463": {
+   "first_seen": "2026-12-27T14:12:09+00:00",
+   "title": "Project Manager Instalaciones  / Data Centers (Barcelona o Madrid)",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4462230390": {
+   "first_seen": "2026-12-27T14:12:09+00:00",
+   "title": "Project Manager Junior",
+   "accepted": false,
+   "reason": "location:sin especificar-outside-allowed-area"
+  },
+  "linkedin:4505526065": {
+   "first_seen": "2026-12-27T14:12:09+00:00",
+   "title": "Jefe/a de Proyecto SAP SuccessFactors | Full Remote SPAIN | €43K - €60K",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4506646174": {
+   "first_seen": "2026-12-27T14:12:09+00:00",
+   "title": "Arquitecto - Planificador de proyectos",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4462542448": {
+   "first_seen": "2026-12-27T14:12:09+00:00",
+   "title": "Project Manager",
+   "accepted": false,
+   "reason": "location:sin especificar-outside-allowed-area"
+  },
+  "linkedin:4506645363": {
+   "first_seen": "2026-12-27T14:12:09+00:00",
+   "title": "IS Operations Manager for Operational Technology Service Onboarding Support",
+   "accepted": false,
+   "reason": "title"
+  },
+  "linkedin:4504739386": {
+   "first_seen": "2026-12-27T14:12:09+00:00",
+   "title": "Jefe de obra - Instalaciones eléctricas",
+   "accepted": false,
+   "reason": "title"
   }
  },
  "matches": [
@@ -61389,17 +61449,17 @@
   }
  ],
  "last_run": {
-  "at": "2026-12-26T20:40:10+00:00",
+  "at": "2026-12-27T14:12:16+00:00",
   "stats": {
    "linkedin": {
-    "fetched": 47,
-    "candidates": 7,
+    "fetched": 39,
+    "candidates": 4,
     "accepted": 0,
     "discarded": 0,
     "queued": 0,
     "ai_rejected": 0,
     "errors": [
-     "rate limited during 'responsable de proyecto' page 0"
+     "rate limited during 'gestor de proyectos' page 2"
     ]
    },
    "indeed": {
@@ -61412,8 +61472,8 @@
     "errors": []
    },
    "tecnoempleo": {
-    "fetched": 15,
-    "candidates": 1,
+    "fetched": 14,
+    "candidates": 0,
     "accepted": 0,
     "discarded": 0,
     "queued": 0,
