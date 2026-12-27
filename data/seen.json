@@ -60229,17 +60229,17 @@
   }
  ],
  "last_run": {
-  "at": "2026-12-27T19:35:05+00:00",
+  "at": "2026-12-27T19:37:46+00:00",
   "stats": {
    "linkedin": {
-    "fetched": 39,
+    "fetched": 54,
     "candidates": 0,
     "accepted": 0,
     "discarded": 0,
     "queued": 0,
     "ai_rejected": 0,
     "errors": [
-     "rate limited during 'gestor de proyectos' page 1"
+     "rate limited during 'coordinador de proyectos' page 2"
     ]
    },
    "indeed": {
