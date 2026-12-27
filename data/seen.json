@@ -57863,6 +57863,12 @@
    "title": "Technical Program Manager, AI & Digital Transformation",
    "accepted": false,
    "reason": "title"
+  },
+  "linkedin:4504739725": {
+   "first_seen": "2026-12-27T19:34:57+00:00",
+   "title": "Técnico/a de Licitaciones Junior - Obra Civil y Edificación",
+   "accepted": false,
+   "reason": "title"
   }
  },
  "matches": [
@@ -60223,16 +60229,18 @@
   }
  ],
  "last_run": {
-  "at": "2026-12-27T18:03:24+00:00",
+  "at": "2026-12-27T19:35:05+00:00",
   "stats": {
    "linkedin": {
-    "fetched": 69,
-    "candidates": 3,
+    "fetched": 39,
+    "candidates": 0,
     "accepted": 0,
     "discarded": 0,
     "queued": 0,
     "ai_rejected": 0,
-    "errors": []
+    "errors": [
+     "rate limited during 'gestor de proyectos' page 1"
+    ]
    },
    "indeed": {
     "fetched": 2,
